@@ -1,8 +1,10 @@
 {
- "fetched_at": "2026-12-12T03:25:00Z",
+ "fetched_at": "2026-12-12T09:16:08Z",
  "max_age_days": 7,
- "count": 37,
- "errors": [],
+ "count": 36,
+ "errors": [
+  "agriculture: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
   {
    "id": "fca3c4378600",
@@ -23,7 +25,6 @@
    "published": "2026-12-11T20:37:31Z",
    "summary": "",
    "sectors": [
-    "agriculture",
     "education",
     "general",
     "health",
@@ -51,7 +52,6 @@
    "published": "2026-12-11T16:30:00Z",
    "summary": "",
    "sectors": [
-    "agriculture",
     "education",
     "general",
     "health",
@@ -66,6 +66,7 @@
    "published": "2026-12-11T16:15:02Z",
    "summary": "",
    "sectors": [
+    "education",
     "general"
    ]
   },
@@ -99,7 +100,6 @@
    "published": "2026-12-11T11:40:09Z",
    "summary": "",
    "sectors": [
-    "agriculture",
     "education",
     "health",
     "tourism"
@@ -250,7 +250,6 @@
    "published": "2026-12-09T06:06:55Z",
    "summary": "",
    "sectors": [
-    "agriculture",
     "education",
     "general",
     "health",
@@ -298,11 +297,21 @@
    "published": "2026-12-08T18:44:07Z",
    "summary": "",
    "sectors": [
-    "agriculture",
     "education",
     "general",
     "health",
     "tourism"
+   ]
+  },
+  {
+   "id": "b0cc87d57723",
+   "title": "Latin America and the Caribbean Home to Six of the World's 15 Fastest-Growing AI Builder Markets, Visa Research Finds",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekpLaU82M2tQQ2EzZGRnbk9pcGJBczZPM0xjUDBVeHVUR1R3bnlwZURKcEhGcm4tdlJTaHJqZXIxYkEwQXJOY3BRVTEtQW5mTERRQXdST2w0LUUyQmx2b1h4Y2ZmQlpUVjVTMDVDTUVoNVFiT2JreFVwaE5QQ1hEMTVLYmk3MFRQQUJIUHJPYW0xemJNRzJIWjMtZE9pUDJ3OW1pSXNaQQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-08T18:30:00Z",
+   "summary": "",
+   "sectors": [
+    "health"
    ]
   },
   {
@@ -416,32 +425,6 @@
    "summary": "",
    "sectors": [
     "general"
-   ]
-  },
-  {
-   "id": "54f6bfefaf09",
-   "title": "AI opens door for Jamaica to compete for higher-value jobs, forum hears",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY3lfa1pYX2djcm40d01GVURjcHIxelNMMmdjbHhqOVMyamVJUGctM2NKUTNBS0R4LS1IZ3pvdmpRcW5SWmVMVFFOUjNtMlNqbGJ0OTJPU0xMOGFRbHpfVGhXN0pWU0U0UVltRUh3U1Vqd3A4ZzB3M1NyR1VOdV9NS2dSYm9keVlvRW85bGFQWnFKSkQ0Qk9JWVBfUjVNN0ZiTDNUVDdJUktndm51?oc=5",
-   "source": "Jamaica Gleaner",
-   "published": "2026-12-05T06:06:23Z",
-   "summary": "",
-   "sectors": [
-    "agriculture",
-    "education",
-    "general",
-    "health",
-    "tourism"
-   ]
-  },
-  {
-   "id": "55159f78197b",
-   "title": "Caribbean Businesses Look to Digital Solutions as Customer Expectations Continue to Evolve",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVkhxRDBoOU5oQVBVcmY3TzY5WF9LcDdIOFhiY1NrVkl0SkN2d3J0SW4wRlM2QnU2SllJUEZTR2l6ampfblROMWRyelNvZ2dxbF9mMVpnNG1iMVZRVmd3SVQxX3hSUFV0WkM3QmJpOFppeHh5WmhyS2dEWVJEeDk5STFjRnUzb2xTQVdYNUM1ZTFCM0hkM1UtVWhtdUdIODZ6R2wzUXFBRjVQdXZGTnNteVIyYlZ3d2cxcFVHcTZGREdDWmhrV3VhS016YmRIaFJQOXc?oc=5",
-   "source": "Caribbean National Weekly",
-   "published": "2026-12-05T05:34:23Z",
-   "summary": "",
-   "sectors": [
-    "risk"
    ]
   }
  ]
