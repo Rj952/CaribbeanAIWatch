@@ -184,5 +184,5 @@
     const g = e.target.closest && e.target.closest("#hot-map [data-n]");
     if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); detail(g.dataset.n); const again = document.querySelector(`#hot-map [data-n="${CSS.escape(g.dataset.n)}"]`); if (again) again.focus(); }
   });
-  window.CAW_HOTSPOTS = { render };
+  window.CAW_HOTSPOTS = { render, compute, LEVELS };
 })();
