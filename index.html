@@ -7,7 +7,7 @@
 <meta name="description" content="Current AI news for Jamaica and the Caribbean by sector, readiness by country, data sovereignty, what to do if AI stops working, and a free tool to build your own AI preparedness plan.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23FFD21F'/><circle cx='50' cy='50' r='14' fill='%23071A5C'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=20261212f">
+<link rel="stylesheet" href="css/style.css?v=20261212g">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -77,6 +77,25 @@
     <div class="wrap">
       <div class="sec-head"><div><p class="eyebrow">02 · World watch</p><h2 id="world-h">The world's top AI stories this week</h2></div><p id="world-meta" class="meta" aria-live="polite"></p></div>
       <p class="world-lede">What happens to AI abroad reaches the Caribbean fast: the same tools, the same scams, the same companies and the same market shocks. These headlines come only from trusted international newsrooms that are free to read, with no paywall: BBC, CNN, Reuters, AP, The Guardian, Al Jazeera, NPR, NBC News, CBS News, Sky News and DW.</p>
+      <div id="hotspots" class="hot" aria-labelledby="hot-h">
+        <div class="hot-top">
+          <div><h3 id="hot-h">AI hotspot map</h3><p id="hot-meta" class="hot-meta" aria-live="polite"></p></div>
+          <div class="hot-views" role="group" aria-label="Map view"><button type="button" data-view="world" aria-pressed="true">World</button><button type="button" data-view="carib" aria-pressed="false">Caribbean</button></div>
+        </div>
+        <ul class="hot-legend" aria-label="What the colours mean">
+          <li><span class="sym red" aria-hidden="true"></span><b>Red, danger now:</b> AI attacks, breaches, scams or misuse reported</li>
+          <li><span class="sym amber" aria-hidden="true"></span><b>Yellow, potential danger:</b> warnings, investigations, rising concern</li>
+          <li><span class="sym green" aria-hidden="true"></span><b>Green, precaution:</b> new laws, safeguards, reviews, training</li>
+        </ul>
+        <div class="hot-grid">
+          <div class="hot-map" id="hot-map"></div>
+          <div class="hot-detail" id="hot-detail" aria-live="polite"></div>
+        </div>
+        <div class="hot-list" id="hot-list"></div>
+        <p class="fine">How this works: each country is coloured from this week's headlines that name it, from the trusted newsrooms above and the Caribbean briefing. It is a news signal that updates with the news, not an official risk rating. Countries with no AI headlines this week are not shown.</p>
+      </div>
+
+      <h3 class="world-sub">This week's headlines</h3>
       <div class="chips" role="tablist" aria-label="Filter world news by topic" id="world-tabs"></div>
       <ol class="news" id="world-list"></ol>
       <p class="fine" style="margin-top:18px">Headlines link to the original publishers, all free to read. Stories older than 7 days are removed automatically.</p>
@@ -197,8 +216,10 @@
 <script src="data/news.js"></script>
 <script src="data/countries.js"></script>
 <script src="data/roadmap.enc.js"></script>
-<script src="js/content.js?v=20261212f"></script>
-<script src="js/framework.js?v=20261212f"></script>
-<script src="js/app.js?v=20261212f"></script>
+<script src="js/content.js?v=20261212g"></script>
+<script src="js/framework.js?v=20261212g"></script>
+<script src="data/worldmap.js?v=20261212g"></script>
+<script src="js/hotspots.js?v=20261212g"></script>
+<script src="js/app.js?v=20261212g"></script>
 </body>
 </html>
