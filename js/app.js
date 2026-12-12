@@ -261,7 +261,7 @@
   $("#unlock-form").addEventListener("submit", (e) => { e.preventDefault(); unlock($("#code").value); });
 
   /* ---------- boot ---------- */
-  function renderAll() { alerts(); gauges(); renderNews(); renderWorld(); renderSector(); }
+  function renderAll() { alerts(); gauges(); renderNews(); renderWorld(); renderSector(); if (window.CAW_HOTSPOTS) CAW_HOTSPOTS.render(NEWS); }
   renderAll(); renderStatic(); renderFlags(); renderRegional(); initScenarios(); initChecks();
   try { const c = sessionStorage.getItem("caw-code"); if (c) unlock(c, true); } catch {}
   // When served over http(s), pull the newest news.json (the .js copy may be cached).
