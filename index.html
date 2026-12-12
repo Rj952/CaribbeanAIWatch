@@ -7,7 +7,7 @@
 <meta name="description" content="Current AI news for Jamaica and the Caribbean by sector, readiness by country, data sovereignty, what to do if AI stops working, and a free tool to build your own AI preparedness plan.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23FFD21F'/><circle cx='50' cy='50' r='14' fill='%23071A5C'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=20261212d">
+<link rel="stylesheet" href="css/style.css?v=20261212e">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -26,7 +26,7 @@
   <div class="top-row">
     <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true"></span><b>Caribbean AI Watch</b></a>
     <nav class="links" aria-label="Sections">
-      <a href="#news">News</a><a href="#countries">Countries</a><a href="#sectors">Sectors</a>
+      <a href="#news">News</a><a href="#world">World</a><a href="#countries">Countries</a><a href="#sectors">Sectors</a>
       <a href="#scenarios">If AI stops</a><a href="#sovereignty">Data sovereignty</a><a href="#roadmap">Members</a>
       <a href="builder.html" class="nav-cta">Free readiness check</a>
     </nav>
@@ -73,9 +73,19 @@
     </div>
   </section>
 
+  <section id="world" class="band world" aria-labelledby="world-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">02 · World watch</p><h2 id="world-h">The world's top AI stories this week</h2></div><p id="world-meta" class="meta" aria-live="polite"></p></div>
+      <p class="world-lede">What happens to AI abroad reaches the Caribbean fast: the same tools, the same scams, the same companies and the same market shocks. These headlines come only from trusted international newsrooms: BBC, CNN, Reuters, AP, The Guardian, Financial Times, New York Times, Washington Post, Al Jazeera, NPR and Bloomberg.</p>
+      <div class="chips" role="tablist" aria-label="Filter world news by topic" id="world-tabs"></div>
+      <ol class="news" id="world-list"></ol>
+      <p class="fine" style="margin-top:18px">Headlines link to the original publishers; some may ask you to subscribe. Stories older than 7 days are removed automatically.</p>
+    </div>
+  </section>
+
   <section id="countries" class="band deep" aria-labelledby="c-h">
     <div class="wrap">
-      <div class="sec-head"><div><p class="eyebrow">02 · Countries</p><h2 id="c-h">Where each country stands</h2></div><p class="meta">Select a flag for its data protection law, AI policy and latest step, with sources.</p></div>
+      <div class="sec-head"><div><p class="eyebrow">03 · Countries</p><h2 id="c-h">Where each country stands</h2></div><p class="meta">Select a flag for its data protection law, AI policy and latest step, with sources.</p></div>
       <ul class="flags" id="flags"></ul>
       <article class="country" id="country" aria-live="polite"></article>
       <div id="regional"></div>
@@ -84,14 +94,14 @@
 
   <section id="sectors" class="band salt" aria-labelledby="s-h">
     <div class="wrap">
-      <div class="sec-head"><div><p class="eyebrow">03 · Sectors</p><h2 id="s-h">Sector by sector</h2></div><p class="meta">Open a sector to see where we are, the warning signs, the data that must be held, and what to do now.</p></div>
+      <div class="sec-head"><div><p class="eyebrow">04 · Sectors</p><h2 id="s-h">Sector by sector</h2></div><p class="meta">Open a sector to see where we are, the warning signs, the data that must be held, and what to do now.</p></div>
       <div class="acc-list" id="sector-acc"></div>
     </div>
   </section>
 
   <section id="scenarios" class="band cobalt" aria-labelledby="sc-h">
     <div class="wrap">
-      <div class="sec-head"><div><p class="eyebrow" style="color:#FFD21F">04 · Scenarios</p><h2 id="sc-h">What happens when the AI stops?</h2></div><p class="meta" style="color:#DCE4FF">Pick a scenario and a sector. Plan for the day someone switches off our AI.</p></div>
+      <div class="sec-head"><div><p class="eyebrow" style="color:#FFD21F">05 · Scenarios</p><h2 id="sc-h">What happens when the AI stops?</h2></div><p class="meta" style="color:#DCE4FF">Pick a scenario and a sector. Plan for the day someone switches off our AI.</p></div>
       <div class="sc-controls">
         <label>Scenario <select id="sc-pick"></select></label>
         <label>Sector <select id="sc-sector"></select></label>
@@ -103,7 +113,7 @@
   <section id="sovereignty" class="band" aria-labelledby="sov-h">
     <div class="wrap sov-grid">
       <div>
-        <p class="eyebrow">05 · Data sovereignty</p>
+        <p class="eyebrow">06 · Data sovereignty</p>
         <h2 id="sov-h" style="font:400 clamp(2rem,4vw,3.1rem)/1.05 var(--display);margin:0 0 20px">Our data, our rules, <span class="hl-sun">our islands.</span></h2>
         <p class="quote">Data is the new soil. If Caribbean data lives only on someone else's servers, we are tenants on our own land.</p>
         <p class="fine">Data sovereignty means Caribbean people and institutions decide where their data is stored, who may use it, under which country's laws, and how to get it back.</p>
@@ -115,7 +125,7 @@
   <section class="plan-band" aria-labelledby="plan-h">
     <div class="wrap">
       <div>
-        <p class="eyebrow">06 · Your plan</p>
+        <p class="eyebrow">07 · Your plan</p>
         <h2 id="plan-h">Your 5-year AI preparedness assessment.</h2>
         <p style="font-size:1.12rem;max-width:52ch">For a ministry, school, clinic, farm, hotel, business, church or yourself. Start with a free readiness snapshot across six pillars. The full assessment and your 5-year plan, built to work with or without AI, open with a personal code after a Strategy Consultation with Dr. Rohan Jowallah.</p>
         <div class="cta-row" style="margin-top:22px"><a class="btn dark" href="builder.html">Get my free snapshot →</a><a class="btn ghost" style="color:#050E33;border-color:rgba(5,14,51,.35)" href="builder.html#consult">About the consultation</a></div>
@@ -131,7 +141,7 @@
 
   <section id="protect" class="band salt" aria-labelledby="p-h">
     <div class="wrap">
-      <div class="sec-head"><div><p class="eyebrow">07 · Quick check</p><h2 id="p-h">Ten-question readiness check</h2></div><p class="meta">A two-minute version of the full plan builder. Answers stay on this device.</p></div>
+      <div class="sec-head"><div><p class="eyebrow">08 · Quick check</p><h2 id="p-h">Ten-question readiness check</h2></div><p class="meta">A two-minute version of the full plan builder. Answers stay on this device.</p></div>
       <div class="check-grid">
         <div>
           <label class="inline">My sector <select id="ck-sector"></select></label>
@@ -151,7 +161,7 @@
 
   <section id="roadmap" class="band deep" aria-labelledby="r-h">
     <div class="wrap">
-      <div class="sec-head"><div><p class="eyebrow">08 · Members</p><h2 id="r-h">The Caribbean AI Preparedness Plan, 2027–2031</h2></div><p class="meta">The regional plan by year and sector. Access codes come with a consultation, keynote or workshop.</p></div>
+      <div class="sec-head"><div><p class="eyebrow">09 · Members</p><h2 id="r-h">The Caribbean AI Preparedness Plan, 2027–2031</h2></div><p class="meta">The regional plan by year and sector. Access codes come with a consultation, keynote or workshop.</p></div>
       <div id="lock" class="lock">
         <form id="unlock-form" class="unlock">
           <label for="code">Members' access code</label>
@@ -171,7 +181,7 @@
 
   <section id="faq" class="band" aria-labelledby="faq-h">
     <div class="wrap">
-      <div class="sec-head"><div><p class="eyebrow">09 · Questions</p><h2 id="faq-h">Frequently asked</h2></div></div>
+      <div class="sec-head"><div><p class="eyebrow">10 · Questions</p><h2 id="faq-h">Frequently asked</h2></div></div>
       <div class="acc-list" id="faq-acc"></div>
     </div>
   </section>
@@ -187,8 +197,8 @@
 <script src="data/news.js"></script>
 <script src="data/countries.js"></script>
 <script src="data/roadmap.enc.js"></script>
-<script src="js/content.js?v=20261212d"></script>
-<script src="js/framework.js?v=20261212d"></script>
-<script src="js/app.js?v=20261212d"></script>
+<script src="js/content.js?v=20261212e"></script>
+<script src="js/framework.js?v=20261212e"></script>
+<script src="js/app.js?v=20261212e"></script>
 </body>
 </html>
