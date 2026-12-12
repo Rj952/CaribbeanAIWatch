@@ -61,6 +61,31 @@ CARIB_RE = re.compile(r"caribbean|jamaica|trinidad|tobago|barbad|bahamas|guyan|b
 AI_RE = re.compile(r"\bAI\b|artificial intelligence|machine learning|chatgpt|generative|algorithm|"
                    r"deepfake|automation|chatbot|cyber|data protection|digital", re.I)
 
+# ---------- Global AI watch: trusted international outlets only ----------
+TRUSTED = {  # Google News source name -> short label
+    "BBC": "BBC", "BBC News": "BBC", "CNN": "CNN", "Reuters": "Reuters", "AP News": "AP",
+    "Associated Press": "AP", "The Guardian": "The Guardian", "Financial Times": "Financial Times",
+    "The New York Times": "New York Times", "The Washington Post": "Washington Post",
+    "Al Jazeera": "Al Jazeera", "Al Jazeera English": "Al Jazeera", "NPR": "NPR",
+    "Bloomberg": "Bloomberg", "Bloomberg.com": "Bloomberg", "The Economist": "The Economist",
+}
+GAI = '("artificial intelligence" OR AI OR chatbot OR "generative AI")'
+# One search per outlet keeps the mix balanced (a combined search is swamped by one site).
+OUTLETS = ["bbc.com", "cnn.com", "reuters.com", "apnews.com", "theguardian.com", "ft.com",
+           "nytimes.com", "washingtonpost.com", "aljazeera.com", "npr.org", "bloomberg.com"]
+GLOBAL_QUERIES = {o: f"{GAI} site:{o}" for o in OUTLETS}
+GLOBAL_KEYWORDS = {
+    "safety": r"risk|\bsafe|safety|warn|danger|deepfake|scam|fraud|cyber|hack|outage|misinformation|disinformation|weapon|bomb|threat|surveil|attack",
+    "jobs": r"\bjobs?\b|worker|employ|layoff|economy|economic|invest(or|ment|ing|s)\b|bubble|market|stocks?\b|wages?|labou?r|hiring",
+    "law": r"regulat|investigat|probe|antitrust|\blaws?\b|legislat|\bban\b|court|lawsuit|sue|government|policy|minister|congress|parliament|\bEU\b|copyright|treaty|summit",
+    "people": r"health|hospital|doctor|patient|medic|school|student|child|teacher|educat|universit|mental",
+}
+GLOBAL_AI_CASE = re.compile(r"\bAI\b|\bA\.I\.")  # case-sensitive: skips "Ai Weiwei"
+GLOBAL_SKIP_RE = re.compile(r"advertisement|sponsored|paid post|partner content|\bpodcast\b", re.I)
+GLOBAL_AI_RE = re.compile(r"artificial intelligence|chatbot|chatgpt|openai|anthropic|gemini|copilot|machine learning|deepfake|generative|nvidia|algorithm", re.I)
+PER_SOURCE_CAP = 6  # each outlet's top-ranked stories of the week
+GLOBAL_MAX = 60
+
 UA = "Mozilla/5.0 (compatible; CaribbeanAIWatch/1.0; news aggregator)"
 
 
@@ -109,6 +134,45 @@ def classify(text, default):
     return hits or ["general"]
 
 
+def global_news(now, cutoff, errors):
+    """Top AI stories of the week from trusted international outlets."""
+    items = {}
+    for topic, q in GLOBAL_QUERIES.items():
+        try:
+            data = get(feed_url(q))
+        except Exception as e:
+            errors.append(f"global {topic}: {e}")
+            continue
+        for rank, it in enumerate(parse(data)):
+            label = TRUSTED.get(it["source"])
+            if not label or it["published"] < cutoff or it["published"] > now + timedelta(hours=6):
+                continue
+            it["title"] = re.sub(r"\s+\|\s+[^|]*\(artificial intelligence\)$|\s+\|\s+(Letters|Technology|Business)$", "", it["title"]).strip()
+            if GLOBAL_SKIP_RE.search(it["title"]):
+                continue
+            if not (GLOBAL_AI_CASE.search(it["title"]) or GLOBAL_AI_RE.search(it["title"])):
+                continue
+            key = hashlib.sha1(re.sub(r"\W+", "", it["title"].lower())[:80].encode()).hexdigest()[:12]
+            topics = [t for t, rx in GLOBAL_KEYWORDS.items() if re.search(rx, it["title"], re.I)] or ["tech"]
+            if key in items:
+                items[key]["topics"] = sorted(set(items[key]["topics"]) | set(topics))
+                continue
+            items[key] = {"id": key, "title": it["title"], "link": it["link"], "source": label,
+                          "published": it["published"].strftime("%Y-%m-%dT%H:%M:%SZ"), "topics": topics, "_rank": rank}
+        time.sleep(1.0)
+    out, per = [], {}
+    for x in sorted(items.values(), key=lambda x: x["_rank"]):  # Google News relevance order
+        if per.get(x["source"], 0) >= PER_SOURCE_CAP:
+            continue  # keep a balance of outlets
+        per[x["source"]] = per.get(x["source"], 0) + 1
+        out.append(x)
+        if len(out) >= GLOBAL_MAX:
+            break
+    for x in out:
+        x.pop("_rank", None)
+    return sorted(out, key=lambda x: x["published"], reverse=True)
+
+
 def main():
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
@@ -139,15 +203,17 @@ def main():
                 }
             time.sleep(1.0)  # be polite to the feed
 
+    world = global_news(now, cutoff, errors)
     out = sorted(items.values(), key=lambda x: x["published"], reverse=True)[:160]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     payload = {"fetched_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "max_age_days": MAX_AGE_DAYS,
-               "count": len(out), "errors": errors, "items": out}
+               "count": len(out), "errors": errors, "items": out,
+               "global_count": len(world), "global": world}
     OUT.write_text(json.dumps(payload, indent=1, ensure_ascii=False), encoding="utf-8")
     # Also write a JS copy so the page works when opened straight from disk.
     (OUT.parent / "news.js").write_text("window.NEWS_DATA=" + json.dumps(payload, ensure_ascii=False) + ";", encoding="utf-8")
-    print(f"{len(out)} stories within {MAX_AGE_DAYS} days; {len(errors)} feed errors")
-    if not out and errors:
+    print(f"{len(world)} global stories; {len(out)} Caribbean stories within {MAX_AGE_DAYS} days; {len(errors)} feed errors")
+    if not out and not world and errors:
         sys.exit(1)
 
 
