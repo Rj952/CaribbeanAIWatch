@@ -152,6 +152,7 @@
       <div class="acc-body one"><p style="margin:0">${esc(f.a)}</p></div></details>`).join("");
     if (window.FW && FW.BRAND.contactEmail) {
       $("#consult-btn").href = `mailto:${FW.BRAND.contactEmail}?subject=${encodeURIComponent("Consultation request: Caribbean AI Preparedness")}`;
+      const ce = $("#consult-email"); if (ce) ce.innerHTML = `Or email <a href="mailto:${FW.BRAND.contactEmail}">${FW.BRAND.contactEmail}</a>`;
     }
   }
 

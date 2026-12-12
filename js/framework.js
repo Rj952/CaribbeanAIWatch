@@ -11,7 +11,7 @@ FW.BRAND = {
   consultName: "Strategy Consultation with Dr. Rohan Jowallah",
   /* Set an email address here to turn the consultation buttons into a pre-filled email.
      Left empty, people download their Consultation Brief to send through the contact route shown. */
-  contactEmail: "",
+  contactEmail: "caribbeanaiready@gmail.com",
   contactNote: "Booking details for consultations, keynotes and workshops are coming soon."
 };
 
