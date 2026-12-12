@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caribbean AI Watch — Where the Caribbean stands on AI</title>
+<meta name="description" content="Current AI news for Jamaica and the Caribbean by sector, readiness by country, data sovereignty, what to do if AI stops working, and a free tool to build your own AI preparedness plan.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23FFD21F'/><circle cx='50' cy='50' r='14' fill='%23071A5C'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=20261212c">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="alertbar" role="region" aria-label="Caribbean AI system alert">
+  <div class="alert-inner">
+    <span class="beacon" aria-hidden="true"></span>
+    <strong class="alert-word"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 23 21H1Z" fill="#FFD21F"/><rect x="11" y="8" width="2" height="7" fill="#050E33"/><rect x="11" y="17" width="2" height="2" fill="#050E33"/></svg>WARNING · WARNING · WARNING — CARIBBEAN</strong>
+    <div class="ticker"><p id="alert-text">Loading current alerts…</p></div>
+    <button type="button" class="motion-btn" id="motion-btn" aria-pressed="false">Pause motion</button>
+    <a class="alert-link" href="#scenarios">What to do</a>
+  </div>
+</div>
+
+<header class="top">
+  <div class="top-row">
+    <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true"></span><b>Caribbean AI Watch</b></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#news">News</a><a href="#countries">Countries</a><a href="#sectors">Sectors</a>
+      <a href="#scenarios">If AI stops</a><a href="#sovereignty">Data sovereignty</a><a href="#roadmap">Members</a>
+      <a href="builder.html" class="nav-cta">Build your plan</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <span class="kicker"><span class="lamp" aria-hidden="true"></span>Regional AI risk signal · Elevated</span>
+      <h1 id="hero-h">Is the Caribbean <span class="hl">ready</span> for the day AI stops?</h1>
+      <p class="lede">We are adopting AI faster than we are protecting ourselves. The tools are owned, hosted and controlled abroad. This is your briefing room: current news, where each country stands, what is at risk, and a plan to get ready.</p>
+      <div class="cta-row">
+        <a class="btn" href="builder.html">Build my 5-year AI plan →</a>
+        <a class="btn ghost" href="#news">Read this week's briefing</a>
+      </div>
+
+      <h2 class="sr-only">Overview</h2>
+      <div class="bento">
+        <div class="tile t-signal warn-graphic">
+          <svg viewBox="0 0 220 200" role="img" aria-labelledby="wg-t"><title id="wg-t">Flashing warning sign: Caribbean AI alert</title>
+            <circle class="ring r1" cx="110" cy="112" r="70"/><circle class="ring r2" cx="110" cy="112" r="70"/>
+            <path class="tri" d="M110 22 L200 180 L20 180 Z"/><rect x="102" y="76" width="16" height="56" rx="6" fill="#050E33"/><circle cx="110" cy="152" r="9" fill="#050E33"/></svg>
+          <div><span class="label">Warning for the Caribbean</span><p class="signal-word">ELEVATED</p><p>Dependence on foreign AI is rising, and protections are not keeping pace.</p></div>
+        </div>
+        <div class="tile t-stat"><span class="label">AI stories · 7 days</span><div class="big-num" id="g-stories">—</div></div>
+        <div class="tile t-stat"><span class="label">Risk &amp; security</span><div class="big-num" id="g-risk">—</div></div>
+        <a class="tile t-cta" href="builder.html" style="text-decoration:none"><span class="label">Free snapshot</span><h3>How ready are you for AI?</h3><p>Rate six pillars and see your readiness score and priorities in five minutes.</p></a>
+        <div class="tile" style="grid-column:span 3"><span class="label">Data law fully in force</span><div class="big-num" id="g-law">—</div><p>of the countries we track</p></div>
+        <div class="tile" style="grid-column:span 3"><span class="label">National AI policy adopted</span><div class="big-num" id="g-ai">—</div><p>of the countries we track</p></div>
+        <a class="tile" href="#sovereignty" style="grid-column:span 6;text-decoration:none;color:inherit"><span class="label">The big question</span><h3>Who owns Caribbean data, and <span class="hl-sun">who can switch it off?</span></h3><p>Data sovereignty explained, with questions to put to every AI vendor.</p></a>
+      </div>
+      <svg class="wordwave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 23 Q50 3 100 23 T200 23 T300 23 T400 23 T500 23 T600 23" fill="none" stroke="#FFD21F" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/><g fill="#19B4F0"><rect x="640" y="19" width="8" height="8"/><rect x="680" y="13" width="8" height="8"/><rect x="720" y="25" width="8" height="8"/><rect x="760" y="15" width="8" height="8"/><rect x="800" y="21" width="8" height="8"/><rect x="840" y="12" width="8" height="8"/><rect x="880" y="26" width="8" height="8"/><rect x="920" y="18" width="8" height="8"/><rect x="960" y="22" width="8" height="8"/><rect x="1000" y="14" width="8" height="8"/><rect x="1040" y="24" width="8" height="8"/><rect x="1080" y="17" width="8" height="8"/><rect x="1120" y="21" width="8" height="8"/><rect x="1160" y="16" width="8" height="8"/></g></svg>
+    </div>
+  </section>
+
+  <section id="news" class="band salt" aria-labelledby="news-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">01 · Briefing</p><h2 id="news-h">AI news that matters to the Caribbean</h2></div><p id="news-meta" class="meta" aria-live="polite"></p></div>
+      <div class="chips" role="tablist" aria-label="Filter news by sector" id="news-tabs"></div>
+      <div id="stale" class="warn" hidden></div>
+      <ol class="news" id="news-list"></ol>
+      <p class="fine" style="margin-top:18px">Headlines link to the original publishers. Stories older than 7 days are removed automatically. Caribbean AI Watch does not endorse external articles.</p>
+    </div>
+  </section>
+
+  <section id="countries" class="band deep" aria-labelledby="c-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">02 · Countries</p><h2 id="c-h">Where each country stands</h2></div><p class="meta">Select a flag for its data protection law, AI policy and latest step, with sources.</p></div>
+      <ul class="flags" id="flags"></ul>
+      <article class="country" id="country" aria-live="polite"></article>
+      <div id="regional"></div>
+    </div>
+  </section>
+
+  <section id="sectors" class="band salt" aria-labelledby="s-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">03 · Sectors</p><h2 id="s-h">Sector by sector</h2></div><p class="meta">Open a sector to see where we are, the warning signs, the data that must be held, and what to do now.</p></div>
+      <div class="acc-list" id="sector-acc"></div>
+    </div>
+  </section>
+
+  <section id="scenarios" class="band cobalt" aria-labelledby="sc-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow" style="color:#FFD21F">04 · Scenarios</p><h2 id="sc-h">What happens when the AI stops?</h2></div><p class="meta" style="color:#DCE4FF">Pick a scenario and a sector. Plan for the day someone switches off our AI.</p></div>
+      <div class="sc-controls">
+        <label>Scenario <select id="sc-pick"></select></label>
+        <label>Sector <select id="sc-sector"></select></label>
+      </div>
+      <div id="sc-out" class="sc-out" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="sovereignty" class="band" aria-labelledby="sov-h">
+    <div class="wrap sov-grid">
+      <div>
+        <p class="eyebrow">05 · Data sovereignty</p>
+        <h2 id="sov-h" style="font:400 clamp(2rem,4vw,3.1rem)/1.05 var(--display);margin:0 0 20px">Our data, our rules, <span class="hl-sun">our islands.</span></h2>
+        <p class="quote">Data is the new soil. If Caribbean data lives only on someone else's servers, we are tenants on our own land.</p>
+        <p class="fine">Data sovereignty means Caribbean people and institutions decide where their data is stored, who may use it, under which country's laws, and how to get it back.</p>
+      </div>
+      <div class="acc-list" id="sov-acc"></div>
+    </div>
+  </section>
+
+  <section class="plan-band" aria-labelledby="plan-h">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">06 · Your plan</p>
+        <h2 id="plan-h">Your 5-year AI preparedness assessment.</h2>
+        <p style="font-size:1.12rem;max-width:52ch">For a ministry, school, clinic, farm, hotel, business, church or yourself. Start with a free readiness snapshot across six pillars. The full assessment and your 5-year plan, built to work with or without AI, open with a personal code after a Strategy Consultation with Dr. Rohan Jowallah.</p>
+        <div class="cta-row" style="margin-top:22px"><a class="btn dark" href="builder.html">Get my free snapshot →</a><a class="btn ghost" style="color:#050E33;border-color:rgba(5,14,51,.35)" href="builder.html#consult">About the consultation</a></div>
+      </div>
+      <ol class="steps">
+        <li><span class="n">01</span><span><b>Readiness matrix</b> across six pillars · free</span></li>
+        <li><span class="n">02</span><span><b>Readiness snapshot</b>, your score and priorities · free</span></li>
+        <li><span class="n">03</span><span><b>Strategy Consultation</b><span class="lock">With Dr. Rohan Jowallah</span></span></li>
+        <li><span class="n">04</span><span><b>Full assessment and 5-year plan</b><span class="lock">Unlocked with your personal code</span></span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="protect" class="band salt" aria-labelledby="p-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">07 · Quick check</p><h2 id="p-h">Ten-question readiness check</h2></div><p class="meta">A two-minute version of the full plan builder. Answers stay on this device.</p></div>
+      <div class="check-grid">
+        <div>
+          <label class="inline">My sector <select id="ck-sector"></select></label>
+          <ul class="checks" id="checks"></ul>
+        </div>
+        <aside class="score-card" aria-live="polite">
+          <p class="eyebrow">Your readiness</p>
+          <p class="score" id="score">0%</p>
+          <p id="score-zone" class="zone"></p>
+          <h3>Data your sector must hold and protect</h3>
+          <ul id="hold-list" class="hold"></ul>
+          <div class="cta-row"><a class="btn small" href="builder.html">Turn this into a plan →</a><button type="button" class="btn ghost small" id="ck-print">Print</button></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap" class="band deep" aria-labelledby="r-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">08 · Members</p><h2 id="r-h">The Caribbean AI Preparedness Plan, 2027–2031</h2></div><p class="meta">The regional plan by year and sector. Access codes come with a consultation, keynote or workshop.</p></div>
+      <div id="lock" class="lock">
+        <form id="unlock-form" class="unlock">
+          <label for="code">Members' access code</label>
+          <div class="unlock-row"><input id="code" type="password" autocomplete="off" required><button class="btn small" type="submit">Unlock</button></div>
+          <p id="unlock-msg" class="fine" role="status"></p>
+        </form>
+      </div>
+      <div id="plan" class="plan" hidden></div>
+      <div class="consult" style="margin-top:28px">
+        <div class="stamp">Caribbean<br>edition</div>
+        <div><h3>Work with Dr. Rohan Jowallah</h3><p>AI consultant and keynote speaker. Readiness reviews, Strategy Consultations for the full 5-year plan, and keynotes and workshops for ministries, schools, health, tourism and business across the Caribbean and diaspora. Author of <i>AI, Pedagogy and Inclusion</i> (2025) and <i>AI-Ready: A Complete Workforce Guide</i> (2026).</p></div>
+        <a class="btn" id="consult-btn" href="builder.html#consult">Request a consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">09 · Questions</p><h2 id="faq-h">Frequently asked</h2></div></div>
+      <div class="acc-list" id="faq-acc"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><p class="credit">Created by Dr. Rohan Jowallah</p><p class="fine">AI Consultant and Keynote Speaker. The Caribbean AI Preparedness Framework and plan builder are his work.</p></div>
+    <p class="fine">Country facts come from the official and news sources listed with each profile, checked December 2026. Laws change: confirm with the ministry or regulator before acting. News headlines belong to their publishers. Flags via flagcdn.com.</p>
+  </div>
+</footer>
+
+<script src="data/news.js"></script>
+<script src="data/countries.js"></script>
+<script src="data/roadmap.enc.js"></script>
+<script src="js/content.js?v=20261212c"></script>
+<script src="js/framework.js?v=20261212c"></script>
+<script src="js/app.js?v=20261212c"></script>
+</body>
+</html>
