@@ -42,13 +42,15 @@
     const carib = /caribbean|jamaica|trinidad|tobago|barbad|bahamas|guyan|belize|lucia|grenad|dominic|antigua|kitts|nevis|haiti|surinam|caricom|oecs|vincent|cayman|bermuda|montserrat|anguilla|turks|virgin islands|cuba/i;
     const urgent = fresh(NEWS.items).filter((i) => i.sectors.includes("risk") && carib.test(i.title)).slice(0, 5)
       .map((i) => `▲ ALERT: ${i.title} (${i.source})`);
+    const world = fresh(NEWS.global || []).filter((i) => (i.topics || []).includes("safety")).slice(0, 3)
+      .map((i) => `● WORLD: ${i.title} (${i.source})`);
     const standing = [
       "▲ Most AI tools used in the Caribbean are owned and hosted outside the region: they can be switched off without notice",
       "▲ Never paste personal, patient or student data into public AI chatbots",
       "▲ Hurricane season and single cable routes can take AI services offline: keep paper and offline backups",
       "▲ Deepfake voice and video scams are rising: verify through an official channel before acting",
     ];
-    $("#alert-text").textContent = [...urgent, ...standing].join("      ·      ");
+    $("#alert-text").textContent = [...urgent, ...world, ...standing].join("      ·      ");
   }
 
   /* ---------- news ---------- */
@@ -87,6 +89,41 @@
     }).join("");
   }
   $("#news-tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (b) { newsFilter = b.dataset.f; renderNews(); } });
+
+  /* ---------- world watch (trusted international outlets) ---------- */
+  const WTOPICS = [
+    { id: "all", name: "All topics", colour: "#FFD21F" },
+    { id: "safety", name: "Safety & security", colour: "#FF5A6E", why: "Attacks, scams and failures abroad usually reach our banks, schools and phones soon after." },
+    { id: "jobs", name: "Jobs & economy", colour: "#FFAE00", why: "AI market swings and job changes affect tourism, remittances and Caribbean employers." },
+    { id: "law", name: "Law & government", colour: "#19B4F0", why: "Rules made in the US, EU and China shape the tools the Caribbean can use and what protects us." },
+    { id: "people", name: "Health & education", colour: "#6EE7A8", why: "What works or goes wrong in other hospitals and schools is a preview for ours." },
+    { id: "tech", name: "Big tech & models", colour: "#C9B8FF", why: "The companies that own the AI we depend on, and the decisions they take without us." },
+  ];
+  const WT = Object.fromEntries(WTOPICS.map((t) => [t.id, t]));
+  let worldFilter = "all";
+  function renderWorld() {
+    const all = fresh(NEWS.global || []);
+    const box = $("#world-list"); if (!box) return;
+    $("#world-tabs").innerHTML = WTOPICS.map((t) => {
+      const n = t.id === "all" ? all.length : all.filter((i) => (i.topics || []).includes(t.id)).length;
+      return `<button class="chip" role="tab" data-w="${t.id}" aria-selected="${t.id === worldFilter}"><span class="sw" style="--c:${t.colour}"></span>${esc(t.name)}<span class="n">${n}</span></button>`;
+    }).join("");
+    const outlets = new Set(all.map((i) => i.source)).size;
+    $("#world-meta").textContent = all.length ? `${all.length} stories from ${outlets} newsrooms · last 7 days` : "";
+    const items = worldFilter === "all" ? all : all.filter((i) => (i.topics || []).includes(worldFilter));
+    const why = WT[worldFilter].why ? `<li class="why"><strong>Why it matters here:</strong> ${esc(WT[worldFilter].why)}</li>` : "";
+    if (!items.length) { box.innerHTML = why + `<li class="empty">No ${worldFilter === "all" ? "" : esc(WT[worldFilter].name) + " "}stories from these newsrooms in the last 7 days.</li>`; return; }
+    box.innerHTML = why + items.map((i) => {
+      const [age, cls] = ageLabel(i.published);
+      const t = WT[(i.topics || [])[0]] || WT.tech;
+      const tags = (i.topics || []).map((x) => WT[x] ? `<span class="tag-s" style="--c:${WT[x].colour};--tc:#050E33">${esc(x === "tech" ? "Big tech" : WT[x].name.split(" ")[0])}</span>` : "").join("");
+      return `<li class="story" style="--c:${t.colour}">
+        <div class="tags"><span class="outlet">${esc(i.source)}</span>${tags}</div>
+        <h3><a href="${esc(i.link)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a></h3>
+        <div class="src"><span>${fmtDate(i.published)}</span><span class="age ${cls}">${age}</span></div></li>`;
+    }).join("");
+  }
+  $("#world-tabs") && $("#world-tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-w]"); if (b) { worldFilter = b.dataset.w; renderWorld(); } });
 
   /* ---------- countries ---------- */
   function flagImg(iso, w) { return `https://flagcdn.com/w${w}/${iso}.png`; }
@@ -224,7 +261,7 @@
   $("#unlock-form").addEventListener("submit", (e) => { e.preventDefault(); unlock($("#code").value); });
 
   /* ---------- boot ---------- */
-  function renderAll() { alerts(); gauges(); renderNews(); renderSector(); }
+  function renderAll() { alerts(); gauges(); renderNews(); renderWorld(); renderSector(); }
   renderAll(); renderStatic(); renderFlags(); renderRegional(); initScenarios(); initChecks();
   try { const c = sessionStorage.getItem("caw-code"); if (c) unlock(c, true); } catch {}
   // When served over http(s), pull the newest news.json (the .js copy may be cached).
