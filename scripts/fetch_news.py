@@ -62,17 +62,16 @@ AI_RE = re.compile(r"\bAI\b|artificial intelligence|machine learning|chatgpt|gen
                    r"deepfake|automation|chatbot|cyber|data protection|digital", re.I)
 
 # ---------- Global AI watch: trusted international outlets only ----------
-TRUSTED = {  # Google News source name -> short label
+TRUSTED = {  # Google News source name -> short label. Free-to-read outlets only (no paywalls).
     "BBC": "BBC", "BBC News": "BBC", "CNN": "CNN", "Reuters": "Reuters", "AP News": "AP",
-    "Associated Press": "AP", "The Guardian": "The Guardian", "Financial Times": "Financial Times",
-    "The New York Times": "New York Times", "The Washington Post": "Washington Post",
-    "Al Jazeera": "Al Jazeera", "Al Jazeera English": "Al Jazeera", "NPR": "NPR",
-    "Bloomberg": "Bloomberg", "Bloomberg.com": "Bloomberg", "The Economist": "The Economist",
+    "Associated Press": "AP", "The Guardian": "The Guardian", "Al Jazeera": "Al Jazeera",
+    "Al Jazeera English": "Al Jazeera", "NPR": "NPR", "NBC News": "NBC News", "CBS News": "CBS News",
+    "Sky News": "Sky News", "DW": "DW", "DW.com": "DW", "Deutsche Welle": "DW",
 }
 GAI = '("artificial intelligence" OR AI OR chatbot OR "generative AI")'
 # One search per outlet keeps the mix balanced (a combined search is swamped by one site).
-OUTLETS = ["bbc.com", "cnn.com", "reuters.com", "apnews.com", "theguardian.com", "ft.com",
-           "nytimes.com", "washingtonpost.com", "aljazeera.com", "npr.org", "bloomberg.com"]
+OUTLETS = ["bbc.com", "cnn.com", "reuters.com", "apnews.com", "theguardian.com", "aljazeera.com",
+           "npr.org", "nbcnews.com", "cbsnews.com", "news.sky.com", "dw.com"]
 GLOBAL_QUERIES = {o: f"{GAI} site:{o}" for o in OUTLETS}
 GLOBAL_KEYWORDS = {
     "safety": r"risk|\bsafe|safety|warn|danger|deepfake|scam|fraud|cyber|hack|outage|misinformation|disinformation|weapon|bomb|threat|surveil|attack",
