@@ -40,6 +40,8 @@
   const email = window.FW && FW.BRAND && FW.BRAND.contactEmail;
   if (email) $("#ft-contact").href = `mailto:${email}?subject=${encodeURIComponent("Session request: AI risks, deepfakes and child safety")}`;
 
+  if (email && $("#rp-mail")) $("#rp-mail").href = `mailto:${email}?subject=${encodeURIComponent("Where to report: contacts for my country")}`;
+
   $("#ft-print").addEventListener("click", () => {
     document.body.classList.add("print-plan");
     window.print();
