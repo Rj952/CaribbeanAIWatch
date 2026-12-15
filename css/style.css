@@ -359,3 +359,54 @@ body.still .spot .pulse{animation:none;opacity:.5}
 .sub-form .btn{justify-self:start;margin-top:12px}
 .sub-note{color:#3A4170!important;min-height:1.4em}
 @media (max-width:800px){.sub-box{grid-template-columns:1fr}.dg-paper{padding:6px}}
+
+/* Frontier threats page */
+.ft-hero{background:radial-gradient(ellipse at 80% 0,#3A0F2E 0,var(--night) 60%)}
+.ft-jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.ft-card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#EEF2FF;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-top:5px solid #FF3B52;border-radius:var(--r);padding:18px}
+.ft-card.kids{border-top-color:var(--sun)}
+.ft-card b{font:400 1.45rem/1.1 var(--display);color:#fff}
+.ft-card span:last-child{color:#D5DBF5;font-size:.95rem}
+.ft-card:hover,.ft-card:focus-visible{background:rgba(255,255,255,.1);outline:none}
+.ft-num{font:700 .85rem var(--mono);color:var(--sun)}
+.ft-explain{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:start;margin-bottom:28px}
+.ft-explain h3,.ft-sub{font:400 1.6rem/1.15 var(--display);margin:0 0 10px}
+.ft-explain h3+p,.ft-explain p{max-width:70ch}
+.ft-explain ul+h3,.ft-explain p+h3{margin-top:22px}
+.ft-steps{padding-left:22px}.ft-steps li,.ft-list li{margin:10px 0}
+.ft-list{padding-left:20px}
+.ft-note{background:rgba(23,64,224,.08);border-left:5px solid var(--cobalt);padding:12px 16px;border-radius:8px}
+.band:not(.salt) .ft-note{background:rgba(255,255,255,.06)}
+.ft-side{background:var(--ink);color:#EEF2FF;border-radius:var(--r);padding:20px;border-top:5px solid var(--lagoon)}
+.ft-side.warn{border-top-color:var(--sun)}
+.band:not(.salt) .ft-side{background:#0B2A7A}
+.ft-side h3{color:#fff;font:400 1.5rem/1.15 var(--display)}
+.ft-side-k{font:700 .8rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--sun);margin:0 0 6px}
+.ft-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:6px 0 28px}
+.ft-tile{background:#fff;border:1px solid rgba(5,14,51,.12);border-top:5px solid #FF3B52;border-radius:var(--r);padding:16px}
+.ft-grid4.kids .ft-tile{border-top-color:var(--mango)}
+.ft-tile b{display:block;font-size:1.08rem;margin-bottom:6px}
+.ft-tile p{margin:0;font-size:.96rem;color:#2A3266}
+.ft-boxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:10px 0 24px}
+.ft-live{margin-top:8px}.ft-live h3{font:700 1.1rem var(--body);margin:0 0 12px}
+.ft-ages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:4px 0 28px}
+.ft-age{background:#fff;border-radius:var(--r);padding:16px 18px;border:1px solid rgba(5,14,51,.12)}
+.ft-age-k{font:700 .85rem var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--cobalt);margin:0 0 4px}
+.ft-age ul{margin:0;padding-left:18px}.ft-age li{margin:6px 0}
+.ft-plan{background:var(--ink);color:#EEF2FF;border-radius:calc(var(--r) + 6px);padding:24px;margin:0 0 24px;border:4px dashed var(--sun)}
+.ft-plan h3{font:400 1.8rem/1.1 var(--display);color:#fff;margin:4px 0 8px}
+.ft-plan ol{padding-left:22px;max-width:80ch}.ft-plan li{margin:10px 0}
+.ft-plan .btn.dark{background:var(--sun);color:var(--ink)}
+@media (max-width:900px){.ft-jump,.ft-explain,.ft-grid4,.ft-boxes,.ft-ages{grid-template-columns:1fr}}
+@media print{body.print-plan *{visibility:hidden}body.print-plan .ft-plan,body.print-plan .ft-plan *{visibility:visible}
+  body.print-plan .ft-plan{position:absolute;left:0;top:0;width:100%;background:#fff;color:#000;border-color:#000}
+  body.print-plan .ft-plan h3,body.print-plan .ft-plan .eyebrow{color:#000}body.print-plan #ft-print{display:none}}
+.ft-boxes .box{background:#fff;border:1px solid rgba(5,14,51,.12);border-top:5px solid var(--c,#FF3B52);border-radius:var(--r);padding:18px 20px}
+.ft-boxes .box.hold{--c:var(--sun)}.ft-boxes .box.act{--c:#2FD47F}
+.band .ft-plan .ft-plan-head .eyebrow{color:var(--sun)}
+.ft-ages,.ft-grid4,.ft-boxes{align-items:stretch}
+/* keep the top menu on one line at laptop widths */
+.brand b{white-space:nowrap}
+nav.links a{white-space:nowrap}
+@media (min-width:901px) and (max-width:1420px){nav.links{flex-wrap:nowrap}nav.links a{padding:8px 8px;font-size:.84rem}}
+@media (min-width:901px) and (max-width:1180px){nav.links a.nav-opt{display:none}}
