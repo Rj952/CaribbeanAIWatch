@@ -8,6 +8,7 @@
 
   const TOPICS = {
     "#ft-news-crypto": /encrypt|cryptograph|quantum|decrypt|\bhack|hackers?\b|breach|ransomware|cyber|zero-day|vulnerab|password|malware|exploit/i,
+    "#ft-news-elect": /election|electoral|\bvot(e|er|ers|ing)\b|ballot|candidate|political ad|disinformation|misinformation|propaganda|fake news|democra/i,
     "#ft-news-synth": /deepfake|deep fake|voice[- ]clon|cloned voice|synthetic|impersonat|avatar|companion|chatbot|\bAI toys?\b|children|child|teen|kids|sextortion|grooming|slop/i,
   };
 
@@ -32,7 +33,7 @@
           <div class="tags"><span class="outlet">${s.where}</span></div>
           <h3><a href="${esc(s.link)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a></h3>
           <div class="src"><span>${esc(s.source)}</span><span class="age">${ago(s.published)}</span></div></li>`).join("")
-        : `<li class="empty">No stories on this in the last 7 days from our trusted sources. It updates three times a day.</li>`;
+        : `<li class="empty">No stories on this in the last 7 days from our trusted sources. This list updates three times a day.</li>`;
     }
   }
 
