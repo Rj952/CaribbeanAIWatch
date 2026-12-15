@@ -504,3 +504,29 @@ body.still .ticker p{padding-left:0;display:inline}
 .rp-table a{color:var(--cobalt);font-weight:600}
 @media (max-width:900px){.rp-countries{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.rp-countries,.rp-row{grid-template-columns:1fr}.rp-row{gap:4px}.rp-hd{display:none}}
+/* Open Research Library */
+.rs-tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.rs-q{flex:1 1 320px;margin:0}
+.rs-sort{flex:0 0 auto;padding:12px 14px;border:2px solid rgba(5,14,51,.2);border-radius:12px;font:600 1rem var(--sans);background:#fff;color:var(--ink)}
+.rs-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.rs-chip{border:2px solid rgba(5,14,51,.2);background:#fff;color:var(--ink);border-radius:999px;padding:7px 14px;font:600 .92rem var(--sans);cursor:pointer}
+.rs-chip span{font:700 .75rem var(--mono);color:#4A5280;margin-left:4px}
+.rs-chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.rs-chip[aria-pressed="true"] span{color:var(--sun)}
+.rs-chip:focus-visible,.rs-sort:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px}
+.rs-focus{display:flex;gap:8px;align-items:center;font-size:.95rem;margin:4px 0 10px;cursor:pointer}
+.rs-focus input{width:18px;height:18px;accent-color:var(--cobalt)}
+.rs-count{font:700 .8rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#4A5280;margin:8px 0}
+.rs-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rs-item{background:#fff;border:1px solid rgba(5,14,51,.12);border-left:5px solid var(--cobalt);border-radius:var(--r);padding:16px 20px}
+.rs-item h3{font:700 1.08rem/1.35 var(--sans);margin:0 0 4px}
+.rs-item h3 a{color:var(--ink);text-decoration:none}.rs-item h3 a:hover{text-decoration:underline;color:var(--cobalt)}
+.rs-meta{font-size:.88rem;color:#4A5280;margin:0 0 8px}
+.rs-sum{font-size:.95rem;margin:0 0 10px;color:#1C2450}
+.rs-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0}
+.rs-tags span{font:700 .7rem var(--mono);letter-spacing:.06em;text-transform:uppercase;background:#EEF1FB;color:#1C2A6B;border-radius:6px;padding:4px 8px}
+.rs-tags .rs-type{background:var(--ink);color:#fff}.rs-tags .rs-type.pre{background:#FFE9A8;color:#5A4300}
+.rs-tags .rs-cites{background:transparent;color:#4A5280;padding-left:0}
+.rs-read{margin-left:auto;font-weight:700;color:var(--cobalt);white-space:nowrap}
+.rs-more-wrap{text-align:center;margin-top:18px}
+@media (max-width:640px){.rs-item{padding:14px}.rs-read{margin-left:0;width:100%}}
