@@ -28,7 +28,7 @@
     var m = (err && (err.message || err.error_description)) || String(err || "");
     if (/invalid login/i.test(m)) return "That email and password do not match an account. Check them, or reset your password.";
     if (/email not confirmed/i.test(m)) return "Please confirm your email first. Check your inbox (and spam folder) for the link we sent.";
-    if (/already registered|already exists/i.test(m)) return "An account with this email already exists. Sign in instead, or reset your password.";
+    if (/already registered|already exists/i.test(m)) return "This email already has an account, perhaps from one of our partner learning services. Use the Sign in tab with that password (or reset it), and we will ask you for a few details the first time.";
     if (/rate limit|too many/i.test(m)) return "Too many attempts just now. Please wait a few minutes and try again.";
     if (/password/i.test(m) && /(6|8|characters|short|weak)/i.test(m)) return "Please choose a stronger password of at least 8 characters.";
     if (/fetch|network/i.test(m)) return "We could not reach the sign-in service. Check your connection and try again.";
@@ -43,6 +43,20 @@
     auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: "implicit" }
   });
   window.CAW_SB = sb;
+
+  /* ---------- shared: reader profile ---------- */
+  // Accounts are shared with partner apps, so a signed-in person may have no Caribbean AI Watch profile yet.
+  async function hasProfile(user) {
+    try {
+      var r = await sb.from("caw_readers").select("full_name").eq("id", user.id).maybeSingle();
+      if (r.error) return { ok: true, name: "" }; // do not lock people out on a lookup error
+      return { ok: !!r.data, name: (r.data && r.data.full_name) || "" };
+    } catch (e) { return { ok: true, name: "" }; }
+  }
+  function nextPage() {
+    var next = new URLSearchParams(location.search).get("next");
+    return next && /^[a-z0-9-]+\.html$/i.test(next) ? next : "";
+  }
 
   /* ---------- shared: header account link ---------- */
   function paintNav(session) {
@@ -77,20 +91,29 @@
       b.addEventListener("click", function (e) { e.preventDefault(); show(b.getAttribute("data-la-show")); var f = $("#" + b.getAttribute("data-la-show") + " input"); if (f) f.focus(); });
     });
 
-    var signedIn = $("#la-signed-in"), forms = $("#la-forms");
+    var signedIn = $("#la-signed-in"), forms = $("#la-forms"), profile = $("#la-profile");
+    // the profile form reuses the register form's country and sector lists
+    [["#rg-country", "#pf-country"], ["#rg-sector", "#pf-sector"]].forEach(function (p) {
+      var from = $(p[0]), to = $(p[1]);
+      if (from && to) to.innerHTML = from.innerHTML;
+    });
     async function paint() {
       var s = (await sb.auth.getSession()).data.session;
       paintNav(s);
       if (s) {
-        forms.hidden = true; signedIn.hidden = false;
-        var who = s.user.email, name = "";
-        try {
-          var r = await sb.from("caw_readers").select("full_name").eq("id", s.user.id).maybeSingle();
-          if (r.data && r.data.full_name) name = r.data.full_name;
-        } catch (e) { /* ignore */ }
-        $("#la-who").textContent = name ? name + " (" + who + ")" : who;
+        forms.hidden = true;
+        var who = s.user.email, pf = await hasProfile(s.user);
+        if (!pf.ok) {
+          signedIn.hidden = true; profile.hidden = false;
+          $("#la-pf-who").textContent = who;
+          var nm = $("#pf-name");
+          if (!nm.value && s.user.user_metadata && s.user.user_metadata.full_name) nm.value = String(s.user.user_metadata.full_name).slice(0, 120);
+          return;
+        }
+        profile.hidden = true; signedIn.hidden = false;
+        $("#la-who").textContent = pf.name ? pf.name + " (" + who + ")" : who;
       } else {
-        forms.hidden = false; signedIn.hidden = true;
+        forms.hidden = false; signedIn.hidden = true; profile.hidden = true;
       }
     }
 
@@ -136,8 +159,8 @@
         var res = await sb.auth.signInWithPassword({ email: f.email.value.trim(), password: f.password.value });
         if (res.error) throw res.error;
         f.reset();
-        var next = new URLSearchParams(location.search).get("next");
-        if (next && /^[a-z0-9-]+\.html$/i.test(next)) { location.href = next; return; }
+        var next = nextPage();
+        if (next && (await hasProfile(res.data.user)).ok) { location.href = next; return; }
         say(msg, "", ""); paint();
       } catch (err) { say(msg, friendly(err), "err"); }
       busy(btn, false);
@@ -174,6 +197,36 @@
     $("#la-signout").addEventListener("click", async function () {
       await sb.auth.signOut(); paint();
     });
+    $("#la-pf-signout").addEventListener("click", async function () {
+      await sb.auth.signOut(); paint();
+    });
+
+    // Finish profile (the account already existed in a partner app)
+    $("#la-pf-form").addEventListener("submit", async function (e) {
+      e.preventDefault();
+      var f = e.target, msg = $("#la-pf-msg"), btn = $("button[type=submit]", f);
+      var name = f.full_name.value.trim();
+      if (!name) return say(msg, "Please enter your name.", "err");
+      if (!f.country.value || !f.sector.value) return say(msg, "Please choose your country and sector.", "err");
+      if (!f.terms.checked) return say(msg, "Please agree to the privacy notice to continue.", "err");
+      busy(btn, true, "Saving…"); say(msg, "");
+      try {
+        var s = (await sb.auth.getSession()).data.session;
+        if (!s) throw new Error("Your sign-in has expired. Please sign in again.");
+        var res = await sb.from("caw_readers").insert({
+          id: s.user.id, full_name: name, organisation: f.organisation.value.trim() || null,
+          country: f.country.value, sector: f.sector.value,
+          consent_terms: true, consent_updates: !!f.updates.checked
+        });
+        if (res.error && !/duplicate|23505/i.test(res.error.message + " " + res.error.code)) throw res.error;
+        busy(btn, false);
+        var next = nextPage();
+        if (next) { location.href = next; return; }
+        say(msg, "", ""); paint();
+        return;
+      } catch (err) { say(msg, friendly(err), "err"); }
+      busy(btn, false);
+    });
 
     sb.auth.onAuthStateChange(function (event) {
       if (event === "PASSWORD_RECOVERY") {
@@ -194,10 +247,13 @@
     async function paint() {
       var s = (await sb.auth.getSession()).data.session;
       paintNav(s);
+      var ready = !!s && (await hasProfile(s.user)).ok;
       $$(".la-gate-out").forEach(function (el) { el.hidden = !!s; });
-      $$(".la-gate-in").forEach(function (el) { el.hidden = !s; });
+      $$(".la-gate-in").forEach(function (el) { el.hidden = !ready; });
+      $$(".la-gate-profile").forEach(function (el) { el.hidden = !s || ready; });
       var st = $("#la-status");
-      if (st) st.textContent = s ? "Signed in as " + s.user.email + "." : "Free registration is needed to download PDFs.";
+      if (st) st.textContent = !s ? "Free registration is needed to download PDFs."
+        : ready ? "Signed in as " + s.user.email + "." : "Signed in as " + s.user.email + ". Please finish your free profile to download.";
     }
     items.forEach(function (card) {
       var btn = $(".la-dl", card), msg = $(".la-msg", card);
