@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — Caribbean AI Watch</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23FFD21F'/><circle cx='50' cy='50' r='14' fill='%23071A5C'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=20261215n">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><b>Caribbean AI Watch</b></a>
+    <nav class="links" aria-label="Site">
+      <a href="publications.html">Publications</a><a href="account.html">My account</a>
+      <a href="index.html" class="nav-cta">Back to the Watch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band ft-hero" aria-labelledby="ad-h">
+    <div class="wrap">
+      <p class="eyebrow">Private</p>
+      <h1 id="ad-h" class="dg-title">Readers and downloads</h1>
+      <p class="world-lede">Only the site owner can see this page's data. Everyone else sees nothing.</p>
+    </div>
+  </section>
+
+  <section class="band salt" aria-label="Admin">
+    <div class="wrap" id="ad-root">
+      <noscript><p class="la-msg err">Please turn on JavaScript.</p></noscript>
+      <p id="ad-status" class="la-msg" role="status" aria-live="polite">Checking your access…</p>
+
+      <div id="ad-signin" class="la-card la-wrap" hidden>
+        <h2>Sign in first</h2>
+        <p>Sign in with your Caribbean AI Watch reader account to open the admin view.</p>
+        <p><a class="btn dark" href="account.html?next=admin.html">Sign in</a></p>
+      </div>
+
+      <div id="ad-denied" class="la-card la-wrap" hidden>
+        <h2>No admin access</h2>
+        <p>You are signed in as <b id="ad-who"></b>, but this account is not an administrator.</p>
+        <p><button type="button" class="la-link" id="ad-signout">Sign out</button></p>
+      </div>
+
+      <div id="ad-panel" hidden>
+        <div class="ad-bar">
+          <p class="fine">Signed in as <b id="ad-who2"></b> · updated <span id="ad-time"></span></p>
+          <div class="ad-actions">
+            <button type="button" class="btn dark" id="ad-refresh">Refresh</button>
+            <button type="button" class="btn" id="ad-csv">Download readers (CSV)</button>
+            <button type="button" class="btn" id="ad-copy">Copy mailing-list emails</button>
+            <button type="button" class="la-link" id="ad-signout2">Sign out</button>
+          </div>
+          <p id="ad-copy-msg" class="la-msg" role="status" aria-live="polite"></p>
+        </div>
+
+        <ul class="ad-tiles" id="ad-tiles" aria-label="Totals"></ul>
+
+        <div class="ad-split">
+          <div class="la-card"><h2>By country</h2><ol class="ad-bars" id="ad-country"></ol></div>
+          <div class="la-card"><h2>By sector</h2><ol class="ad-bars" id="ad-sector"></ol></div>
+        </div>
+
+        <div class="la-card ad-table-card">
+          <h2>Readers</h2>
+          <label for="ad-search">Search name, email, organisation or country</label>
+          <input id="ad-search" type="search" autocomplete="off">
+          <p class="fine" id="ad-count"></p>
+          <div class="ad-scroll" tabindex="0" role="region" aria-label="Readers table">
+            <table class="ad-table">
+              <thead><tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Organisation</th><th scope="col">Country</th><th scope="col">Sector</th><th scope="col">Updates</th><th scope="col">Confirmed</th><th scope="col">Joined</th><th scope="col">Downloads</th></tr></thead>
+              <tbody id="ad-rows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="la-card ad-table-card">
+          <h2>Recent downloads</h2>
+          <ol class="ad-recent" id="ad-recent"></ol>
+        </div>
+
+        <p class="fine">Reader details are personal data. Keep exports private, use the mailing list only for readers who ticked "Email me", and follow the <a href="privacy.html">privacy notice</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><p class="credit">Created by Dr. Rohan Jowallah</p><p class="fine">AI Consultant and Keynote Speaker.</p></div>
+    <p class="fine"><a href="privacy.html">Privacy notice</a>.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="js/library-auth.js?v=20261215n"></script>
+<script src="js/admin.js?v=20261215n"></script>
+</body>
+</html>
