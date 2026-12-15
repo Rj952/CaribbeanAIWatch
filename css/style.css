@@ -488,3 +488,19 @@ body.still .ticker p{padding-left:0;display:inline}
 .ck-actions .btn:disabled{opacity:.5;cursor:not-allowed}
 @media (max-width:900px){.ck-layout{grid-template-columns:1fr}.ck-side{position:static}.ck-item{grid-template-columns:1fr}}
 @media print{.alertbar,.top,.ft-hero,.brief-band,.foot,.ck-actions,.ck-tool{display:none!important}.ck-layout{display:block}.ck-side{position:static}.ck-result{background:#fff;color:#000;border:1px solid #000}.ck-result h3{color:#000}.ck-item{break-inside:avoid}}
+/* Where to report */
+.rp-first{background:#fff;border:1px solid rgba(5,14,51,.12);border-left:6px solid #FF3B52;border-radius:var(--r);padding:18px 22px;margin-bottom:28px}
+.rp-first h3{font:400 1.5rem var(--display);margin:0 0 6px}.rp-first ol{margin:0;padding-left:22px}.rp-first li{margin:8px 0}
+.rp-table{background:#fff;border:1px solid rgba(5,14,51,.12);border-radius:var(--r);overflow:hidden}
+.rp-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px;padding:12px 18px;border-top:1px solid rgba(5,14,51,.1)}
+.rp-row:first-child{border-top:0}.rp-hd{background:var(--ink);color:#fff;font:700 .78rem var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.rp-countries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rp-c{background:#fff;border:1px solid rgba(5,14,51,.12);border-top:5px solid var(--cobalt);border-radius:var(--r);padding:16px 18px}
+.rp-c h4{font:400 1.4rem var(--display);margin:0 0 8px}
+.rp-c dl{margin:0}.rp-c dt{font:700 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#4A5280;margin-top:10px}
+.rp-c dd{margin:3px 0 0;font-size:.97rem}.rp-c a{color:var(--cobalt);font-weight:600}
+.rp-c dd a[href^="tel"]{font-size:1.1rem;font-weight:700}
+.rp-other{border-top-color:var(--sun)}.rp-other p{margin:8px 0;font-size:.95rem}
+.rp-table a{color:var(--cobalt);font-weight:600}
+@media (max-width:900px){.rp-countries{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.rp-countries,.rp-row{grid-template-columns:1fr}.rp-row{gap:4px}.rp-hd{display:none}}
