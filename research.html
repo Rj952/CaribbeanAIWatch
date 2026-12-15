@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Research Library — Caribbean AI Watch</title>
+<meta name="description" content="Free-to-read research papers on artificial intelligence and the Caribbean, sorted by topic and refreshed every week from OpenAlex.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23FFD21F'/><circle cx='50' cy='50' r='14' fill='%23071A5C'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=20261215j">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><b>Caribbean AI Watch</b></a>
+    <nav class="links" aria-label="Site">
+      <a href="#library">Library</a><a href="checklist.html">Checklist</a><a href="rules.html">World rules</a><a href="threats.html">Threats</a>
+      <a href="index.html" class="nav-cta">Back to the Watch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band ft-hero" aria-labelledby="rs-h">
+    <div class="wrap">
+      <p class="eyebrow">Open Research Library</p>
+      <h1 id="rs-h" class="dg-title">Free research on AI and the Caribbean</h1>
+      <p class="world-lede">Every paper here is free to read: no paywall, no login. They come from OpenAlex, an open index of more than 250 million scholarly works, and each one is about both AI and the Caribbean. The list refreshes every week.</p>
+      <p class="fine" style="color:#D5DBF5" id="rs-updated">Loading the library…</p>
+    </div>
+  </section>
+
+  <section id="library" class="band salt" aria-labelledby="rsl-h">
+    <div class="wrap">
+      <h2 id="rsl-h" class="visually-hidden">Library</h2>
+      <div class="rs-tools">
+        <label class="visually-hidden" for="rs-q">Search papers</label>
+        <input id="rs-q" class="ck-tool rs-q" type="search" placeholder="Search: Jamaica, teachers, hurricane…" autocomplete="off">
+        <label class="visually-hidden" for="rs-sort">Sort</label>
+        <select id="rs-sort" class="rs-sort">
+          <option value="focus">Caribbean-focused first</option>
+          <option value="new">Newest first</option>
+          <option value="cites">Most cited</option>
+        </select>
+      </div>
+      <div class="rs-chips" id="rs-chips" role="group" aria-label="Filter by topic"></div>
+      <label class="rs-focus"><input type="checkbox" id="rs-focus"> Only papers centred on a Caribbean country or the region</label>
+      <p class="rs-count" id="rs-count" role="status" aria-live="polite"></p>
+      <ol class="rs-list" id="rs-list"></ol>
+      <p class="rs-more-wrap"><button class="btn ghost" id="rs-more" type="button" hidden>Show more</button></p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="rsa-h">
+    <div class="wrap">
+      <div class="sec-head"><div><p class="eyebrow">About this library</p><h2 id="rsa-h">How papers are chosen</h2></div></div>
+      <div class="ft-boxes">
+        <div class="box"><h3>Free to read</h3><p>Only open-access work is listed. Links go to the publisher, a university repository or arXiv.</p></div>
+        <div class="box"><h3>Really about both</h3><p>A paper must name AI and a Caribbean place in its title, or several times in its summary. Passing mentions are left out.</p></div>
+        <div class="box"><h3>Checked, not endorsed</h3><p>Listing is not endorsement. Some items are preprints that have not yet been peer reviewed, and are marked as such.</p></div>
+      </div>
+      <p class="fine" style="margin-top:14px">Written a paper we've missed? <a id="rs-mail" href="#">Send us the link</a>. Data: <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex</a> (CC0).</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><p class="credit">Created by Dr. Rohan Jowallah</p><p class="fine">AI Consultant and Keynote Speaker.</p></div>
+    <p class="fine">Summaries are the authors' own abstracts, shortened. Updated weekly.</p>
+  </div>
+</footer>
+
+<script src="data/papers.js?v=20261215j"></script>
+<script src="js/framework.js?v=20261215j"></script>
+<script src="js/research.js?v=20261215j"></script>
+</body>
+</html>
