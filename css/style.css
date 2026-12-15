@@ -442,3 +442,49 @@ nav.links a{white-space:nowrap}
 .band:not(.salt) .ft-explain>div>h3,.band:not(.salt) .ft-explain>div>p,.band:not(.salt) .ft-list{color:#EEF2FF}
 .ft-side .ft-steps li{margin:8px 0}
 .ft-tile b{color:#050E33}
+/* warning bar: paused or reduced-motion stays one readable line, scrollable sideways */
+.ticker{min-width:0}
+.alert-inner{flex-wrap:wrap}
+.ticker{flex:1 1 260px}
+body.still .ticker{white-space:nowrap;overflow-x:auto;mask-image:none;scrollbar-width:thin;padding-bottom:2px}
+body.still .ticker p{padding-left:0;display:inline}
+@media (prefers-reduced-motion:reduce){.ticker{white-space:nowrap;overflow-x:auto}.ticker p{display:inline}}
+@media (max-width:700px){.ticker{flex-basis:100%;order:3}}
+/* AI buying checklist */
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ck-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:28px;align-items:start}
+.ck-tool-l{display:block;font-weight:700;margin-bottom:6px}.ck-tool-l span{font-weight:400;color:#4A5280}
+.ck-tool{width:100%;padding:12px 14px;border:2px solid rgba(5,14,51,.2);border-radius:10px;font:inherit;margin-bottom:22px;background:#fff}
+.ck-tool:focus{outline:3px solid var(--cobalt);outline-offset:1px}
+.ck-area{border:0;padding:0;margin:0 0 26px}
+.ck-area legend{font:400 1.55rem/1.15 var(--display);margin-bottom:10px;padding:0}
+.ck-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;background:#fff;border:1px solid rgba(5,14,51,.12);border-radius:var(--r);padding:14px 16px;margin-bottom:10px}
+.ck-q p{margin:0}.ck-q p:first-child{font-weight:600}
+.ck-why{font-size:.9rem;color:#4A5280;margin-top:4px!important}
+.ck-must{display:inline-block;font:700 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;background:#050E33;color:var(--sun);padding:3px 7px;border-radius:999px;vertical-align:2px}
+.ck-opts{display:flex;gap:6px}
+.ck-opt{position:relative;cursor:pointer}
+.ck-opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.ck-opt span{display:block;padding:8px 12px;border-radius:999px;border:2px solid rgba(5,14,51,.25);font-size:.88rem;font-weight:600;white-space:nowrap;background:#fff}
+.ck-opt input:focus-visible+span{outline:3px solid var(--cobalt);outline-offset:2px}
+.ck-opt.yes input:checked+span{background:#2FD47F;border-color:#1E9E5C;color:#050E33}
+.ck-opt.no input:checked+span{background:#FF3B52;border-color:#C81E33;color:#fff}
+.ck-opt.unsure input:checked+span{background:#FFD21F;border-color:#C9A100;color:#050E33}
+.ck-side{position:sticky;top:96px;display:grid;gap:14px}
+.ck-result{border-radius:var(--r);padding:20px;background:var(--ink);color:#EEF2FF;border-top:6px solid #8A94C8}
+.ck-result h3{font:400 1.7rem/1.1 var(--display);color:#fff;margin:4px 0 10px}
+.ck-result.red{border-top-color:#FF3B52}.ck-result.amber{border-top-color:#FFD21F}.ck-result.green{border-top-color:#2FD47F}
+.ck-result p{margin:8px 0 0}
+.ck-track{height:8px;background:rgba(255,255,255,.15);border-radius:99px;overflow:hidden}
+.ck-track span{display:block;height:100%;width:0;background:var(--sun);transition:width .3s}
+.ck-score{font:700 .8rem var(--mono);color:var(--sun)}
+.ck-asks-box{background:#fff;border:1px solid rgba(5,14,51,.12);border-radius:var(--r);padding:18px}
+.ck-asks-box h3{font:400 1.3rem var(--display);margin:0 0 8px}
+.ck-asks-box ol{padding-left:20px;margin:0 0 12px;max-height:340px;overflow:auto}
+.ck-asks-box li{margin:7px 0;font-size:.93rem}
+.ck-none{list-style:none;margin-left:-20px!important;color:#4A5280}
+.ck-actions{display:flex;flex-wrap:wrap;gap:8px}
+.ck-asks-box .btn.ghost{color:#050E33;border-color:rgba(5,14,51,.35)}
+.ck-actions .btn:disabled{opacity:.5;cursor:not-allowed}
+@media (max-width:900px){.ck-layout{grid-template-columns:1fr}.ck-side{position:static}.ck-item{grid-template-columns:1fr}}
+@media print{.alertbar,.top,.ft-hero,.brief-band,.foot,.ck-actions,.ck-tool{display:none!important}.ck-layout{display:block}.ck-side{position:static}.ck-result{background:#fff;color:#000;border:1px solid #000}.ck-result h3{color:#000}.ck-item{break-inside:avoid}}
