@@ -496,7 +496,7 @@ body.still .ticker p{padding-left:0;display:inline}
 .rp-row:first-child{border-top:0}.rp-hd{background:var(--ink);color:#fff;font:700 .78rem var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .rp-countries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .rp-c{background:#fff;border:1px solid rgba(5,14,51,.12);border-top:5px solid var(--cobalt);border-radius:var(--r);padding:16px 18px}
-.rp-c h4{font:400 1.4rem var(--display);margin:0 0 8px}
+.rp-c h4,.rp-c .rp-h{font:400 1.4rem var(--display);margin:0 0 8px}
 .rp-c dl{margin:0}.rp-c dt{font:700 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#4A5280;margin-top:10px}
 .rp-c dd{margin:3px 0 0;font-size:.97rem}.rp-c a{color:var(--cobalt);font-weight:600}
 .rp-c dd a[href^="tel"]{font-size:1.1rem;font-weight:700}
@@ -530,3 +530,26 @@ body.still .ticker p{padding-left:0;display:inline}
 .rs-read{margin-left:auto;font-weight:700;color:var(--cobalt);white-space:nowrap}
 .rs-more-wrap{text-align:center;margin-top:18px}
 @media (max-width:640px){.rs-item{padding:14px}.rs-read{margin-left:0;width:100%}}
+/* Jobs page */
+.jb-stats .ft-tile{display:flex;flex-direction:column}
+.jb-n{font:400 2.4rem/1 var(--display);color:var(--cobalt);margin-bottom:6px}
+.jb-why{font-size:.92rem;margin:0 0 6px;opacity:.85}
+.jb-who .ft-tile ul{margin:6px 0 0;padding-left:18px}.jb-who .ft-tile li{margin:6px 0;font-size:.95rem}
+.jb-who .ft-tile a{color:var(--cobalt);font-weight:700}
+/* Cite this page (footer) */
+.cite{grid-column:1/-1;border:1px solid var(--line);border-radius:var(--r);padding:0;margin-top:6px;background:rgba(255,255,255,.03)}
+.cite summary{cursor:pointer;padding:14px 18px;font:700 .82rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--sun);list-style:none}
+.cite summary::-webkit-details-marker{display:none}
+.cite summary::before{content:"+ ";}.cite[open] summary::before{content:"– ";}
+.cite summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.cite-body{padding:0 18px 16px}
+.cite-row{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:12px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.cite-k{margin:0;font:700 .75rem var(--mono);letter-spacing:.08em;color:#fff;padding-top:3px}
+.cite-t{margin:0;color:#E6EAFA;font-size:.93rem;line-height:1.5;overflow-wrap:anywhere}
+pre.cite-t{font:.8rem/1.5 var(--mono);white-space:pre-wrap}
+.cite-copy{background:transparent;border:1px solid var(--sun);color:var(--sun);border-radius:999px;padding:5px 14px;font:700 .8rem var(--sans);cursor:pointer;min-width:74px}
+.cite-copy:hover{background:var(--sun);color:var(--night)}
+.cite-copy:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.cite-note{margin:8px 0 0}
+@media (max-width:640px){.cite-row{grid-template-columns:1fr}.cite-copy{justify-self:start}}
+@media print{.cite{display:none}}
