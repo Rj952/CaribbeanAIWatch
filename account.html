@@ -43,6 +43,28 @@
         <p class="fine">To change your details or delete your account, email <a href="mailto:caribbeanaiready@gmail.com">caribbeanaiready@gmail.com</a>.</p>
       </div>
 
+      <div id="la-profile" class="la-card" hidden>
+        <h2>Finish your free profile</h2>
+        <p>You are signed in as <b id="la-pf-who"></b>. This email already had an account with one of our partner learning services, so we just need a few details for Caribbean AI Watch before you can download publications.</p>
+        <form id="la-pf-form" novalidate>
+          <label for="pf-name">Full name</label>
+          <input id="pf-name" name="full_name" autocomplete="name" maxlength="120" required>
+          <div class="la-two">
+            <div><label for="pf-org">Organisation (optional)</label>
+            <input id="pf-org" name="organisation" autocomplete="organization" maxlength="160"></div>
+            <div><label for="pf-country">Country</label>
+            <select id="pf-country" name="country" required></select></div>
+          </div>
+          <label for="pf-sector">Sector</label>
+          <select id="pf-sector" name="sector" required></select>
+          <label class="la-check"><input type="checkbox" name="terms" required> I have read the <a href="privacy.html" target="_blank" rel="noopener">privacy notice</a> and agree to my details being stored to give me access to publications.</label>
+          <label class="la-check"><input type="checkbox" name="updates"> Email me when new Caribbean AI Watch publications are released (optional; you can stop at any time).</label>
+          <button class="btn dark" type="submit">Save and continue</button>
+          <p id="la-pf-msg" class="la-msg" role="status" aria-live="polite"></p>
+        </form>
+        <p><button type="button" class="la-link" id="la-pf-signout">Sign out</button></p>
+      </div>
+
       <div id="la-newpw" class="la-card" hidden>
         <h2>Choose a new password</h2>
         <form id="la-newpw-form" novalidate>
@@ -162,7 +184,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="js/framework.js?v=20261215m"></script>
-<script src="js/library-auth.js?v=20261215m"></script>
+<script src="js/library-auth.js?v=20261215o"></script>
 <script src="js/cite.js?v=20261215m"></script>
 </body>
 </html>
