@@ -5,7 +5,7 @@
   if (!foot) return;
 
   const SITE = "Caribbean AI Watch";
-  const BASE = "https://rj952.github.io/CaribbeanAIWatch/";
+  const BASE = "https://caribbeanaiwatch.com/";
   const YEAR = 2026; // year the current content was published or last revised
   const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 

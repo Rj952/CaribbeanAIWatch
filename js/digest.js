@@ -7,7 +7,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const DAY = 86400000;
   const SITE = location.protocol.startsWith("http") && !/localhost|127\.0\.0\.1/.test(location.host)
-    ? new URL(".", location.href).href : "https://rj952.github.io/CaribbeanAIWatch/";
+    ? new URL(".", location.href).href : "https://caribbeanaiwatch.com/";
   const CONTACT = (window.FW && FW.BRAND && FW.BRAND.contactEmail) || "";
   const CREDIT = "Framework inspired by Dr. Rohan Jowallah, AI Consultant and Keynote Speaker";
   let NEWS = window.NEWS_DATA || { items: [], global: [] };
