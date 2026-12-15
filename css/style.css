@@ -362,7 +362,7 @@ body.still .spot .pulse{animation:none;opacity:.5}
 
 /* Frontier threats page */
 .ft-hero{background:radial-gradient(ellipse at 80% 0,#3A0F2E 0,var(--night) 60%)}
-.ft-jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.ft-jump{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:22px}
 .ft-card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:#EEF2FF;background:rgba(255,255,255,.05);border:1px solid var(--line2);border-top:5px solid #FF3B52;border-radius:var(--r);padding:18px}
 .ft-card.kids{border-top-color:var(--sun)}
 .ft-card b{font:400 1.45rem/1.1 var(--display);color:#fff}
@@ -439,3 +439,6 @@ nav.links a{white-space:nowrap}
 .ft-more{margin:18px 0 0}.ft-more a{color:var(--sun);font-weight:700}
 @media (max-width:1000px){.rl-cells{grid-template-columns:repeat(2,minmax(0,1fr))}.rl-why,.rl-countries{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.rl-cells,.rl-why,.rl-countries{grid-template-columns:1fr}}
+.band:not(.salt) .ft-explain>div>h3,.band:not(.salt) .ft-explain>div>p,.band:not(.salt) .ft-list{color:#EEF2FF}
+.ft-side .ft-steps li{margin:8px 0}
+.ft-tile b{color:#050E33}
