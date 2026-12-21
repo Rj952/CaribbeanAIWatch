@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:21Z",
+ "updated": "2026-12-21T20:25Z",
  "source": "OpenAlex (openalex.org), open-access works only",
  "topics": [
   {
@@ -45,7 +45,7 @@
    "type": "article",
    "url": "https://www.castledown.com/journals/aile/article/download/aile.2026.104107/1198",
    "doi": "https://doi.org/10.29140/aile.2026.104107",
-   "cites": 4,
+   "cites": 5,
    "summary": "Generative Artificial Intelligence (GenAI) continues to reshape educational practices, particularly within foreign language (FL) teaching and learning. Although research on GenAI in education has expanded globally, studies within the Caribbean remain limited despite the region’s distinctive multilingual…",
    "topics": [
     "education",
@@ -55,18 +55,19 @@
    "lang": "en"
   },
   {
-   "title": "Coral Intel: a YOLOv8 deep learning framework for monitoring Caribbean corals",
-   "authors": "Elvin Cordero, Clark E. Sherman, Priyanka Yadav et al.",
+   "title": "Artificial intelligence-enabled early warning systems for public health preparedness: perspectives of senior public health leaders in a Small Island Developing State",
+   "authors": "Letetia Mary Addison, Shalini Pooransingh, Loren De Freitas",
    "year": 2026,
-   "date": "2026-06-05",
-   "source": "Intelligent Marine Technology and Systems",
+   "date": "2026-08-13",
+   "source": "Frontiers in Public Health",
    "type": "article",
-   "url": "https://link.springer.com/content/pdf/10.1007/s44295-026-00107-5.pdf",
-   "doi": "https://doi.org/10.1007/s44295-026-00107-5",
-   "cites": 4,
-   "summary": "This study evaluated the performance of YOLOv8 object detection framework for identifying Caribbean scleractinian corals in underwater imagery. A dataset of 10373 coral images, expanded to 32423 images via augmentation, was used to train genus- and species-level models spanning 59 taxa. In the held-out test imagery…",
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1931303/pdf",
+   "doi": "https://doi.org/10.3389/fpubh.2026.1931303",
+   "cites": 2,
+   "summary": "Purpose: Artificial intelligence-enabled early warning systems (AI-EWS) are increasingly recognised as tools for strengthening public health preparedness and education in climate-vulnerable settings. However, limited empirical evidence exists on how public health leaders perceive their use in practice. This study…",
    "topics": [
-    "climate"
+    "health",
+    "education"
    ],
    "focus": true,
    "lang": "en"
@@ -93,7 +94,7 @@
    "authors": "Akhilesh Daljeet Bacchoo, Anthony Bonello",
    "year": 2026,
    "date": "2026-11-25",
-   "source": "International Journal of Technology Management and Humanities",
+   "source": "International Journal of Technology, Management and Humanities",
    "type": "article",
    "url": "https://ijtmh.com/index.php/ijtmh/article/download/551/526",
    "doi": "https://doi.org/10.21590/ijtmh.12.4.551",
@@ -142,7 +143,7 @@
   },
   {
    "title": "Community Learning Ledgers for Cancer Navigation in Small Island Developing States",
-   "authors": "Allana Roach, Amy Amow, Rajini Haraksingh et al.",
+   "authors": "Allana Roach, Amy Amow, Rajini Rani Haraksingh et al.",
    "year": 2026,
    "date": "2026-08-18",
    "source": "medRxiv",
@@ -154,24 +155,6 @@
    "topics": [
     "health",
     "governance"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
-   "title": "Artificial intelligence-enabled early warning systems for public health preparedness: perspectives of senior public health leaders in a Small Island Developing State",
-   "authors": "Letetia Mary Addison, Shalini Pooransingh, Loren De Freitas",
-   "year": 2026,
-   "date": "2026-08-13",
-   "source": "Frontiers in Public Health",
-   "type": "article",
-   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1931303/pdf",
-   "doi": "https://doi.org/10.3389/fpubh.2026.1931303",
-   "cites": 1,
-   "summary": "Purpose: Artificial intelligence-enabled early warning systems (AI-EWS) are increasingly recognised as tools for strengthening public health preparedness and education in climate-vulnerable settings. However, limited empirical evidence exists on how public health leaders perceive their use in practice. This study…",
-   "topics": [
-    "health",
-    "education"
    ],
    "focus": true,
    "lang": "en"
@@ -190,6 +173,23 @@
    "topics": [
     "education",
     "governance"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
+  {
+   "title": "United States economic outlook: the implications for Latin America and the Caribbean of artificial intelligence and its impact on the United States economy",
+   "authors": "",
+   "year": 2026,
+   "date": "2026-12-16",
+   "source": "DIGITAL REPOSITORY Economic Commission for Latin America and the Caribbean (United Nations)",
+   "type": "book",
+   "url": "https://repositorio.cepal.org/bitstreams/877ecf22-c04f-4c92-bf14-e357645072c1/download",
+   "doi": "",
+   "cites": 0,
+   "summary": "Artificial intelligence (AI) is reshaping the United States economy, driving a surge in investment in data centres, computing equipment and software that has become an important source of economic growth, but whose benefits remain concentrated in capital-intensive activities, while the large share of imported…",
+   "topics": [
+    "economy"
    ],
    "focus": true,
    "lang": "en"
@@ -297,6 +297,24 @@
    "topics": [
     "economy",
     "climate"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
+  {
+   "title": "AI Adoption in the Caribbean: A Comparative Analysis of Belize, Barbados, Jamaica, and Trinidad & Tobago",
+   "authors": "David Anastacio Garcia, Immanuel Garcia",
+   "year": 2026,
+   "date": "2026-10-28",
+   "source": "Journal of Belizean Research",
+   "type": "article",
+   "url": "https://jobr.ub.edu.bz/index.php/ubrj/article/download/166/53",
+   "doi": "https://doi.org/10.83857/jobr.v4i2.166",
+   "cites": 0,
+   "summary": "This research looks at how quickly Belize is adopting Artificial Intelligence (AI) in relation to regional leaders Jamaica, Trinidad and Tobago, and Barbados. It uses the Unified Theory of Acceptance and Use of Technology (UTAUT) to assess government policies, how developed the laws are, and how prepared the overall…",
+   "topics": [
+    "governance",
+    "economy"
    ],
    "focus": true,
    "lang": "en"
@@ -464,7 +482,7 @@
   },
   {
    "title": "Artificial intelligence for sexual, reproductive and maternal health in Latin America and the Caribbean: a scoping review",
-   "authors": "Martín Sabán, Denise Zavala, Adolfo Rubinstein et al.",
+   "authors": "Martín Sabán, Denise Zavala, Adolfo Luis Rubinstein et al.",
    "year": 2026,
    "date": "2026-07-05",
    "source": "Journal of Obstetrics and Gynaecology",
@@ -488,7 +506,7 @@
    "type": "article",
    "url": "https://mededu.jmir.org/2025/1/e63353/PDF",
    "doi": "https://doi.org/10.2196/63353",
-   "cites": 55,
+   "cites": 56,
    "summary": "Background: Standardized patients (SPs) have been crucial in medical education, offering realistic patient interactions to students. Despite their benefits, SP training is resource-intensive and access can be limited. Advances in artificial intelligence (AI), particularly with large language models such as ChatGPT…",
    "topics": [
     "education",
@@ -506,11 +524,28 @@
    "type": "article",
    "url": "https://i-jli.org/index.php/journal/article/download/210/58",
    "doi": "https://doi.org/10.54855/ijli.25421",
-   "cites": 12,
+   "cites": 13,
    "summary": "Both the Covid-19 pandemic and the emergence of ChatGPT have influenced technology integration in teaching and learning. In Jamaica, few studies have examined the impact of ChatGPT on students’ learning and academic performance; however, no known research has specifically addressed its effects on foreign language (FL)…",
    "topics": [
     "education",
     "culture"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
+  {
+   "title": "Detection Rate of Diabetic Retinopathy Before and After Implementation of Autonomous AI-based Fundus Photograph Analysis in a Resource-Limited Area in Belize",
+   "authors": "Houri Esmaeilkhanian, Karen G. Gutierrez, David J. Myung et al.",
+   "year": 2025,
+   "date": "2025-03-01",
+   "source": "Clinical ophthalmology",
+   "type": "article",
+   "url": "https://www.dovepress.com/article/download/101381",
+   "doi": "https://doi.org/10.2147/opth.s490473",
+   "cites": 12,
+   "summary": "Purpose: To evaluate the use of an autonomous artificial intelligence (AI)-based device to screen for diabetic retinopathy (DR) and to evaluate the frequency of diabetes mellitus (DM) and DR in an under-resourced population served by the Stanford Belize Vision Clinic (SBVC). Patients and Methods: The records of all…",
+   "topics": [
+    "health"
    ],
    "focus": true,
    "lang": "en"
@@ -528,23 +563,6 @@
    "summary": "Artificial Intelligence (AI) has attracted special academic attention recently due to its potent capabilities across various application domains. Defined as the ability of computer systems to perform tasks with human-like intelligence, AI encompasses visual perception, speech recognition, decision-making, translation…",
    "topics": [
     "general"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
-   "title": "Detection Rate of Diabetic Retinopathy Before and After Implementation of Autonomous AI-based Fundus Photograph Analysis in a Resource-Limited Area in Belize",
-   "authors": "Houri Esmaeilkhanian, Karen G. Gutierrez, David J. Myung et al.",
-   "year": 2025,
-   "date": "2025-03-01",
-   "source": "Clinical ophthalmology",
-   "type": "article",
-   "url": "https://www.dovepress.com/article/download/101381",
-   "doi": "https://doi.org/10.2147/opth.s490473",
-   "cites": 10,
-   "summary": "Purpose: To evaluate the use of an autonomous artificial intelligence (AI)-based device to screen for diabetic retinopathy (DR) and to evaluate the frequency of diabetes mellitus (DM) and DR in an under-resourced population served by the Stanford Belize Vision Clinic (SBVC). Patients and Methods: The records of all…",
-   "topics": [
-    "health"
    ],
    "focus": true,
    "lang": "en"
@@ -602,59 +620,6 @@
    "lang": "en"
   },
   {
-   "title": "Automated Mapping of Post-Storm Roof Damage Using Deep Learning and Aerial Imagery: A Case Study in the Caribbean",
-   "authors": "Maja Kucharczyk, Paul R. Nesbit, Chris H. Hugenholtz",
-   "year": 2025,
-   "date": "2025-10-16",
-   "source": "Remote Sensing",
-   "type": "article",
-   "url": "https://doi.org/10.3390/rs17203456",
-   "doi": "https://doi.org/10.3390/rs17203456",
-   "cites": 5,
-   "summary": "Roof damage caused by hurricanes and other storms needs to be rapidly identified and repaired to help communities recover from catastrophic events and support the well-being of residents. Traditional, ground-based inspections are time-consuming but have recently been expedited via manual interpretation of remote…",
-   "topics": [
-    "climate"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
-   "title": "Democratising Artificial Intelligence for Pandemic Preparedness and Global Governance in Latin American and Caribbean Countries",
-   "authors": "Ulisses Nunes da Rocha, Robson Parmezan Bonidia, Jude Dzevela Kong et al.",
-   "year": 2025,
-   "date": "2025-10-01",
-   "source": "Microbial Biotechnology",
-   "type": "article",
-   "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1751-7915.70256",
-   "doi": "https://doi.org/10.1111/1751-7915.70256",
-   "cites": 5,
-   "summary": "Infectious diseases continue to pose a significant global health challenge, necessitating innovative approaches for predicting outbreaks, detecting variants, conducting contact tracing, discovering new drugs and managing misinformation. Artificial intelligence (AI) has significantly supported work in these areas…",
-   "topics": [
-    "health",
-    "governance"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
-   "title": "Investigating Students’ AI Usage Through the Community of Inquiry (CoI) Framework: A Mixed-Method Study in the Caribbean Region",
-   "authors": "Sharlene Baksh",
-   "year": 2025,
-   "date": "2025-08-11",
-   "source": "SDGs Studies Review",
-   "type": "article",
-   "url": "https://sdgstudies.org/magazine/article/download/36/3",
-   "doi": "https://doi.org/10.37497/sdgs.v6istudies.36",
-   "cites": 5,
-   "summary": "Purpose: This study investigates how tertiary-level students in the Caribbean use artificial intelligence (AI) tools in academic practices, examining pedagogical and behavioural factors that influence technology acceptance and learning engagement. Methodology: A convergent mixed-methods design combined survey data (n…",
-   "topics": [
-    "education",
-    "governance"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
    "title": "Global insights: ChatGPT's influence on academic and research writing, creativity, and plagiarism policies",
    "authors": "Muhammad Abid Malik, Amjad Islam Amjad, Sarfraz Aslam et al.",
    "year": 2024,
@@ -663,7 +628,7 @@
    "type": "article",
    "url": "https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2024.1486832/pdf",
    "doi": "https://doi.org/10.3389/frma.2024.1486832",
-   "cites": 92,
+   "cites": 94,
    "summary": "Introduction: The current study explored the influence of Chat Generative Pre-Trained Transformer (ChatGPT) on the concepts, parameters, policies, and practices of creativity and plagiarism in academic and research writing. Methods: Data were collected from 10 researchers from 10 different countries (Australia, China…",
    "topics": [
     "education",
@@ -717,7 +682,7 @@
    "type": "review",
    "url": "https://jmir.org/api/download?alt_name=ai_v3i1e64593_app2.pdf&filename=a149a49518ac0f3cc63454bf60b4f9df.pdf",
    "doi": "https://doi.org/10.2196/64593",
-   "cites": 35,
+   "cites": 36,
    "summary": "BACKGROUND: Endometriosis is a chronic gynecological condition that affects a significant portion of women of reproductive age, leading to debilitating symptoms such as chronic pelvic pain and infertility. Despite advancements in diagnosis and management, patient education remains a critical challenge. With the rapid…",
    "topics": [
     "health",
@@ -735,10 +700,28 @@
    "type": "article",
    "url": "https://www.mdpi.com/2072-4292/16/3/542/pdf?version=1706690195",
    "doi": "https://doi.org/10.3390/rs16030542",
-   "cites": 33,
+   "cites": 35,
    "summary": "Mangrove forests are a biodiverse ecosystem known for a wide variety of crucial ecological services, including carbon sequestration, coastal erosion control, and prevention of saltwater intrusion. Given the ecological importance of mangrove forests, a comprehensive and up-to-date mangrove extent mapping at broad…",
    "topics": [
     "climate"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
+  {
+   "title": "Opportunity or Threat: Investigating Faculty Readiness to Adopt Artificial Intelligence in Higher Education",
+   "authors": "Grace-Anne Jackman, Ian Alwyn Marshall, Troy Carrington",
+   "year": 2024,
+   "date": "2024-01-01",
+   "source": "Caribbean Journal of Education and Development",
+   "type": "article",
+   "url": "https://caribed.scholasticahq.com/article/141311.pdf",
+   "doi": "https://doi.org/10.46425/cjed1201029055",
+   "cites": 19,
+   "summary": "Artificial Intelligence (AI) is increasingly being integrated into higher education, providing opportunities to enhance teaching and learning through personalised instruction, automated assessments, and data–driven insights. However, faculty members’ readiness to integrate AI into their teaching practices plays a…",
+   "topics": [
+    "education",
+    "governance"
    ],
    "focus": true,
    "lang": "en"
@@ -761,24 +744,6 @@
    "lang": "en"
   },
   {
-   "title": "Opportunity or Threat: Investigating Faculty Readiness to Adopt Artificial Intelligence in Higher Education",
-   "authors": "Grace-Anne Jackman, Ian Alwyn Marshall, Troy Carrington",
-   "year": 2024,
-   "date": "2024-01-01",
-   "source": "Caribbean Journal of Education and Development",
-   "type": "article",
-   "url": "https://caribed.scholasticahq.com/article/141311.pdf",
-   "doi": "https://doi.org/10.46425/cjed1201029055",
-   "cites": 17,
-   "summary": "Artificial Intelligence (AI) is increasingly being integrated into higher education, providing opportunities to enhance teaching and learning through personalised instruction, automated assessments, and data–driven insights. However, faculty members’ readiness to integrate AI into their teaching practices plays a…",
-   "topics": [
-    "education",
-    "governance"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
    "title": "Identification of putative coral pathogens in endangered Caribbean staghorn coral using machine learning",
    "authors": "Jason D. Selwyn, Brecia A. Despard, Miles V. Vollmer et al.",
    "year": 2024,
@@ -787,7 +752,7 @@
    "type": "article",
    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1462-2920.16700",
    "doi": "https://doi.org/10.1111/1462-2920.16700",
-   "cites": 15,
+   "cites": 16,
    "summary": "Coral diseases contribute to the rapid decline in coral reefs worldwide, and yet coral bacterial pathogens have proved difficult to identify because 16S rRNA gene surveys typically identify tens to hundreds of disease-associate bacteria as putative pathogens. An example is white band disease (WBD), which has killed up…",
    "topics": [
     "health",
@@ -814,24 +779,6 @@
    "lang": "en"
   },
   {
-   "title": "An Economic Analysis for the Use of Artificial Intelligence in Screening for Diabetic Retinopathy in Trinidad and Tobago",
-   "authors": "Ryan R Ramoutar",
-   "year": 2024,
-   "date": "2024-03-07",
-   "source": "Cureus",
-   "type": "review",
-   "url": "https://assets.cureus.com/uploads/review_article/pdf/234750/20240308-6533-1kgru6e.pdf",
-   "doi": "https://doi.org/10.7759/cureus.55745",
-   "cites": 8,
-   "summary": "This is a systematic review of 25 publications on the topics of the prevalence and cost of diabetic retinopathy (DR) in Trinidad and Tobago, the cost of traditional methods of screening for DR, and the use and cost of artificial intelligence (AI) in screening for DR. Analysis of these publications was used to identify…",
-   "topics": [
-    "health",
-    "economy"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
    "title": "Caribbean Artificial Intelligence Policy Roadmap",
    "authors": "UNESCO, Erica Simmons, Andrea M. Davis",
    "year": 2024,
@@ -840,10 +787,28 @@
    "type": "book",
    "url": "https://doi.org/10.58338/telf3157",
    "doi": "https://doi.org/10.58338/telf3157",
-   "cites": 7,
+   "cites": 12,
    "summary": "The swift rise of Artificial Intelligence (AI) brings both promising opportunities and significant challenges for Small Island Developing States (SIDS). The Caribbean AI Policy Roadmap is designed to preserve the region’s distinctive identity, safe-guard its citizens, and stimulate economic growth. By adopting…",
    "topics": [
     "governance"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
+  {
+   "title": "An Economic Analysis for the Use of Artificial Intelligence in Screening for Diabetic Retinopathy in Trinidad and Tobago",
+   "authors": "Ryan R Ramoutar",
+   "year": 2024,
+   "date": "2024-03-07",
+   "source": "Cureus",
+   "type": "review",
+   "url": "https://assets.cureus.com/uploads/review_article/pdf/234750/20240308-6533-1kgru6e.pdf",
+   "doi": "https://doi.org/10.7759/cureus.55745",
+   "cites": 9,
+   "summary": "This is a systematic review of 25 publications on the topics of the prevalence and cost of diabetic retinopathy (DR) in Trinidad and Tobago, the cost of traditional methods of screening for DR, and the use and cost of artificial intelligence (AI) in screening for DR. Analysis of these publications was used to identify…",
+   "topics": [
+    "health",
+    "economy"
    ],
    "focus": true,
    "lang": "en"
@@ -857,7 +822,7 @@
    "type": "article",
    "url": "https://assets.cureus.com/uploads/original_article/pdf/154384/20230705-14743-lpkcic.pdf",
    "doi": "https://doi.org/10.7759/cureus.41399",
-   "cites": 61,
+   "cites": 62,
    "summary": "INTRODUCTION: ChatGPT is a Large Language Model (LLM) which allows for natural language processing and interactions with users in a conversational style. Since its release in 2022, it has had a significant impact in many occupational fields, including medical education. We sought to gain insight into the extent and…",
    "topics": [
     "education",
@@ -892,7 +857,7 @@
    "type": "article",
    "url": "https://bmjophth.bmj.com/content/bmjophth/8/1/e001491.full.pdf",
    "doi": "https://doi.org/10.1136/bmjophth-2023-001491",
-   "cites": 24,
+   "cites": 26,
    "summary": "OBJECTIVE: Several artificial intelligence (AI) systems for diabetic retinopathy screening have been validated but there is limited evidence on their performance in real-world settings. This study aimed to assess the performance of an AI software deployed within the diabetic retinopathy screening programme in…",
    "topics": [
     "health"
@@ -944,7 +909,7 @@
    "type": "review",
    "url": "https://www.frontiersin.org/articles/10.3389/fmedt.2022.1007822/pdf",
    "doi": "https://doi.org/10.3389/fmedt.2022.1007822",
-   "cites": 33,
+   "cites": 37,
    "summary": "Next-generation medicine encompasses different concepts related to healthcare models and technological developments. In Latin America and the Caribbean, healthcare systems are quite different between countries, and cancer control is known to be insufficient and inefficient considering socioeconomically discrepancies.…",
    "topics": [
     "health"
@@ -961,7 +926,7 @@
    "type": "article",
    "url": "https://www.mdpi.com/2225-1154/10/4/48/pdf?version=1647947553",
    "doi": "https://doi.org/10.3390/cli10040048",
-   "cites": 26,
+   "cites": 27,
    "summary": "Responding to infrastructural damage in the aftermath of natural disasters at a national, regional, and local level poses a significant challenge. Damage to road networks, clean water supply, and sanitation infrastructures, as well as social amenities like schools and hospitals, exacerbates the circumstances. As safe…",
    "topics": [
     "climate",
@@ -996,7 +961,7 @@
    "type": "article",
    "url": "https://www.mdpi.com/2072-4292/13/3/379/pdf?version=1611716095",
    "doi": "https://doi.org/10.3390/rs13030379",
-   "cites": 31,
+   "cites": 32,
    "summary": "Changes in land-use and land-cover, including both agricultural expansion and the establishment of protected areas, have altered the landscape pattern and extent of forest and wetland cover in the tropics. In Central America, land-use and land-cover change is also threatening the cultural resources of the region’s…",
    "topics": [
     "culture",
@@ -1014,7 +979,7 @@
    "type": "article",
    "url": "https://drc.bmj.com/content/bmjdrc/9/1/e001889.full.pdf",
    "doi": "https://doi.org/10.1136/bmjdrc-2020-001889",
-   "cites": 25,
+   "cites": 26,
    "summary": "INTRODUCTION: We aimed to identify clusters of people with type 2 diabetes mellitus (T2DM) and to assess whether the frequency of these clusters was consistent across selected countries in Latin America and the Caribbean (LAC). RESEARCH DESIGN AND METHODS: We analyzed 13 population-based national surveys in nine…",
    "topics": [
     "general"
@@ -1048,7 +1013,7 @@
    "type": "article",
    "url": "https://www.frontiersin.org/articles/10.3389/fphar.2019.01550/pdf",
    "doi": "https://doi.org/10.3389/fphar.2019.01550",
-   "cites": 63,
+   "cites": 67,
    "summary": "Despite some previous examples of successful application to the field of pharmacogenomics, the utility of machine learning (ML) techniques for warfarin dose predictions in Caribbean Hispanic patients has yet to be fully evaluated. This study compares seven ML methods to predict warfarin dosing in Caribbean Hispanics.…",
    "topics": [
     "health"
@@ -1065,7 +1030,7 @@
    "type": "article",
    "url": "https://digitalcommons.chapman.edu/context/economics_articles/article/1253/viewcontent/Open_Data_For_Algorithms.pdf",
    "doi": "https://doi.org/10.1080/02681102.2020.1811945",
-   "cites": 39,
+   "cites": 40,
    "summary": "Several methods have been proposed for using satellite imagery to model poverty. These include poverty mapping using convolutional neural networks applied either directly or using transfer learning to high resolution satellite images, or combinations of methods that combine satellite imagery with standard methods.…",
    "topics": [
     "general"
@@ -1082,7 +1047,7 @@
    "type": "article",
    "url": "https://www.nature.com/articles/s41598-019-48909-4.pdf",
    "doi": "https://doi.org/10.1038/s41598-019-48909-4",
-   "cites": 210,
+   "cites": 217,
    "summary": "We implemented Machine Learning (ML) techniques to advance the study of sperm whale (Physeter macrocephalus) bioacoustics. This entailed employing Convolutional Neural Networks (CNNs) to construct an echolocation click detector designed to classify spectrograms generated from sperm whale acoustic data according to the…",
    "topics": [
     "general"
@@ -1099,7 +1064,7 @@
    "type": "article",
    "url": "https://doi.org/10.7717/peerj.6842",
    "doi": "https://doi.org/10.7717/peerj.6842",
-   "cites": 76,
+   "cites": 77,
    "summary": "Recently, Caribbean coasts have experienced atypical massive arrivals of pelagic Sargassum with negative consequences both ecologically and economically. Based on deep learning techniques, this study proposes a novel algorithm for floating and accumulated pelagic Sargassum detection along the coastline of Quintana…",
    "topics": [
     "climate"
@@ -1126,28 +1091,11 @@
    "lang": "en"
   },
   {
-   "title": "Perceived sustainability outcomes of generative artificial intelligence in small and medium sized enterprises",
-   "authors": "Priscilla Bahaw, Preeya Mohan, Desta Syoum et al.",
-   "year": 2026,
-   "date": "2026-05-31",
-   "source": "Discover Sustainability",
-   "type": "article",
-   "url": "https://doi.org/10.1007/s43621-026-03552-8",
-   "doi": "https://doi.org/10.1007/s43621-026-03552-8",
-   "cites": 3,
-   "summary": "While generative AI is widely recognized for improving efficiency, limited research explains how it may relate to sustainability, particularly through the mechanisms that generate societal value. Existing studies often focus on either perceptions or high-level outcomes, with less attention to the processes linking…",
-   "topics": [
-    "general"
-   ],
-   "focus": false,
-   "lang": "en"
-  },
-  {
    "title": "Evaluación de proyecto en la industria del tabaco con inteligencia artificial en Cuba",
    "authors": "Natacha Coca Bernal, Mayara Fátima Doumbouya Plaza, Elizabeth María Liste Marrero et al.",
    "year": 2026,
    "date": "2026-12-07",
-   "source": "Revista 3i Ingeniería Innovación Investigación",
+   "source": "Revista 3i Ingeniería, Innovación, Investigación",
    "type": "article",
    "url": "https://revista3i.com/index.php/home/article/download/221/361",
    "doi": "https://doi.org/10.70448/revista3i.v5i2.221",
@@ -1273,7 +1221,7 @@
    "type": "article",
    "url": "https://link.springer.com/content/pdf/10.1186/s40249-025-01273-0.pdf",
    "doi": "https://doi.org/10.1186/s40249-025-01273-0",
-   "cites": 37,
+   "cites": 38,
    "summary": "BACKGROUND: Distinguishing between non-severe and severe dengue is crucial for timely intervention and reducing morbidity and mortality. World Health Organization (WHO)-recommended warning signs offer a practical approach for clinicians but have limited sensitivity and specificity. This study aims to evaluate machine…",
    "topics": [
     "health",
@@ -1291,7 +1239,7 @@
    "type": "article",
    "url": "https://link.springer.com/content/pdf/10.1007/s11069-025-07396-9.pdf",
    "doi": "https://doi.org/10.1007/s11069-025-07396-9",
-   "cites": 21,
+   "cites": 23,
    "summary": "The development of machine learning (ML) and deep learning (DL) models for landslide susceptibility remains challenging in part due to the limited availability of comprehensive slope failure records, shortage of real-time soil moisture, and saturation measurements, uncertainties in precipitation data accuracy, and…",
    "topics": [
     "climate"
@@ -1308,11 +1256,28 @@
    "type": "article",
    "url": "https://i-jeh.com/index.php/ijeh/article/download/314/200",
    "doi": "https://doi.org/10.58557/(ijeh).v5i2.314",
-   "cites": 13,
+   "cites": 14,
    "summary": "ChatGPT – the more competent non-biological other – continues to dominate discussions across universities worldwide, with varying views posited for both its inclusion and exclusion in the academic space. Over the past year, several Higher Education Institutions (HEIs) have tested and implemented policies to guide the…",
    "topics": [
     "education",
     "governance"
+   ],
+   "focus": false,
+   "lang": "en"
+  },
+  {
+   "title": "Revealing resilience: AI anomaly detection driven design considerations for Cyber Physical Systems supporting critical infrastructures in Small Island Developing States",
+   "authors": "A. M. Si Mohammed, Daniel Goitia, Sharique Ahmad et al.",
+   "year": 2025,
+   "date": "2025-09-30",
+   "source": "Insights into Regional Development",
+   "type": "article",
+   "url": "https://jssidoi.org/ird/article/download/212",
+   "doi": "https://doi.org/10.70132/p6489444663",
+   "cites": 9,
+   "summary": "Ensuring the resilience of Cyber Physical Systems (CPSs) has emerged as a critical priority, particularly for small island developing states (SIDS) and low-resource regions such as the Caribbean. These systems, which tightly couple sensing, computation, and control, are increasingly vulnerable to operational…",
+   "topics": [
+    "security"
    ],
    "focus": false,
    "lang": "en"
@@ -1353,18 +1318,18 @@
    "lang": "en"
   },
   {
-   "title": "Revealing resilience: AI anomaly detection driven design considerations for Cyber Physical Systems supporting critical infrastructures in Small Island Developing States",
-   "authors": "A. M. Si Mohammed, Daniel Goitia, Sharique Ahmad et al.",
-   "year": 2025,
-   "date": "2025-09-30",
-   "source": "Insights into Regional Development",
+   "title": "Mapping and Monitoring of the Invasive Species Dichrostachys cinerea (Marabú) in Central Cuba Using Landsat Imagery and Machine Learning (1994–2022)",
+   "authors": "Alexey Valero-Jorge, Roberto González–De Zayas, Felipe Matos Pupo et al.",
+   "year": 2024,
+   "date": "2024-02-24",
+   "source": "Remote Sensing",
    "type": "article",
-   "url": "https://jssidoi.org/ird/article/download/212",
-   "doi": "https://doi.org/10.70132/p6489444663",
-   "cites": 8,
-   "summary": "Ensuring the resilience of Cyber Physical Systems (CPSs) has emerged as a critical priority, particularly for small island developing states (SIDS) and low-resource regions such as the Caribbean. These systems, which tightly couple sensing, computation, and control, are increasingly vulnerable to operational…",
+   "url": "https://doi.org/10.3390/rs16050798",
+   "doi": "https://doi.org/10.3390/rs16050798",
+   "cites": 18,
+   "summary": "Invasive plants are a serious problem in island ecosystems and are the main cause of the extinction of endemic species. Cuba is located within one of the hotspots of global biodiversity, which, coupled with high endemism and the impacts caused by various disturbances, makes it a region particularly sensitive to…",
    "topics": [
-    "security"
+    "general"
    ],
    "focus": false,
    "lang": "en"
@@ -1383,23 +1348,6 @@
    "topics": [
     "health",
     "security"
-   ],
-   "focus": false,
-   "lang": "en"
-  },
-  {
-   "title": "Mapping and Monitoring of the Invasive Species Dichrostachys cinerea (Marabú) in Central Cuba Using Landsat Imagery and Machine Learning (1994–2022)",
-   "authors": "Alexey Valero-Jorge, Roberto González–De Zayas, Felipe Matos Pupo et al.",
-   "year": 2024,
-   "date": "2024-02-24",
-   "source": "Remote Sensing",
-   "type": "article",
-   "url": "https://doi.org/10.3390/rs16050798",
-   "doi": "https://doi.org/10.3390/rs16050798",
-   "cites": 16,
-   "summary": "Invasive plants are a serious problem in island ecosystems and are the main cause of the extinction of endemic species. Cuba is located within one of the hotspots of global biodiversity, which, coupled with high endemism and the impacts caused by various disturbances, makes it a region particularly sensitive to…",
-   "topics": [
-    "general"
    ],
    "focus": false,
    "lang": "en"
@@ -1431,7 +1379,7 @@
    "type": "article",
    "url": "https://revinformatica.sld.cu/index.php/rcim/article/download/624/pdf",
    "doi": "",
-   "cites": 14,
+   "cites": 15,
    "summary": "Introducción: El creciente desarrollo computacional ocurrido en los últimos años, así como el acceso a gran número de datos (Big Data) ha posibilitado la explotación de los recursos informáticos para el desarrollo de algoritmos que aumentan la calidad y alcance de la inteligencia artificial (IA), la cual está tomando…",
    "topics": [
     "health",
@@ -1442,7 +1390,7 @@
   },
   {
    "title": "Machine Learning-Based Rockfalls Detection with 3D Point Clouds, Example in the Montserrat Massif (Spain)",
-   "authors": "Laura Blanco, D. García-Sellés, Marta Guinau et al.",
+   "authors": "Laura Blanco, David García-Sellés, Marta Guinau et al.",
    "year": 2022,
    "date": "2022-09-01",
    "source": "Remote Sensing",
@@ -1459,14 +1407,14 @@
   },
   {
    "title": "Deep Learning for Automated Detection and Identification of Migrating American Eel Anguilla rostrata from Imaging Sonar Data",
-   "authors": "Xiaoqin Zang, Tianzhixi Yin, Zhangshuan Hou et al.",
+   "authors": "Xiaoqin Zang, Tianzhixi Yin, Zhangshuan Jason Hou et al.",
    "year": 2021,
    "date": "2021-07-07",
    "source": "Remote Sensing",
    "type": "article",
    "url": "https://www.mdpi.com/2072-4292/13/14/2671/pdf?version=1625658707",
    "doi": "https://doi.org/10.3390/rs13142671",
-   "cites": 32,
+   "cites": 33,
    "summary": "Adult American eels (Anguilla rostrata) are vulnerable to hydropower turbine mortality during outmigration from growth habitat in inland waters to the ocean where they spawn. Imaging sonar is a reliable and proven technology for monitoring of fish passage and migration; however, there is no efficient automated method…",
    "topics": [
     "economy"
@@ -1492,6 +1440,23 @@
    "lang": "en"
   },
   {
+   "title": "Una mirada a la inteligencia artificial frente a la COVID-19 en Cuba",
+   "authors": "Rafael Del Bello, María Matilde García Lorenzo, Alejandro Ramón-Hernández et al.",
+   "year": 2020,
+   "date": "2020-12-13",
+   "source": "Revista Cubana de Transformación Digital",
+   "type": "article",
+   "url": "https://rctd.uic.cu/rctd/article/download/92/25",
+   "doi": "",
+   "cites": 8,
+   "summary": "The global COVID 19 pandemic has affected all the world in 2020. Cuba has suffered due to this pandemic, despite its reduced incidence with respect to other countries due to the national efforts against this situation. Aligned with the efforts of the global science, Artificial Intelligence has been used to face COVID.…",
+   "topics": [
+    "health"
+   ],
+   "focus": false,
+   "lang": "es"
+  },
+  {
    "title": "Exploratory analysis of machine learning approaches for surveillance of Zika‐associated birth defects",
    "authors": "Richard Lusk, John Zimmerman, Kelley VanMaldeghem et al.",
    "year": 2020,
@@ -1508,23 +1473,6 @@
    ],
    "focus": false,
    "lang": "en"
-  },
-  {
-   "title": "Una mirada a la inteligencia artificial frente a la COVID-19 en Cuba",
-   "authors": "Rafael Del Bello, María Matilde García Lorenzo, Alejandro Ramón-Hernández et al.",
-   "year": 2020,
-   "date": "2020-12-13",
-   "source": "Revista Cubana de Transformación Digital",
-   "type": "article",
-   "url": "https://rctd.uic.cu/rctd/article/download/92/25",
-   "doi": "",
-   "cites": 6,
-   "summary": "The global COVID 19 pandemic has affected all the world in 2020. Cuba has suffered due to this pandemic, despite its reduced incidence with respect to other countries due to the national efforts against this situation. Aligned with the efforts of the global science, Artificial Intelligence has been used to face COVID.…",
-   "topics": [
-    "health"
-   ],
-   "focus": false,
-   "lang": "es"
   }
  ]
 }
