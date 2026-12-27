@@ -1,9 +1,20 @@
 {
- "fetched_at": "2026-12-26T16:17:40Z",
+ "fetched_at": "2026-12-27T01:26:44Z",
  "max_age_days": 7,
- "count": 19,
+ "count": 21,
  "errors": [],
  "items": [
+  {
+   "id": "2aa21e7b32ad",
+   "title": "Rogers warns Canadian internet and TV customers of cyber incident",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96Nzh6QmFaT09NemplWFNYd2NmNjdrWkVLaVZmSlN2a3B5b3IyZ0o4TC01NGkzdVBTODRVVW04NTFXZC1UbjJXdWsteGpkSHh4VzVLdFkzVEpOZTRaSk5jWnBHdE9pUENoQWhTT1IxODBsRVpyeExHQmMzdVZmUQ?oc=5",
+   "source": "Antigua News",
+   "published": "2026-12-26T21:41:30Z",
+   "summary": "",
+   "sectors": [
+    "risk"
+   ]
+  },
   {
    "id": "6f09690bfa3d",
    "title": "Orlando Health cyberattack disrupts patient services as hospital system battles AI-enabled threat",
@@ -100,11 +111,37 @@
    ]
   },
   {
+   "id": "1c49ec6fb201",
+   "title": "Can Belize Cash in on AI Without Straining Its Resources?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjZDQW10UUhzaWZlZDRPR2VZTm5qWk4wMmRrNWFHRTlMVDNzSlNObk9yd0NUZE50TVh5djZjWlpqUnpEcTVoaWhjTUpJdnI0N2JHN0wxbWl3Q2M4cmJKcWNYeGpJa2kzaXNwaEZiek93T29tOEYyajV1QmpqMHJ0bVlvM05BSlNCd3h1S2Jtb2Y?oc=5",
+   "source": "Greater Belize Media",
+   "published": "2026-12-24T21:36:53Z",
+   "summary": "",
+   "sectors": [
+    "agriculture",
+    "education",
+    "general",
+    "health",
+    "tourism"
+   ]
+  },
+  {
    "id": "1ad2e721a569",
    "title": "Grenada among 4 Eastern Caribbean countries advancing cybercrime laws",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEpIVDdxcmF2LVE3ZG4weFFWOExpZVFUa29RRmM0SGRMaGpnWWhGNWFvYUdfelJoTE1SVHlydmRHbDlBN0pOSzl0V3Z2bXFIa0FCMmlkejBCZUktZmE1V3E0eTFyVGtaQnJ2dDR4T0FKVEZtaWQtNmduRkluc3lRcVJnamluZGRUU1NWTTZ6dVNBaTdnQ3dhN1F5R3BoV1RmZDkw?oc=5",
    "source": "NOW Grenada",
    "published": "2026-12-23T13:57:42Z",
+   "summary": "",
+   "sectors": [
+    "risk"
+   ]
+  },
+  {
+   "id": "146b0fd415ab",
+   "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVHFiSkhrd3F0Uk4wdXBoanpaVXF0M0dPTkttYlk1cXNuTUVNWHBlWHY3aXdPN2RGbFEwZThZcEcyVnFRbnhjVzNDZS0yY3g0MVpaZXNLbE1FWlVfbGhxcVQ2ZVczNFFHenNqTFRmZTBQMFpVOEpNcGRJVHVSTk83TTZma1NDa3V2ZGtMYXZZYnpmV1c1bjU4V0ROQmZ5eGxqdVF0b1VDRldmU2JJSGgtRjdUeEwtbzM5N0VvNA?oc=5",
+   "source": "Jamaica Gleaner",
+   "published": "2026-12-23T09:33:01Z",
    "summary": "",
    "sectors": [
     "risk"
@@ -167,8 +204,7 @@
    "published": "2026-12-21T19:17:50Z",
    "summary": "",
    "sectors": [
-    "general",
-    "tourism"
+    "general"
    ]
   },
   {
@@ -217,21 +253,30 @@
    "sectors": [
     "risk"
    ]
-  },
-  {
-   "id": "632166e22904",
-   "title": "Second Google engineer resigns publicly citing AI safety concerns",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUlNmUUJEd295bTZyXzJVMERiSHQwM0dZanNWUHliaVFzTnVaTDhOUzdvMFV6SGhJTGNUMHNGaUl2UEJDYVc1VDJuT3BjQ1BYQS1EMHluN0lCRjRrV05fUUh6dEM1VkxTX1RaX2szNlh5WTd4c3F6YXhlWENROGNzMjZDZmZrWnZoYmZqbFU4SkloZTY5anlTS0pFT3k0TWU0eWl2RmQ2MlZ6Z09GQ2tfam1PT3E?oc=5",
-   "source": "Jamaica Gleaner",
-   "published": "2026-12-19T18:48:02Z",
-   "summary": "",
-   "sectors": [
-    "general"
-   ]
   }
  ],
  "global_count": 60,
  "global": [
+  {
+   "id": "6e7182e39263",
+   "title": "Chats with strangers, ‘rise and grind’ AI agents and a ‘poop knife’: 19 podcasts to get you through long summer drives",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXhvdXo4SGdYaUlWYS1TR2hmVUh4VG4wOGJCWGxIUTAyNDN6ckE0YmExZ1gtTnZ2dXBEd2lmb1AybFNVam1uMmlIZmlVdVNpOFo5ZVNDNzlrWnVfOVdIM09tQUtrc0ZiLXNaVF9wNVZhZFdJMHBmYjh4TDBUZVNOcks2QnVGVG9QRng4Z3A4cWREQUt1WU43SlVOY1FqUFBwQ0pGNmgxX2FnTlR6MVVieV9ySDBPc1ZwcUt4RFktWVpZNHB6SmdxVHNVOHdxc0w5WjlaVVBiM0dhQ01KREgzckZ0RS1VWDQ3VUJEN3V4Zw?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-27T00:58:00Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "665a06e1a94e",
+   "title": "Can the US block China’s access to AI chips?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzVjU1hWcVZhMkNSemdDaU1Ta1JJQndCVXhGcEczclExdXIwYjEybWJxRkczcXdFemprWjVpdWxSZ0tuaDZmQmYzeHdMS2FIN3I5M2lNTl8yOFJZNEFjZHYwVE1pWTRyNVFlN182cVcxUDgxekVaSUVVWnhaV3JIYWpDa2NlQ2VfYXZGaUZFMHBqUHlKenNkN1M2RkRTNlHSAaQBQVVfeXFMUGlxLWRzSTNoUHFHS296SzN5MUl0WE53WGxhQV85bmU2dVdrOXMyblp5RjBEU0VIS29rN0l5MUZDeDh6cEJDeHlBaGp2c3BodUNyMlN1cFVqTGRrMmxOVTJUR29EVy1IQmk3X1QyYnk2dDlZSUFGc0RjMDBvRzNiZDhPbFg3UDNwMEJxNmoxSU1yLVlmdlFUdDdjSnVFXzlDaWpMUGg?oc=5",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T19:06:19Z",
+   "topics": [
+    "tech"
+   ]
+  },
   {
    "id": "c9a5e6e94afc",
    "title": "If AI is so good, why is no one using it? | Eduardo Porter",
@@ -240,6 +285,16 @@
    "published": "2026-12-26T15:58:00Z",
    "topics": [
     "tech"
+   ]
+  },
+  {
+   "id": "a287e94dcc15",
+   "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1UzOURjSFk5OXVES0hVb2M3amxLdmF2YjU0MXZubk5FTW1DaUoxbmRXY25TdUhEMlpvdFU1UUZJd0p2QzJHYVI5R2gySTFtcGVLNVFsa050Q2RwTmZzaWhuVHhCTDVORkpiS1dfN0doZFMtSjJ3Zk4xcWhZZzNqRWx6bGhUMUlETFpIOXN2bUNJcHpva2Fv?oc=5",
+   "source": "DW",
+   "published": "2026-12-26T09:05:47Z",
+   "topics": [
+    "safety"
    ]
   },
   {
@@ -285,16 +340,6 @@
    ]
   },
   {
-   "id": "25e268247553",
-   "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-26T05:01:13Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
    "id": "1ac5f82d5b10",
    "title": "'The King and AI' and 'Cancer waiting time target missed'",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iQkVfUzIteGhzZWR3b1lMWFVOZG1FbWg3OTBDZHl1ZFRFYzE5Y0RsNjFSeWs3QzFOV1Y0NWtlT2NDRVU1QlR2SDlkRWFpaHpFbHQ1dDNQbjNIbzA?oc=5",
@@ -308,16 +353,6 @@
    "id": "c43e7abd4a71",
    "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5",
-   "source": "The Guardian",
-   "published": "2026-12-26T02:30:00Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
-   "id": "0e29c63d0ce6",
-   "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0Y3RFg2QUN0LUVLbDdzbEJUbVNBbW92TVQzZnBvdTVVZWttYkhFTXFvN0laSVpUNm5kN2hnQVo4QkV5UGR6aXpkVWZ3QzV6TjNOMXNPT3oxc1NHNDVsaDJjbzlZeFFFT21GOGQ4Wk1FckZPZDVtcEFtTW5PbEZsbkVMRDFHZ1VTN2hkUi1mQTBQc0hHSnlhV1ByaTg1RV84M1NmUDFVQjRHaWtmZlJaNkdmMUZaOHBZLUxhUUl3T2ExS05LSjlKN2pSV2s2dnZxUFE?oc=5",
    "source": "The Guardian",
    "published": "2026-12-26T02:30:00Z",
    "topics": [
@@ -385,16 +420,6 @@
    ]
   },
   {
-   "id": "a287e94dcc15",
-   "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1UzOURjSFk5OXVES0hVb2M3amxLdmF2YjU0MXZubk5FTW1DaUoxbmRXY25TdUhEMlpvdFU1UUZJd0p2QzJHYVI5R2gySTFtcGVLNVFsa050Q2RwTmZzaWhuVHhCTDVORkpiS1dfN0doZFMtSjJ3Zk4xcWhZZzNqRWx6bGhUMUlETFpIOXN2bUNJcHpva2Fv0gGXAUFVX3lxTE0zM0s4WmtZNldHdFRFRWFDUWtYeUtncmJDWEhmTnk3VkhybTUzbVRmb3BlWkNEN2ZLemhWeFNyWG00ZnpwWTJMcE9aaGpCRGF3OHFIUjFuNUUtazgwWHpLZ3h3SjhCZ1BNUkUxekx2LXlVS1BmdkZhR09iRWo0UjVwLWs4NUVOU2VzWUhHblZLVTRMS05iMXM?oc=5",
-   "source": "DW",
-   "published": "2026-12-25T21:01:56Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
    "id": "5f18058b6790",
    "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTlfTVJyaFJ0dERaRXpTT2ZHeEFScDJYaWdNWE5DVkpFV2NiZGRwTDdsNnBwZEtFZVVZSzJpNDM5Mm9rVzMtR0dUS3JhYmdFM3RnczZMRjR4bkhGWGgyRnNWd2d5Y1hmVkhlMUhiLVRQb0FGVTY0SEJfMWRiYzcyUkppbFg1cW9IazFVNEtqVno2ZWhDYUxyVTR6MDkwS0c1ZmNrTGdrNVFZOVlDRFlaSldaZ0QzNnBh?oc=5",
@@ -435,6 +460,16 @@
    ]
   },
   {
+   "id": "77444b0511e1",
+   "title": "AI in 2027: How worried and prepared should we be?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVp1aUpYRGYtWlVyMl9QdmJkc1hNTEhROC1FSmNiVVhzZTdtbUZLRHV4WVo1cWxsRXd1NGZXM1VYSGcyNjdYdEFXM0VsQTV1Y2pueXZDQVV5MWtWVExaWEFJRnFFQ09seDd3d2RDVmI0bE9qTjhfQl9SLXNsTS1Mb0Z6YzFRNzdlTWdOaA?oc=5",
+   "source": "Sky News",
+   "published": "2026-12-25T13:43:56Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
    "id": "878c9ba5ad25",
    "title": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5",
@@ -455,16 +490,6 @@
    ]
   },
   {
-   "id": "ed7379185efe",
-   "title": "How AI companies can avoid paying their fair share",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWxoU3NkYjl0ZFRKUk5TWnQzRU1YTVN1VWlSMFhmOUZwLU12U3pTRVBBUlRUWmMxMmtKOGN1NmxHcjF3YWpxQ0xrWVV5MUVUWmhSQm1aRC00VVpHUkc4RGxMcWJCbFVwTS1oeFVkN1JnSHVxd1R5VFh2aFJxY2RlOW1BdFMwOGZBc0hFSXg3Tm1nYTRtaWg4QkpPYXY4SlNWeWFNTGUyRllaMUwweDNROHJLYkc2czJ4?oc=5",
-   "source": "NPR",
-   "published": "2026-12-25T12:00:00Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
    "id": "3dd6826e45e4",
    "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw?oc=5",
@@ -475,6 +500,26 @@
    ]
   },
   {
+   "id": "25e268247553",
+   "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-25T10:12:00Z",
+   "topics": [
+    "safety"
+   ]
+  },
+  {
+   "id": "3c9967c1d6b2",
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-25T09:49:37Z",
+   "topics": [
+    "safety"
+   ]
+  },
+  {
    "id": "d7e92ccfbc6f",
    "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
@@ -482,16 +527,6 @@
    "published": "2026-12-25T09:03:34Z",
    "topics": [
     "tech"
-   ]
-  },
-  {
-   "id": "dd01adf7abaa",
-   "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-25T06:09:28Z",
-   "topics": [
-    "law"
    ]
   },
   {
@@ -546,21 +581,21 @@
    ]
   },
   {
-   "id": "3c9967c1d6b2",
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-24T17:56:00Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
    "id": "50fab5c56fb1",
    "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M?oc=5",
    "source": "CNN",
    "published": "2026-12-24T15:00:20Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "8bbae7fcf126",
+   "title": "AI can now help you shop for the most difficult person on your list",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZHlCbFI3S2dnZkF0c215REYtWlc1MElJaDNZYnNBcFVMZDZSc3ZpenNXZ3dUWExEVVU1eDRUaFBzMDA0b2o1Yk9IQ1UzTXN4Q2ljcVhRbWhCQ0lBLWx2V2kydFJFMGJacndnQWoyTGN2WERfbHNpT3JtUF8xemp0VzlBem9DV09xZzlFdXRZVGpDcE1J?oc=5",
+   "source": "CNN",
+   "published": "2026-12-24T12:02:27Z",
    "topics": [
     "tech"
    ]
@@ -621,6 +656,16 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5",
    "source": "Reuters",
    "published": "2026-12-24T02:27:00Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "470e2b82bdac",
+   "title": "AI agents planned their 'wedding' — can we call them conscious?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcFgxek5YMW45TTU5eEl0X0wyZ3lkQVJUemVFNU85S0hxVmlCSGx5WVNkdXc0Y29jTUVvVmxSWkdlQWh1N3Rzd3FQZ3EtcjFDUzUwb09RMWhqaVEyamtpb2ZzNHNRb2tWeEhUWUh2U2YwMXJjdjVwMzEtOWw2S2hPaDVCRXRjaTE3czVrX0IwWjBzTXRkMHZBbUg4Q2hCb3BBVmZXUF9R?oc=5",
+   "source": "NPR",
+   "published": "2026-12-23T23:12:34Z",
    "topics": [
     "tech"
    ]
@@ -687,16 +732,6 @@
    ]
   },
   {
-   "id": "fbd7cdfb2670",
-   "title": "HOW MUCH WAS SPENT ON THE AI RACE IN 2026?",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KUDlLSnZzTlVIMFVNX0dVU0JqbHNWWTBjaUREdTlveE5abnlGb01zdVhER2w2U2xRT3BlMU1vanpfb0M2amtIX005WkFIYXc5RkszSTRmVklqcERDM00tc0dsOVl0b0tE?oc=5",
-   "source": "Al Jazeera",
-   "published": "2026-12-23T06:26:15Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
    "id": "1dda49b5d3fc",
    "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
@@ -748,6 +783,16 @@
    ]
   },
   {
+   "id": "b3944e6fbdf9",
+   "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-22T19:06:10Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
    "id": "c626386a81a9",
    "title": "Fights over building power lines to data centers could test the question of who benefits from AI",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0RaU1hLdUk1clZNVFUyYzU0RzJhbUFmTng3eXhVUXVLcDVPUXdSZ3FnUW8yNUtiRS0tUWtPaVVUdEFTUWt4bE9pcnY2MXFGd2JGWTdWREF3YzJtOVpCa01wc0RGZ21fY3hRaHdZY0gzRFhvOVNLOVFWaVJRU3Z2ZS1PNWJBWlJyWEVHeGo4bE53Wm9XMlljX0hldkpRdjc2cm90NA?oc=5",
@@ -768,6 +813,16 @@
    ]
   },
   {
+   "id": "59401f15d664",
+   "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
+   "source": "AP",
+   "published": "2026-12-22T12:32:00Z",
+   "topics": [
+    "law"
+   ]
+  },
+  {
    "id": "4ce2bd9947e4",
    "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXlpb085Z3hVWGljNVVLdHJiZ2daN0V0WjhPV3JCVkh1cHVYSktES25aR3VtSmRJc2VjeEl3eUQ3NElYaHVrTjM1WlNLc3VJdWdEX2Z6VFV5dFREWWV6Rmx6cGpRakY5OW1HLW9DSkttZVpQUVU1NTlNQ2tTWGVhTDJhdkd0TjROenFZaW81Ry1nTVlPSmtLbnR1RldIbU1jUlN6a0R0ZFVPLU5jckZLZg?oc=5",
@@ -775,16 +830,6 @@
    "published": "2026-12-22T11:23:14Z",
    "topics": [
     "law"
-   ]
-  },
-  {
-   "id": "ab08c3f59469",
-   "title": "AI is trying to teach our kids about sex — and it’s terrifying",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUmxNSXF2c1IyV2xzRWg1OVJCRUg2RnpqMkUzZTVLanVQZ1ZKRjhWZFNpd2xVVG5lQkN3a0VKQk4zeWoyQkhxR2dRMnhGQ3VJOGtuRERKUmNUOFFRZkNUUzhsUVVaWmxnWTN6SUZYT01kc0xIby1jVXMwMDV4MUZ4S1BmeVVjT0U?oc=5",
-   "source": "CNN",
-   "published": "2026-12-22T09:02:51Z",
-   "topics": [
-    "tech"
    ]
   },
   {
@@ -808,16 +853,6 @@
    ]
   },
   {
-   "id": "6408cdc95074",
-   "title": "It's not that hard for AI to dig up your old blogs, secret accounts and family ties",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Zekt4MU1fX214N2dyUFl3U1lCUGRYeUc1encxTEdJTTVSR25MbGp3MFFuTHJmRU42MXBWRXNBaUc1dWg3X0g3ZkJGU3E3eDF2YnBZLTZ1UUFLY1l0Ri1aNGlvWDlXOHVzRk9BWnN6T3hobklRRlE?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-21T19:52:00Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
    "id": "e47bedeedcfa",
    "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5",
@@ -825,16 +860,6 @@
    "published": "2026-12-21T03:57:00Z",
    "topics": [
     "people"
-   ]
-  },
-  {
-   "id": "ecba4496b098",
-   "title": "Second Google engineer resigns publicly amid AI concerns",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
-   "source": "AP",
-   "published": "2026-12-19T19:26:00Z",
-   "topics": [
-    "tech"
    ]
   }
  ]
