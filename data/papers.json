@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:25Z",
+ "updated": "2026-12-28T21:40Z",
  "source": "OpenAlex (openalex.org), open-access works only",
  "topics": [
   {
@@ -36,6 +36,24 @@
   }
  ],
  "items": [
+  {
+   "title": "Unraveling mangrove degradation in Jardines de la Reina National Park, Cuba: Integration of Landsat-8, machine learning and environmental factors",
+   "authors": "Alexey Valero-Jorge, Roberto González–De Zayas, Angel Luis Becerra González et al.",
+   "year": 2026,
+   "date": "2026-01-01",
+   "source": "Remote Sensing Applications: Society and Environment",
+   "type": "article",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2352938525004148/pdf",
+   "doi": "https://doi.org/10.1016/j.rsase.2025.101861",
+   "cites": 6,
+   "summary": "Mangrove ecosystems are vital for coastal resilience, biodiversity, and climate regulation. This study assessed the spatial and temporal dynamics of mangrove cover in Jardines de la Reina National Park (JRNP), Cuba, between 2014 and 2024, using Landsat-8 imagery and five machine learning classifiers. Random Forest…",
+   "topics": [
+    "climate",
+    "health"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
   {
    "title": "From augmentation to transformation: Foreign language teachers’ perceptions of GenAI’s role in redefining teaching, learning, and assessment",
    "authors": "Oneil Nathaniel Madden, Jerónimo Paiva, Kevol Edwards et al.",
@@ -119,6 +137,24 @@
    "summary": "The Kingdom of the Netherlands comprises four countries: the Netherlands, Aruba, Curaçao, and Sint Maarten, as well as three public entities located on the islands of Bonaire, Sint Eustatius, and Saba. All these regions are former Dutch colonies and are located in the Global South. News coverage from former colonisers…",
    "topics": [
     "culture"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
+  {
+   "title": "REGIONAL DIMENSION OF ECONOMIC DEVELOPMENT IN THE CONTEXT OF ARTIFICIAL INTELLIGENCE IMPLEMENTATION IN PUBLIC ADMINISTRATION",
+   "authors": "Diana SHKUROPADSKA, Larysa Lebedeva, Kateryna NIKOLAIETS et al.",
+   "year": 2026,
+   "date": "2026-08-31",
+   "source": "Financial and credit activity problems of theory and practice",
+   "type": "article",
+   "url": "https://fkd.net.ua/index.php/fkd/article/download/5265/4682",
+   "doi": "https://doi.org/10.55643/fcaptp.4.69.2026.5265",
+   "cites": 1,
+   "summary": "The rapid advancement of artificial intelligence technologies and their growing application across various domains of public life are driving fundamental changes in approaches to public administration. Despite the increasing scholarly attention to AI integration in government, the regional dimension of economic…",
+   "topics": [
+    "economy",
+    "governance"
    ],
    "focus": true,
    "lang": "en"
@@ -409,24 +445,6 @@
    "lang": "en"
   },
   {
-   "title": "REGIONAL DIMENSION OF ECONOMIC DEVELOPMENT IN THE CONTEXT OF ARTIFICIAL INTELLIGENCE IMPLEMENTATION IN PUBLIC ADMINISTRATION",
-   "authors": "Diana SHKUROPADSKA, Larysa Lebedeva, Kateryna NIKOLAIETS et al.",
-   "year": 2026,
-   "date": "2026-08-31",
-   "source": "Financial and credit activity problems of theory and practice",
-   "type": "article",
-   "url": "https://fkd.net.ua/index.php/fkd/article/download/5265/4682",
-   "doi": "https://doi.org/10.55643/fcaptp.4.69.2026.5265",
-   "cites": 0,
-   "summary": "The rapid advancement of artificial intelligence technologies and their growing application across various domains of public life are driving fundamental changes in approaches to public administration. Despite the increasing scholarly attention to AI integration in government, the regional dimension of economic…",
-   "topics": [
-    "economy",
-    "governance"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
    "title": "Dialect Gloss",
    "authors": "Géraldine Bengsch",
    "year": 2026,
@@ -506,7 +524,7 @@
    "type": "article",
    "url": "https://mededu.jmir.org/2025/1/e63353/PDF",
    "doi": "https://doi.org/10.2196/63353",
-   "cites": 56,
+   "cites": 58,
    "summary": "Background: Standardized patients (SPs) have been crucial in medical education, offering realistic patient interactions to students. Despite their benefits, SP training is resource-intensive and access can be limited. Advances in artificial intelligence (AI), particularly with large language models such as ChatGPT…",
    "topics": [
     "education",
@@ -542,7 +560,7 @@
    "type": "article",
    "url": "https://www.dovepress.com/article/download/101381",
    "doi": "https://doi.org/10.2147/opth.s490473",
-   "cites": 12,
+   "cites": 13,
    "summary": "Purpose: To evaluate the use of an autonomous artificial intelligence (AI)-based device to screen for diabetic retinopathy (DR) and to evaluate the frequency of diabetes mellitus (DM) and DR in an under-resourced population served by the Stanford Belize Vision Clinic (SBVC). Patients and Methods: The records of all…",
    "topics": [
     "health"
@@ -585,6 +603,24 @@
    "lang": "en"
   },
   {
+   "title": "Democratising Artificial Intelligence for Pandemic Preparedness and Global Governance in Latin American and Caribbean Countries",
+   "authors": "Ulisses Nunes da Rocha, Robson Parmezan Bonidia, Jude Dzevela Kong et al.",
+   "year": 2025,
+   "date": "2025-10-22",
+   "source": "Microbial Biotechnology",
+   "type": "article",
+   "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1751-7915.70256",
+   "doi": "https://doi.org/10.1111/1751-7915.70256",
+   "cites": 6,
+   "summary": "Infectious diseases continue to pose a significant global health challenge, necessitating innovative approaches for predicting outbreaks, detecting variants, conducting contact tracing, discovering new drugs and managing misinformation. Artificial intelligence (AI) has significantly supported work in these areas…",
+   "topics": [
+    "health",
+    "governance"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
+  {
    "title": "Application of Remote Sensing for the Detection and Monitoring of Microplastics in the Coastal Zone of the Colombian Caribbean",
    "authors": "Ana Carolina Torregroza-Espinosa, Iván Portnoy, Rodney Correa-Solano et al.",
    "year": 2025,
@@ -598,6 +634,24 @@
    "topics": [
     "climate",
     "health"
+   ],
+   "focus": true,
+   "lang": "en"
+  },
+  {
+   "title": "Financial Inclusion and Climate Resilience: The Role for an AI-Enhanced Digital Wallet in Caribbean SIDS",
+   "authors": "Don Charles",
+   "year": 2025,
+   "date": "2025-07-17",
+   "source": "Journal of Data Science and Intelligent Systems",
+   "type": "article",
+   "url": "https://ojs.bonviewpress.com/index.php/jdsis/article/download/4183/1159",
+   "doi": "https://doi.org/10.47852/bonviewjdsis42024183",
+   "cites": 6,
+   "summary": "Caribbean Small Island Developing States (SIDS) are highly vulnerable to extreme weather events and climate change. Caribbean SIDS climate vulnerability is worsened by their high level of financial exclusion. Many people do not have bank accounts and access to electronic fund transfer (EFT). As such, they cannot…",
+   "topics": [
+    "economy",
+    "climate"
    ],
    "focus": true,
    "lang": "en"
@@ -628,7 +682,7 @@
    "type": "article",
    "url": "https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2024.1486832/pdf",
    "doi": "https://doi.org/10.3389/frma.2024.1486832",
-   "cites": 94,
+   "cites": 97,
    "summary": "Introduction: The current study explored the influence of Chat Generative Pre-Trained Transformer (ChatGPT) on the concepts, parameters, policies, and practices of creativity and plagiarism in academic and research writing. Methods: Data were collected from 10 researchers from 10 different countries (Australia, China…",
    "topics": [
     "education",
@@ -646,7 +700,7 @@
    "type": "article",
    "url": "https://www.dovepress.com/getfile.php?fileID=98965",
    "doi": "https://doi.org/10.2147/amep.s457408",
-   "cites": 51,
+   "cites": 52,
    "summary": "Introduction: This research investigated the capabilities of ChatGPT-4 compared to medical students in answering MCQs using the revised Bloom's Taxonomy as a benchmark. Methods: A cross-sectional study was conducted at The University of the West Indies, Barbados. ChatGPT-4 and medical students were assessed on MCQs…",
    "topics": [
     "education",
@@ -700,7 +754,7 @@
    "type": "article",
    "url": "https://www.mdpi.com/2072-4292/16/3/542/pdf?version=1706690195",
    "doi": "https://doi.org/10.3390/rs16030542",
-   "cites": 35,
+   "cites": 36,
    "summary": "Mangrove forests are a biodiverse ecosystem known for a wide variety of crucial ecological services, including carbon sequestration, coastal erosion control, and prevention of saltwater intrusion. Given the ecological importance of mangrove forests, a comprehensive and up-to-date mangrove extent mapping at broad…",
    "topics": [
     "climate"
@@ -717,7 +771,7 @@
    "type": "article",
    "url": "https://caribed.scholasticahq.com/article/141311.pdf",
    "doi": "https://doi.org/10.46425/cjed1201029055",
-   "cites": 19,
+   "cites": 21,
    "summary": "Artificial Intelligence (AI) is increasingly being integrated into higher education, providing opportunities to enhance teaching and learning through personalised instruction, automated assessments, and data–driven insights. However, faculty members’ readiness to integrate AI into their teaching practices plays a…",
    "topics": [
     "education",
@@ -747,7 +801,7 @@
    "title": "Identification of putative coral pathogens in endangered Caribbean staghorn coral using machine learning",
    "authors": "Jason D. Selwyn, Brecia A. Despard, Miles V. Vollmer et al.",
    "year": 2024,
-   "date": "2024-09-01",
+   "date": "2024-09-17",
    "source": "Environmental Microbiology",
    "type": "article",
    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1462-2920.16700",
@@ -822,7 +876,7 @@
    "type": "article",
    "url": "https://assets.cureus.com/uploads/original_article/pdf/154384/20230705-14743-lpkcic.pdf",
    "doi": "https://doi.org/10.7759/cureus.41399",
-   "cites": 62,
+   "cites": 65,
    "summary": "INTRODUCTION: ChatGPT is a Large Language Model (LLM) which allows for natural language processing and interactions with users in a conversational style. Since its release in 2022, it has had a significant impact in many occupational fields, including medical education. We sought to gain insight into the extent and…",
    "topics": [
     "education",
@@ -852,7 +906,7 @@
    "title": "Real-world evaluation of smartphone-based artificial intelligence to screen for diabetic retinopathy in Dominica: a clinical validation study",
    "authors": "Oliver Kemp, Covadonga Bascarán, Edyta Cartwright et al.",
    "year": 2023,
-   "date": "2023-12-01",
+   "date": "2023-12-21",
    "source": "BMJ Open Ophthalmology",
    "type": "article",
    "url": "https://bmjophth.bmj.com/content/bmjophth/8/1/e001491.full.pdf",
@@ -866,24 +920,6 @@
    "lang": "en"
   },
   {
-   "title": "Knowledge In Knowledge Out: A Next-Generation Platform Intersecting Social Media With Digital Pathology",
-   "authors": "Casey P. Schukow, Phillip H. McKee",
-   "year": 2023,
-   "date": "2023-03-23",
-   "source": "Archives of Pathology & Laboratory Medicine",
-   "type": "article",
-   "url": "https://meridian.allenpress.com/aplm/article-pdf/147/4/386/3201745/i1543-2165-147-4-386.pdf",
-   "doi": "https://doi.org/10.5858/arpa.2022-0349-ed",
-   "cites": 8,
-   "summary": "According to a review by Niazi et al in 2019, \"[d]igital pathology plays a critical role in modern clinical practice and is increasingly a technology requirement within the laboratory environment.\"1 This includes the development of whole slide imaging (WSI), or complete digitalization of entire glass slides into…",
-   "topics": [
-    "health",
-    "education"
-   ],
-   "focus": true,
-   "lang": "en"
-  },
-  {
    "title": "Automated detection of gunshots in tropical forests using convolutional neural networks",
    "authors": "Lydia K.D. Katsis, Andrew P. Hill, Evelyn Piña‐Covarrubias et al.",
    "year": 2022,
@@ -892,7 +928,7 @@
    "type": "article",
    "url": "https://www.sciencedirect.com/science/article/pii/S1470160X22006008/pdf",
    "doi": "https://doi.org/10.1016/j.ecolind.2022.109128",
-   "cites": 46,
+   "cites": 47,
    "summary": "Unsustainable hunting is one of the leading drivers of global biodiversity loss, yet very few direct measures exist due to the difficulty in monitoring this cryptic activity. Where guns are commonly used for hunting, such as in the tropical forests of the Americas and Africa, acoustic detection can potentially provide…",
    "topics": [
     "general"
@@ -937,7 +973,7 @@
   },
   {
    "title": "Machine Learning for Surrogate Groundwater Modelling of a Small Carbonate Island",
-   "authors": "Karl Payne, Peter Chami, Ivanna Odle et al.",
+   "authors": "Karl Payne, Peter S. Chami, Ivanna Odle et al.",
    "year": 2022,
    "date": "2022-12-22",
    "source": "Hydrology",
@@ -974,7 +1010,7 @@
    "title": "Clusters of people with type 2 diabetes in the general population: unsupervised machine learning approach using national surveys in Latin America and the Caribbean",
    "authors": "Rodrigo Martin Carrillo-Larco, Manuel Castillo‐Cara, Cecilia Anza‐Ramirez et al.",
    "year": 2021,
-   "date": "2021-01-01",
+   "date": "2021-01-29",
    "source": "BMJ Open Diabetes Research & Care",
    "type": "article",
    "url": "https://drc.bmj.com/content/bmjdrc/9/1/e001889.full.pdf",
@@ -1047,7 +1083,7 @@
    "type": "article",
    "url": "https://www.nature.com/articles/s41598-019-48909-4.pdf",
    "doi": "https://doi.org/10.1038/s41598-019-48909-4",
-   "cites": 217,
+   "cites": 219,
    "summary": "We implemented Machine Learning (ML) techniques to advance the study of sperm whale (Physeter macrocephalus) bioacoustics. This entailed employing Convolutional Neural Networks (CNNs) to construct an echolocation click detector designed to classify spectrograms generated from sperm whale acoustic data according to the…",
    "topics": [
     "general"
@@ -1064,7 +1100,7 @@
    "type": "article",
    "url": "https://doi.org/10.7717/peerj.6842",
    "doi": "https://doi.org/10.7717/peerj.6842",
-   "cites": 77,
+   "cites": 78,
    "summary": "Recently, Caribbean coasts have experienced atypical massive arrivals of pelagic Sargassum with negative consequences both ecologically and economically. Based on deep learning techniques, this study proposes a novel algorithm for floating and accumulated pelagic Sargassum detection along the coastline of Quintana…",
    "topics": [
     "climate"
@@ -1086,6 +1122,41 @@
    "topics": [
     "culture",
     "climate"
+   ],
+   "focus": false,
+   "lang": "en"
+  },
+  {
+   "title": "Perceived Artificial Intelligence Literacy Among University Students in Spain and the Dominican Republic: Structure, Measurement Invariance, and Relationship with Academic Motivation",
+   "authors": "Lindsay Michelle Vázquez, Clemente Rodríguez Sabiote, Ana Teresa Valerio-Peña et al.",
+   "year": 2026,
+   "date": "2026-12-23",
+   "source": "Education Sciences",
+   "type": "article",
+   "url": "https://www.mdpi.com/2227-7102/17/1/7/pdf",
+   "doi": "https://doi.org/10.3390/educsci0004714540",
+   "cites": 0,
+   "summary": "Comparing artificial intelligence (AI) literacy across university contexts first requires verifying that instruments measure the same construct in each group. This study examined the structure and measurement invariance of the Artificial Intelligence Literacy Scale (AILS) among 979 university students from Spain (n =…",
+   "topics": [
+    "education",
+    "governance"
+   ],
+   "focus": false,
+   "lang": "en"
+  },
+  {
+   "title": "Interpersonal trust and the use of generative artificial intelligence in relationships among entrepreneurs in Peru and Cuba",
+   "authors": "George Argota Pérez, Yadira Argota Pérez, Yeny Marilú Pinto Villar et al.",
+   "year": 2026,
+   "date": "2026-12-16",
+   "source": "Interpersona An International Journal on Personal Relationships",
+   "type": "article",
+   "url": "https://ojs.interpersonajournal.com/index.php/ojs/article/download/2232/2079",
+   "doi": "https://doi.org/10.54899/iij.v20i4.2232",
+   "cites": 0,
+   "summary": "Generative artificial intelligence is transforming business interactions; however, evidence regarding its relationship with interpersonal trust and collaboration among entrepreneurs remains limited in Peru and Cuba. This study aimed to analyse the relationship between both variables in entrepreneurial relationships in…",
+   "topics": [
+    "economy"
    ],
    "focus": false,
    "lang": "en"
@@ -1221,7 +1292,7 @@
    "type": "article",
    "url": "https://link.springer.com/content/pdf/10.1186/s40249-025-01273-0.pdf",
    "doi": "https://doi.org/10.1186/s40249-025-01273-0",
-   "cites": 38,
+   "cites": 41,
    "summary": "BACKGROUND: Distinguishing between non-severe and severe dengue is crucial for timely intervention and reducing morbidity and mortality. World Health Organization (WHO)-recommended warning signs offer a practical approach for clinicians but have limited sensitivity and specificity. This study aims to evaluate machine…",
    "topics": [
     "health",
@@ -1284,7 +1355,7 @@
   },
   {
    "title": "Machine Learning for Improved Dengue Diagnosis in Puerto Rico",
-   "authors": "Zachary J. Madewell, Dania M. Rodríguez, Maile B. Thayer et al.",
+   "authors": "Zachary J. Madewell, Dania M. Rodríguez, Maile T. Phillips et al.",
    "year": 2025,
    "date": "2025-09-15",
    "source": "Tropical Medicine & International Health",
