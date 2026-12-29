@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-28T20:47:14Z",
+ "fetched_at": "2026-12-29T04:12:10Z",
  "max_age_days": 7,
- "count": 15,
+ "count": 14,
  "errors": [],
  "items": [
   {
@@ -25,17 +25,6 @@
    "summary": "",
    "sectors": [
     "general"
-   ]
-  },
-  {
-   "id": "9e37f260fb5e",
-   "title": "Miramar To Host Beyond Ai Summit 2027, Bringing Technology And Business Innovation To South Florida",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVdpTFZOOEJKcnBFWVE0alFDSEFyVktsaVdWSG1HcXJpU3NnNERDeUl6ZjRsTzVZb0NTdW00VXIxR3NfNTNnSjJUVTFwWXZLWjZUTl9JS1JsejBVZVBIbktqcE9nXzl2X2xVXzJVVnM3bjBIWVFwamVjdlJ3SUFib2JHNDFGQXhQUHZPRXRWcG84MnJCeDJremRJdFVRdEFwSFMzdUlTdGZ0cWh0SXJ2QW8zVFFWNC0zU0lwckQtTXgyMk90cUg5V0F3bGR4NUNnT2tXYV9NWWhzaXJ0?oc=5",
-   "source": "Caribbean National Weekly",
-   "published": "2026-12-25T19:53:11Z",
-   "summary": "",
-   "sectors": [
-    "health"
    ]
   },
   {
@@ -193,6 +182,36 @@
  "global_count": 60,
  "global": [
   {
+   "id": "c99a7f3d4022",
+   "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-29T03:13:40Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "e71e4861fcf0",
+   "title": "UK watchdog tells consumers not to share bank details with AI agents",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-29T01:37:11Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "2e410f8d5e50",
+   "title": "Can industrial AI help Germany compete with US, China?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1p3bnh6WER5Q0FFWld6Ny1tXzYzVmhTck5QX0xRSFBEbGcySG0yUEc0ZkF2azRwTlhRSzZLYk8tbWRDN1kzVDRUVlgzNVVJTXFvbmdQUUkzbkdpZnJKanlHNUJ3V2NfMGlBV3BNelFORjNHYlByMk1QdE5ZLUszZXk0Mzl5eW8wMnotRUE2ODZ6MU0?oc=5",
+   "source": "DW",
+   "published": "2026-12-28T19:17:17Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
    "id": "11d40c6ea9eb",
    "title": "Bakers bemoan impossible cake designs inspired by AI",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzM3TEFGRzcwdEM0QlBtWEctLTBUeDVPZm9MdjRaUVRaLU8yLWw5cDN0TVJPdHFOcnM5TkZKemdmWVk4ejdYb1AyYThKV3N6R2cwbG5CWmtpUG9udzFRQUN1cjBGWFdfYmFta3llM2RFRVJHNl9Hdi1Kd2FCSlI1dlI1Nnk0ZlRnTWRDYzZueG51TndJdl9oNS1MZk1mdw?oc=5",
@@ -200,16 +219,6 @@
    "published": "2026-12-28T16:52:00Z",
    "topics": [
     "tech"
-   ]
-  },
-  {
-   "id": "7e4d87778c91",
-   "title": "Trump will not sign China AI chip bill but will let it become law",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-28T16:41:14Z",
-   "topics": [
-    "law"
    ]
   },
   {
@@ -253,6 +262,16 @@
    ]
   },
   {
+   "id": "0a60dc43754d",
+   "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1BTZUNwdWZhNFA4OVgyQmpKVFEycHZ0Zkx4cXlkUllYOW5iQVpZSk5YcUNFV2V6UnpHVDAyTTJ1SlFjWXlpb3JOUGRMeTBnd0pvazNDaGdfeFcyT0lmSjNPMUxlS0hveWxoUEJfdndEalpBVGJHTUZYSUg3Qk9uUmtqQ3g1WVZ3bndjb0lyZUVBQUdhYm1CODdMV21oQUJWVjY5R3pHX05PRU15Ujktd2E2NA?oc=5",
+   "source": "NPR",
+   "published": "2026-12-28T11:48:20Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
    "id": "6bc2bedca84e",
    "title": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHA4VXFfNFltOUpscXIySVliVXBVOFBhRVpnZGdvTVVpemF0MTktQVpfOHl4VXVGTmJpSFFNUGpIMWFnQ1BnYzFiMzdHUEtUTVRXVmFHN3o3dFBSaHg3MXZJb3FoTWVaOGUzVHoySF92enA4eFlsdWNLY3RZbTRVTkd5TG5JbFVmSmdqRHhXRE0?oc=5",
@@ -260,16 +279,6 @@
    "published": "2026-12-28T11:00:00Z",
    "topics": [
     "law"
-   ]
-  },
-  {
-   "id": "16d50b5ca593",
-   "title": "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-28T10:23:13Z",
-   "topics": [
-    "tech"
    ]
   },
   {
@@ -288,6 +297,16 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
    "source": "BBC",
    "published": "2026-12-28T08:29:23Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "c2e9bf3b6784",
+   "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkg4ell5TEFybGpJcDE1VUdoTTJBcEhkNUFLNkVRaDdkeFlNcl96QW5YenZreFZwcFJXR1ZadThTZEpUbVhuZFNLd1FmajE2TkpWQ01tT3Z4S1JEbW5OSmdrU05XSlpaZUYtb29ZMHFzSXRHSzJTdi1JTDFjRThKeHZvYXM2bFJnOEFzdG5iTGtkU215aWhocGpaTTdOT29McFpB0gGjAUFVX3lxTE02cFk2VUxiN1NsUm1iTE1KaWtSS1BwdktUdGhNWENLc08zNE53OXB6OGhldUxnVlV2YktpUW8xZDNXOHRkWXVYZVNvQWF1eUw4SzZEVG8yd1hiOW9JSjJ5SDB2NEVBRUt2UENLdUJkVmR5NGZ5dUkwaW8wVkM0cGh3aWZGeTBkQm42OFBNR0pLcFdFal9hMHdjRWFLSWtIYkozbkE?oc=5",
+   "source": "DW",
+   "published": "2026-12-28T08:26:09Z",
    "topics": [
     "tech"
    ]
@@ -343,21 +362,11 @@
    ]
   },
   {
-   "id": "c2e9bf3b6784",
-   "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkg4ell5TEFybGpJcDE1VUdoTTJBcEhkNUFLNkVRaDdkeFlNcl96QW5YenZreFZwcFJXR1ZadThTZEpUbVhuZFNLd1FmajE2TkpWQ01tT3Z4S1JEbW5OSmdrU05XSlpaZUYtb29ZMHFzSXRHSzJTdi1JTDFjRThKeHZvYXM2bFJnOEFzdG5iTGtkU215aWhocGpaTTdOT29McFpB0gGjAUFVX3lxTE02cFk2VUxiN1NsUm1iTE1KaWtSS1BwdktUdGhNWENLc08zNE53OXB6OGhldUxnVlV2YktpUW8xZDNXOHRkWXVYZVNvQWF1eUw4SzZEVG8yd1hiOW9JSjJ5SDB2NEVBRUt2UENLdUJkVmR5NGZ5dUkwaW8wVkM0cGh3aWZGeTBkQm42OFBNR0pLcFdFal9hMHdjRWFLSWtIYkozbkE?oc=5",
-   "source": "DW",
-   "published": "2026-12-28T04:57:46Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
    "id": "205aee0147f0",
    "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
    "source": "Reuters",
-   "published": "2026-12-28T02:28:57Z",
+   "published": "2026-12-28T02:27:00Z",
    "topics": [
     "law"
    ]
@@ -514,16 +523,6 @@
    ]
   },
   {
-   "id": "210a1760d60b",
-   "title": "Faith leaders warn AI personhood would harm society",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
-   "source": "NPR",
-   "published": "2026-12-25T22:23:20Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
    "id": "9488e7041c3a",
    "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
@@ -581,16 +580,6 @@
    "published": "2026-12-25T13:00:00Z",
    "topics": [
     "tech"
-   ]
-  },
-  {
-   "id": "5be862575494",
-   "title": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ1BQeERUVkhrSjYwWnNQTFA1V0RwTnNKdWZyY0VSaFFUdGZ2cUpQWXlBSk15X2F3bDBSYzk2dGQyZzR4aXctS0dUMEZpVUtZRTMybF9JNFZ1UU1CbUcwWThRaG81TGk4djk2LVlGRFdIUkNER2c5NXFuYkFJTTdjanVDUExKcmN6c09BWThxdkltTjg?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-25T12:03:00Z",
-   "topics": [
-    "safety"
    ]
   },
   {
@@ -705,13 +694,44 @@
    ]
   },
   {
+   "id": "57c1d5dd0d2f",
+   "title": "AI can help manage your finances. Banks have concerns",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy1DeENfSUVadFp5MGtMVFdpRlpDdGJybzVSbmdpQVFzRWg3cU5Oa1RRcTlBUi1EUkI4WmpNdzF1Ymc5VlcySldoekY3Q18wYlZoYjNjU1NNQmFDTmxYUEEyNUtoXzVrX2R4VEd6V3NoektyQnhYeG9TVnJNdDBPVVRvbG9SQ0JGalJkZXRYMEIxczNaTUh2R01FanhhVWx0MmViQlhncmxLWVJTU0g4?oc=5",
+   "source": "AP",
+   "published": "2026-12-23T17:23:00Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "2c3b8bb07e13",
+   "title": "AI brain devices could enable \"mental surveillance,\" some experts warn",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-23T15:34:48Z",
+   "topics": [
+    "safety",
+    "people"
+   ]
+  },
+  {
    "id": "f4ca65ede7ce",
    "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUZ3YzNycjlGNnJWaC1LbWNQMVVEM296dWNaV0t6UnZfZDhNVm01S190VDh2NjJ1dlctcXQtcXRRVlFjNUhtVHppR1c4VUpDbW9nbC0xNTdyZ2FnTXF6Z2dwTG5tZ196V1ZGb0RjZXdlNm5IamQtc1MtRk5wSVFLRGVpb0VwMXR2cGZuOFlaa3E?oc=5",
    "source": "CNN",
    "published": "2026-12-23T10:59:56Z",
    "topics": [
     "tech"
+   ]
+  },
+  {
+   "id": "974e193ce555",
+   "title": "New export controls put global AI chip industry on edge, rattling markets",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
+   "source": "NBC News",
+   "published": "2026-12-22T21:17:29Z",
+   "topics": [
+    "jobs"
    ]
   },
   {
@@ -762,36 +782,6 @@
    "published": "2026-12-22T11:23:14Z",
    "topics": [
     "law"
-   ]
-  },
-  {
-   "id": "9805fd8bd136",
-   "title": "A very human problem is supercharging AI cyberattacks",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8?oc=5",
-   "source": "CNN",
-   "published": "2026-12-22T10:00:21Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
-   "id": "d0c2003dcfed",
-   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
-   "source": "AP",
-   "published": "2026-12-21T22:58:00Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
-   "id": "8b66e3c7127f",
-   "title": "House passes AI chip export restrictions, sending bill to Trump’s desk",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUdKSDZTZUhNdTBzblNSbkdlYkxySklnWDNGX1lqNldWUEFfNFZwcFczWFJONWF2dFNPQlVPem1HX0FBVWNiN3NIMmdfRkQ5eG9IU1kyTE5wRHcxQlAyNGl4b2s2WFlKNl9RWExseU5qUTRIcldYZTFTRDg4LVRaT2tFT1hhSlFCaWN4ZExjeXNHR0RZU3pfYVRsb3pyY19S?oc=5",
-   "source": "NBC News",
-   "published": "2026-12-21T21:34:35Z",
-   "topics": [
-    "tech"
    ]
   }
  ]
