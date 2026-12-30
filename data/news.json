@@ -1,8 +1,10 @@
 {
- "fetched_at": "2026-12-30T21:09:39Z",
+ "fetched_at": "2026-12-30T21:13:08Z",
  "max_age_days": 7,
- "count": 12,
- "errors": [],
+ "count": 11,
+ "errors": [
+  "general: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
   {
    "id": "93ed3cd4c006",
@@ -23,8 +25,7 @@
    "published": "2026-12-30T05:06:02Z",
    "summary": "",
    "sectors": [
-    "education",
-    "general"
+    "education"
    ]
   },
   {
@@ -43,14 +44,14 @@
    ]
   },
   {
-   "id": "270e711348d9",
-   "title": "Antigua and Barbuda faces moderate risk of disruption from artificial intelligence, report finds",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTAyeHpxUmZhVFdESFV6QXZrMWNJY2luZG5WY3RQbUZXdzlBQks0NFpOSk9pTmZib0ljMHdEN1l1c0dGUFdFSEM2MHdlbDhQYzZ6OHFSdE9RaTdCVkxOOUhKeFVRVzdhel9nZUpVSFhweFZnMi1FUjFqSDdibzQtM0xBeWRFMnczUzVmY2RseHFqeUlKQjJ1NG1MaE5lMThSRDZJUUJ2RmRpbmcxek9RQ2NIMW1oMlRCRkp3NFV2QVRQUQ?oc=5",
-   "source": "Antigua News Room",
-   "published": "2026-12-29T17:49:26Z",
+   "id": "3fc41b30e3aa",
+   "title": "Who Profits From AI in Latin America and the Caribbean?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMHBqWXRDS1F2MTZJTTY0Q19Jb2pMVnEzeDEwX1gxYXlkdFdvVFRXTEdFMFVjaWJNMmZoLWpXZk9QT3BvSkRYV19CU3pRaS1ZUl9TYnBvdVR3aGNJbFZKaGNnc1BNUWdldGQ5U2tKYnluc0xfVHltb1RUUEdiQUIxbzI2OVItSVNFQXo3T1NTc3JfaE5Wa1NtVjlMNS14QWdCSHJ2RjgwWDQ1QQ?oc=5",
+   "source": "LatinAmerican Post",
+   "published": "2026-12-30T01:43:57Z",
    "summary": "",
    "sectors": [
-    "general"
+    "agriculture"
    ]
   },
   {
@@ -77,17 +78,6 @@
    ]
   },
   {
-   "id": "3fc41b30e3aa",
-   "title": "Who Profits From AI in Latin America and the Caribbean?",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMHBqWXRDS1F2MTZJTTY0Q19Jb2pMVnEzeDEwX1gxYXlkdFdvVFRXTEdFMFVjaWJNMmZoLWpXZk9QT3BvSkRYV19CU3pRaS1ZUl9TYnBvdVR3aGNJbFZKaGNnc1BNUWdldGQ5U2tKYnluc0xfVHltb1RUUEdiQUIxbzI2OVItSVNFQXo3T1NTc3JfaE5Wa1NtVjlMNS14QWdCSHJ2RjgwWDQ1QQ?oc=5",
-   "source": "LatinAmerican Post",
-   "published": "2026-12-25T17:41:56Z",
-   "summary": "",
-   "sectors": [
-    "agriculture"
-   ]
-  },
-  {
    "id": "bfa145ad70cc",
    "title": "The human cost of AI-generated entertainment",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDNSdVZVWmFxSk5BWjQ4QkN5c2JyaU1YWHBvdFZNYjB1X2N0Vlp1TXFiNjdHNTNhSlo4OFVieVBrbFNnUDl3VFBDUFVaVC02VlRzYzhvRHBLczB2T2M2OEs3NkdsRnJjOHZUN3hZUHZrcjJBbnY2UHVSTC1XUUxMVGNKTGZPc2t3?oc=5",
@@ -95,8 +85,7 @@
    "published": "2026-12-25T06:50:52Z",
    "summary": "",
    "sectors": [
-    "education",
-    "general"
+    "education"
    ]
   },
   {
@@ -160,6 +149,16 @@
  "global_count": 60,
  "global": [
   {
+   "id": "d82125703a93",
+   "title": "Stocks drop as AI uncertainty mounts",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T21:01:41Z",
+   "topics": [
+    "jobs"
+   ]
+  },
+  {
    "id": "96bcb6a30299",
    "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
@@ -196,16 +195,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
    "source": "Reuters",
    "published": "2026-12-30T19:48:36Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
-   "id": "9cacd716f525",
-   "title": "Wall Street slumps as AI uncertainty flares",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-30T19:31:21Z",
    "topics": [
     "tech"
    ]
@@ -325,7 +314,7 @@
    "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaWJRdXdiT1V1R3YweDJoTF80S19QWTJFV1h1a1JLeTRBS3RUUDhEQ2RCMVFIVjRNTFdVRFczQk15eFJBWUw3YmtZWHlITUR2czZMYWV1U1l2dlFBTUM4NDZkVWFCb25EQWxXNERBeUllc0N5eTd5WEphQng0eXhRSDVR?oc=5",
    "source": "The Guardian",
-   "published": "2026-12-30T12:52:00Z",
+   "published": "2026-12-30T12:00:00Z",
    "topics": [
     "jobs"
    ]
@@ -762,8 +751,17 @@
    ]
   }
  ],
- "good_count": 4,
+ "good_count": 27,
  "good": [
+  {
+   "id": "0dd27da84a44",
+   "title": "Structured courses offered for free to help you better understand AI",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU29ua1lpRzdzS0ZQNlRSeWdLWEU0OE11ZXoxdmJQay1LMTF1NWRxdmtQOVVLdmZha01tcmxGbEVtNWVrcHllN1dHY0Yyb0ZiT0hLLWtqVHFwVGtfTkZlaVMtbHFldnY0ZWh3c0dlaW5BOGdRZ2hxWVdCQUN5OGZRNmFTUUljQ2hmSE85MTRvaE9iQ1lDSWQ0a09DY2ZZUWV4WUQyMGJvV3U?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-30T12:06:00Z",
+   "scope": "world",
+   "theme": "progress"
+  },
   {
    "id": "7935a277d67e",
    "title": "How an AI ‘nowcast’ could make our flights less turbulent",
@@ -783,6 +781,15 @@
    "theme": "progress"
   },
   {
+   "id": "3f209844c2f2",
+   "title": "NEC Earns Three Wins in Newsweek's AI Impact Awards APAC & EMEA 2027",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSElqV25pWXFtV1U0Uk5GbS1oT18tbzhzbGF2YXZvd0JFa1M5eW9FakhwOVlyaXNZc1JFSEpIeFBGYXZzMWIwOFotMFppSk5vaU0xbzhhTkwxZlc3endmOFJwYXhqWFFFQmF4TTlOOTZsaW91TFdSYjhSX3ltbU5KR0M3enVhbWEtQ3RXUXZ4aDMxa3lxeElF?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-28T13:00:05Z",
+   "scope": "world",
+   "theme": "progress"
+  },
+  {
    "id": "154bab7236d2",
    "title": "University of Chicago researchers use AI to decipher ancient astronomical data",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZk5SWEFnOWlKREk1ZWd6T3NpcElWRmc5R0hWVTh3czA1OXUxRC12T0tRb3FaMExiOFpjNl8yWlVhR3M2TC10aDdnM3FNM0JVWFFVbi1idm5NM010cmxaaDBYS0diVFBZYWo0b2VsT0dMcVJSTkdxLWVnbUVNTkthVGI5VDJLc2N4ZFlSSDV5QU1RejJyWDJNZUo5Y2JTVk1hbWc?oc=5",
@@ -792,6 +799,24 @@
    "theme": "learning"
   },
   {
+   "id": "31c9fbd668e0",
+   "title": "Bayer's CEO on AI: Empowering people, accelerating discovery",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJMzVld21PclRyTVZMWFN3b3Q1MUdPTmtpMHpEalZwai1naXBKcHRfbGF4STdtMXNXcUl2VU9pMGdfSk43b09HV3k5TGxkUFFpZDUwV2pfQlRqNkZJcnZwcXd5bVc4eFE?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-26T15:42:56Z",
+   "scope": "world",
+   "theme": "science"
+  },
+  {
+   "id": "4a0b8f8cdfd6",
+   "title": "Southex CEO calls on businesses to embrace AI",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmYyXzNLeEtlSzJwckx2akhucTRpQ2xUbm94Zm82R2Q2ZDlKQnpKdGZPTHNkT1hkQ1JHTDc2WXE1MTV4aVkzOUg0S1BaSUJxeS1Fd1BlUUlaQmxhc3VhTWM5MjgwT0hMQ2t5SDBqMWd4MlF6dkd3N1JjNFJxTWdXcTVYbjZwOW9kVERvWFhWM2RaX1dvZE0xV0RkVFRCUHlkdGZUUVln?oc=5",
+   "source": "Trinidad Guardian",
+   "published": "2026-12-26T03:40:02Z",
+   "scope": "caribbean",
+   "theme": "work"
+  },
+  {
    "id": "50fab5c56fb1",
    "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M?oc=5",
@@ -799,6 +824,177 @@
    "published": "2026-12-24T15:00:20Z",
    "scope": "world",
    "theme": "science"
+  },
+  {
+   "id": "1b7e4feabc46",
+   "title": "What to consider before using AI to help with holiday shopping",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYjRiTkRUekFhV1ZzZHBMSVhpZGVUOFMzRGpuR1V5Um5PdmhIRXpEalV5X1Btb2hHRXZWOWNRVG5JRUhhSnJLQUxuUVl4Sm5QNzZjU3VHTkdjSUNwN2RtS2RIVWJYR1IxRWlNVzMwUW1qTVBxVWNPaUwtM1pQVFZYMW1nQWc2OVMxc1VGMk54WDRLaFhCblZGbUxOQW5XV3Ux?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-24T13:50:00Z",
+   "scope": "world",
+   "theme": "progress"
+  },
+  {
+   "id": "478ae10deff4",
+   "title": "A second look helps AI spot polyps in colonoscopy images",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmdRX0x6VWpaMHpaOTJxV2U3UGhuV0hiUGdFQ3QxVzFGc2gtdGpWNzZYMDc2T05mSDJjYmZOOFR6N2M1MUZmMFphZ3Nsel9tY20yWmVlM0U5UnF0NXhaelNEQzAyUklldjZhVTBqM1l2WmtncVdZV2lJZlhhdldKVU81azVMVmxtOVJR?oc=5",
+   "source": "Antigua News",
+   "published": "2026-12-24T07:30:46Z",
+   "scope": "caribbean",
+   "theme": "progress"
+  },
+  {
+   "id": "2e47166c990b",
+   "title": "Consumers using AI to help with holiday shopping",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0V6MlRSLVprRUhnNExhUlNjZEZGQUg4TWhxVUt1NEwzWlF2TURvT3dFckVEMkU0T0tpaEc1UFBuSGNYeHd6TkNZdGJHTVBaRkFWU0RVRmR0SnBlX2xMdkl3QVBISnZmMlZtbndfTlNmU19TS2ZDMUhManFPYUpGaHBFWmVZRnprSGpYV3ZldEs?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-23T23:02:00Z",
+   "scope": "world",
+   "theme": "progress"
+  },
+  {
+   "id": "c4f9169e498b",
+   "title": "Belize explores AI training institute project with partners",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDhXYmNOSXhEc2VUbUszQjBhYkpZckU2b19sVTA3RGFDNkd5QmVlZjdPUzV1c1R4R05WOGROTUd2Uzd5X1RnZ0NPeFlRaVdBQTQ0UGhWYllHTmROUk5qbGpaOTlHSHNOZDY5R2J0dFpWQjNRQjRlY0ZkaGpRMUJNekp3azZRaE9ZV0pJNk92bHEzaEVURWpVb3lnUlBqdHJHRzBfOTl0M0pzdw?oc=5",
+   "source": "Belize News and Opinion on www.breakingbelizenews.com",
+   "published": "2026-12-17T15:12:02Z",
+   "scope": "caribbean",
+   "theme": "learning"
+  },
+  {
+   "id": "b7fa70dbee31",
+   "title": "US Labor Department launches research hub on AI and jobs",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUdrVTJqUzBBcUtLTmVtSDdDc0xPaENZd0FDRGh4b0xJMGZOdDZYUTMtdk55WnJBdVpqNnoyeElDY3ZIaDhhYThlYzNTekdLNVY1azdCSE9JQTg1amlyb2hYcGVndWJMRUR2V25fYUN5RFJzbkdFeU5mV3dpMW55ZU5mTDU?oc=5",
+   "source": "Antigua News",
+   "published": "2026-12-17T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "science"
+  },
+  {
+   "id": "af34e50992b0",
+   "title": "Newsweek files proposed class action against OpenAI over AI training",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfVFV6aWJWSHVFbG9saXpFUTFCel9uQnAwbzl6TjlVbTZNM2xvQ2Y2R0RkdzNqSkpaUUl5X0E0NW11S0Y2cEZTdWNkOEFtWEd6dFRMNXNrR0lydlFkMnpTdnVNaUNFTUhkQ25kV09NN1ZfRWpsZlM5eFl3?oc=5",
+   "source": "Antigua News",
+   "published": "2026-12-17T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "learning"
+  },
+  {
+   "id": "ddf03a957a11",
+   "title": "Belize participates in Inter-American Development Bank’s partnership for AI Adoption meeting in Washington",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWWl2UVRyTU9vdVowSDJieVVRNXZmUk1JaWlSMjJ3NU5JQllaTEdRQ1pRaVJlRWxQb1ZuR1JQUVJmaHBvd2FXUGV5LUljOXNHWVI1VDRDRjQybENzZEh5MGRsTTUweVFJc05raURpLWJFbWNWNmFpNl80b09IcUZMWG5UbzlyT0JIbF90Zm12NzJJdW9vRXY4a2ZIcE1Gdkd6Sk01bkw0YlRCWTkzZ3dQWndIUTZBUVNyMWhjZzZFS1Q2Zzk1bWV1VnVOUFNGWmctcWhFNy13cFNqU0J2T0wwNFN3RUhhTzQ?oc=5",
+   "source": "Belize News and Opinion on www.breakingbelizenews.com",
+   "published": "2026-12-15T14:39:01Z",
+   "scope": "caribbean",
+   "theme": "work"
+  },
+  {
+   "id": "6adb9f0b2700",
+   "title": "LeLiveBoost Launches AI Chrome Extension to Help Whatnot Sellers Grow Live Sales",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPc0N3OXJMZGNMMnQ4dThTODIwdXB4WUh5dDZYWWl0MjQ1VUlPazYtNWMzekFZTTM2TlVhbEhETnZqU0pUTXNsU09WM2VYYVZ6OUhGbkp6R3M1LXc5LUQyUHE4SXlSemwwY2EzVlN2SW5xTElRajlNQmlVM1h5cE9SdlZQLXhtOUswS1FMbmxqMk82X3FSRHdwN3d6VGtQZEVvZm1DUXczU3pwOHRmLVlhdS1qeUdLMWx2MUpVZlZ4ZVVjRlV5OTZ4bWFjUVYxakF3b0dSMGtaMWhyS2x2QWxyOGM3cDdHNmdPNDQ0MTd6WkZ4UDFiUnRfNXZmVHFzSDljYmdmR0IwS3lnQzVJc09rQWh5b2ZLbmc2bEpYUU130gGeAkFVX3lxTE9zQ3c5ckxkY0wydDh1OFM4MjB1cHhZSHl0NlhZaXQyNDVVSU9rNi01YzN6QVlNMzZOVWFsSEROdmpTSlRNc2xTT1YzZVhhVno5SEZuSnpHczUtdzktRDJQcThJeVJ6bDBjYTNWU3ZJbnFMSVFqOU1CaVUzWHlwT1J2VlAteG05SzBLUUxubGoyTzZfcVJEd3A3d3pUa1BkRW9mbUNRdzNTenA4dGYtWWF1LWp5R0sxbHYxSlVmVnhlVWNGVXk5NnhtYWNRVjFqQXdvR1Iwa1oxaHJLbHZBbHI4YzdwN0c2Z080NDQxN3paRnhQMWJSdF81dmZUcXNIOWNiZ2ZHQjBLeWdDNUlzT2tBaHlvZktuZzZsSlhRTXc?oc=5",
+   "source": "Trinidad Express Newspapers",
+   "published": "2026-12-14T23:50:03Z",
+   "scope": "caribbean",
+   "theme": "progress"
+  },
+  {
+   "id": "3b173d786dfb",
+   "title": "UWI Five Islands targets March 2027 for AI initiative launch",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTQ1TzUzUUtCX1k5dXJ5X0h6TG9HNmc0Wjl3bjVhSzBFTjZFWVNXMHdSWktGd2JoTkZaQlNMZ09ndnZ4eHdRQmp2OUpKSk1ZMFEzbXVabjRhLUs2MEtOeGo4YTAzZGNiNnVieF9CUHA2ZDUtSHdqSzkzdHczZkd2TkhwTDhNSjgweEkyb3lTallJYjc3R2xmRkVkYw?oc=5",
+   "source": "Antigua News",
+   "published": "2026-12-14T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "learning"
+  },
+  {
+   "id": "2b9f1500f0b2",
+   "title": "Can AI Help Unlock Capital For Caribbean Small Businesses? Jamaica Offers A Glimpse",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjh1em1WSG55NmdoQjZ3c1BNNlBBUUNJTzFNMjUzUjFoTURwMndUZFNwSGMyNHJLbmpERlBzS3p1OU5xZGFDUEUwelZOQkppY0lGY0hRWUtVWUI2ejY3a2FPRjZEdXBwN050NWVOU2VqNXZEenZjNnFBbHMtSGx5Qw?oc=5",
+   "source": "News Americas Now",
+   "published": "2026-12-11T12:59:00Z",
+   "scope": "jamaica",
+   "theme": "work"
+  },
+  {
+   "id": "1db47e1d05ec",
+   "title": "Three students win ABI Insurance’s ‘AI & Me’ art contest",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVhzT2F5YTZMVDl5bllSUGoxSWNKQkVubWRsYjJSZDVUaDR5SUxmRnlTeS1Jc0cxQVpSaTFpT2FTV2hfb3daNEtnQU5ncnoxMml3ZGZZdFlXTVZfcFYydW51djc5S0p2dDN5SjdfaTMwT2ZTT2dhTUg3SVVtQWRGY0ZDd0JkaHROSHJKSURSV0c5bG8yVDNWZmdYZWpHQTFGbHl0aGhJazR5dXM?oc=5",
+   "source": "Antigua News",
+   "published": "2026-12-11T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "learning"
+  },
+  {
+   "id": "694b5ba9f648",
+   "title": "ABI Insurance Celebrates Young Winners of “AI & Me Reimagining Our World” Annual Art Competition",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU4tS2hGMzNYOW9LRXVza2tsX1QtVC1acVZBTlJqYjFSU3JIdndoTDVMVUlKV3U4eUh4V2laQ2pESFdrbWZpSUFic25UMk1KUXcyNTNlUU5mSm5vdmFRQkxzUDBrWXByc2hvU0JTb0lpa3lOampSMDlwNUk3QXNYdTlFMndFU0wzRkZwdDMwZENoajVITUx2MUdXU0RrbnlyWFo3bGVONEFnNzJUQmRNeW1qWnBZXzlYcFhaaVl3?oc=5",
+   "source": "Antigua News Room",
+   "published": "2026-12-11T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "progress"
+  },
+  {
+   "id": "57ceb20101ed",
+   "title": "UWI gets US$2.5M grant to broaden AI training",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHhBQW5VV3NyUWg1UXFVY2dLRUxmVGppaklkNkpwNGswaDNFdlV2OFBxc3RxNGpqcktES0ZTR0RLWU5Bb1l5VVhrX1dLUlhOMERmc0ZsR0hWZEY2ZWYxeUxEMkVWaVFQMWlHNDVoU1VXdzRTWWRMQ2FVMzNtNTBGRXZUNEFIWkRxR3pQdGdDSTZQLUpPc01DQVJtOHQ5R2p0bElF?oc=5",
+   "source": "Trinidad Guardian",
+   "published": "2026-12-11T01:21:47Z",
+   "scope": "caribbean",
+   "theme": "learning"
+  },
+  {
+   "id": "ba914f33c0f9",
+   "title": "SOGOAPP Introduces AI Video Creation Tools as Gold Treats Announces Partnership with Zenith Bank Plc",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNM0tFUzR0VkVzZld4UVRvcHVuUjBfWUV5TjRReDlKSFd1dTk4bHNzMVNlRV90cVotbktrbVREd3hTeU9lcDhqYmljdTUxRlpvZHdRSVUyRTVWWFZmVER5Y2FWUDRUektJSHNWU2tJa2g3YmxQYjNqM2NyVnlNcXFpTy1kSVl2RkxKRUhxSkFJd2tJTVRVbkYzWUZsSkNNRlNveXpKc3pMU052c3BhT2dReTR5aHZtREt2TURNdnBubTJlRlRaM0U2UE9ZLUo0aEFhTFFjY2V3ekVMMTNRYWJRa3FlZ0xlcGQyYzJMYzhpMjQ5OW42XzlweFJBM3g3ZHU1V09VTkRGUnVVcHR6bmwwa0tNUlFvMG9aZG5YbWl1NVhOaWp3TUNCbC11bW9HWkZ1WVNN0gG4AkFVX3lxTE12b01kajRvTVc3V20yN2VHenRvdnNVaE1ydjNEcjdEeFdQdTMzcnQxUDU3X3lxZXNtX0x6dUZaNmZTaUVHanJCR3NqSm54M3JoTy1MM3BhYTljTjdPMW1IUktZOHpyMnVpZTRCSXJqeUhJVzVVdUw4UEJuaC12VlFmZEdjRXZUUno3cE1iZmpOeTFCY0Z3MTE1VG55VWRsN2d1RlpXdkdIejNkck5VdVU2bEhLRTBucFB0NGlHUFAzOGw5SnVqOFM3ZEFDSlRlMTB2cjNzd2xEU09WZTdGal9IZ1ZTWURubWh2VzltYWFZbXJYdHY1bjhhaGRWUV9GSjVIRWdyUWZsM2Raa2JrZk5ZRGJrNndHNnR2ZnMycnFKNlZFZi1NSUxYaVhpZTlZWXE0b3k5dGdkZg?oc=5",
+   "source": "Trinidad Express Newspapers",
+   "published": "2026-12-10T00:05:01Z",
+   "scope": "caribbean",
+   "theme": "work"
+  },
+  {
+   "id": "6a429df5946f",
+   "title": "Satellite detects pollution from gas turbines powering Musk’s Colossus 2 AI centre",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOblI5cFFnN0xHY1U5dTM2SWdCWV92THFlR2J6cTVkZ05LTTZlVll3b19sc20xMHVxNGhEcjhCR01wa3Bpb01KTUxkcEFhcE1Md2hUeTdldEI4aEhsSGNUOHVkOFBsMXUzQmVEVy1ZRXktTktXUklrYWJxQncwbEdkX1JpM0pFWEt5V1E3bk1ZSFhSTEE?oc=5",
+   "source": "Antigua News",
+   "published": "2026-12-09T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "progress"
+  },
+  {
+   "id": "7d2fddf81cf3",
+   "title": "Korea-Latin America and Caribbean Forum: Over 500 Business Meetings, Concrete Partnerships, and Commitment to Create a New Hub for Artificial Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZHJEcHZ0MGNYc09SLW9wNnlBTGlYdThXWmhKNkhsNFRuZFRKX2NpYnBmWHRNS0VrV0R1TVpVdVdJVVBXdUtlZnpneUN4TDFhY1N1dnNLOVlrN0VtUXUxVlJqRTFuRmQ1MmhxUTRYaEJxQnBvNmlWVFN5dWQ2YkNMaXhfeEJDQVBIUlYta3U2aGNaN0JVOGJKT0Q5OFEzTnpuRmVJZmJPQlotdjRtNzZSS3U3SmVBVEh0TmpkZFpoTFQzQW5YZFNnOGdBdG4zS2NXbzZFcjRDYlBZcDFON1pqWU9jQnRfdUNlTnZneXljM3A0MTVFTUJIaU9KQ0ZaTjdSbzc5S1V4NThDeVZFS3pJNkFkSThVR0loR3dFXzJSV2Q?oc=5",
+   "source": "lenouvelliste.com",
+   "published": "2026-12-07T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "work"
+  },
+  {
+   "id": "54f6bfefaf09",
+   "title": "AI opens door for Jamaica to compete for higher-value jobs, forum hears",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY3lfa1pYX2djcm40d01GVURjcHIxelNMMmdjbHhqOVMyamVJUGctM2NKUTNBS0R4LS1IZ3pvdmpRcW5SWmVMVFFOUjNtMlNqbGJ0OTJPU0xMOGFRbHpfVGhXN0pWU0U0UVltRUh3U1Vqd3A4ZzB3M1NyR1VOdV9NS2dSYm9keVlvRW85bGFQWnFKSkQ0Qk9JWVBfUjVNN0ZiTDNUVDdJUktndm51?oc=5",
+   "source": "Jamaica Gleaner",
+   "published": "2026-12-05T08:00:00Z",
+   "scope": "jamaica",
+   "theme": "work"
+  },
+  {
+   "id": "655b11778bf1",
+   "title": "AI platform introduced to improve GWI, GPL customer service",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVJ2ajZBdklhVEdjNzg2T2Qyb2xDVWJ4MV91MzJvVG1hSDhEVGVzWlUtNDNhamZpd1U5OVFPbmpLSzJVSlc5c2VLNlJnUjFCNlpmZzRLSms2bEFLYXlOcG5TMTItRm4zV0o5NktDeks1QjlJS1RlRm5VeDFTbEhnSnlIem9oanV5ZVpnVDZVYjFIRW4xVklNZ3FlUmlsUGc?oc=5",
+   "source": "Guyana Chronicle",
+   "published": "2026-12-04T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "progress"
+  },
+  {
+   "id": "fb88ab2e5040",
+   "title": "AI Could Help Latin America and the Caribbean Escape Its Productivity Trap if Policy Gets It Right",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU2dwcTFBWjlQV3pMWFU0cXp4SjNmLThtY2xwTGFndENibi05ZjVLQUtLZm1qcnZsWldUR25KYjlaZnFleTcwTjFsR0djU0pOSmVielJMYk4zbkY3anRSYnZpN0lJcDJEblp0dFFJcmwtbGxOS0cwamRmMENXRE5wa200bDZPWVhpeXk3enlyTlZQQjVNRXl5RW9SSFdYR2Q1QThDTnhDb1FLSEV0dlZSdnFtR2twbEI3alZEakpDdEl5dFJhanVXZXk5SkZVMWoxTTF2c0dPUHVFUUxk?oc=5",
+   "source": "Inter-American Development Bank",
+   "published": "2026-12-01T08:00:00Z",
+   "scope": "caribbean",
+   "theme": "progress"
   }
  ]
 }
