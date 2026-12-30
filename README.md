@@ -17,6 +17,7 @@ The Caribbean AI Preparedness Framework © 2026 Dr. Rohan Jowallah. All rights r
 
 ## How it stays current
 - `scripts/fetch_news.py` (standard-library Python) pulls Caribbean AI news and keeps only stories from the last 7 days.
+- The same script collects **The bright side**: uplifting AI stories from Jamaica, the Caribbean and the world. A headline must match `GOOD_RE` / `GOOD_CARIB_RE` (a clear benefit) and none of `BAD_RE` (harm, worry, dispute). Edit those lists to tune it.
 - `.github/workflows/update-news.yml` runs it 3 times a day on GitHub and commits `data/news.json` + `data/news.js`.
 - The page also hides anything older than 7 days in the reader's browser, and shows a warning if the feed hasn't refreshed in 2 days.
 

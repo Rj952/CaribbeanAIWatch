@@ -85,6 +85,49 @@ GLOBAL_AI_RE = re.compile(r"artificial intelligence|chatbot|chatgpt|openai|anthr
 PER_SOURCE_CAP = 6  # each outlet's top-ranked stories of the week
 GLOBAL_MAX = 60
 
+# ---------- The bright side: uplifting AI news (Jamaica, Caribbean, world) ----------
+GOOD_WORDS = ('(helps OR breakthrough OR discovery OR innovation OR training OR scholarship OR launches OR '
+              'partnership OR improves OR award OR opportunity)')
+GOOD_CARIB_QUERIES = [
+    f'"artificial intelligence" Jamaica {GOOD_WORDS}', f'AI Jamaica {GOOD_WORDS}',
+    f'{AI} {CARIB} {GOOD_WORDS}', f'{AI} {CARIB} (startup OR students OR farmers OR hospital OR hackathon OR entrepreneurs)',
+]
+GOOD_GLOBAL_WORDS = ('(helps OR breakthrough OR discover OR detects OR improves OR "early detection" OR cure OR '
+                     'scientists OR researchers OR restores)')
+# A headline must show a clear benefit AND carry no sign of harm, worry or dispute.
+GOOD_RE = re.compile(r"\bhelp(s|ed|ing)?\b|breakthrough|\bdiscover(s|ed|y|ies|ing)?\b|\bcures?\b|\bdetect(s|ed|ion|ing)?\b|"
+                     r"\bsav(es|ed|ing) (lives|time|money)|life-?saving|\bimprov(e|es|ed|ing|ement)\b|\bboost(s|ed|ing)?\b|"
+                     r"empower|\baward(s|ed)?\b(?!-winning)|scholarship|innovat|milestone|\bdecipher|\bdecod(e|es|ed|ing)\b|"
+                     r"\brestor(e|es|ed|ing)\b|\bunlock(s|ed|ing)?\b|\bmedical advances?\b|\bless turbulent\b|\bpromising\b", re.I)
+# Caribbean progress also shows up as launches, training and partnerships.
+GOOD_CARIB_RE = re.compile(GOOD_RE.pattern + r"|\blaunch(es|ed|ing)?\b|\btrain(s|ed|ing)\b|\bpartner(s|ed|ship|ships|ing)?\b|"
+                           r"\bgraduat|\bcertif|\bopportunit|\bhackathon|\bwins?\b|\bwinners?\b|\binvest(s|ed|ing|ment|ments)?\b|"
+                           r"\btransform(s|ed|ing|ation)?\b|\bupskill|\bstart-?ups?\b|\bembrac(e|es|ed|ing)\b|\bempower|\bmoderni[sz]", re.I)
+BAD_RE = re.compile(r"attack|\bhack(s|ed|er|ers|ing)?\b|breach|stolen|steal|theft|scam|fraud|deepfake|ransomware|weapon|\bbomb|missile|"
+                    r"\bwar\b|warfare|military|\bdrones?\b|catastroph|outage|offline|kill|\bdead|death|\bdie[sd]?\b|suicid|\bharm|"
+                    r"abus|leak|espionage|\bspy|exploit|\bwarn|risk|fear|concern|threat|danger|probe|investigat|bubble|layoff|"
+                    r"job loss|job cuts?|misinformation|disinformation|backlash|crisis|peril|\banger|angry|sell-?off|tumbl|\bslides?\b|"
+                    r"plunge|lawsuit|\bsue[sd]?\b|surveillance|controvers|alarm|worr|\bcurbs?\b|\bbans?\b|arrest|\bcharge[sd]\b|"
+                    r"accus|alleg|apolog|\bslur\b|\bhalt|oppos|protest|critic|\bcosts? of\b|human cost|strain|disrupt|replac|"
+                    r"\blos(e|es|ing|s|t)\b|\bfail|struggl|cheat|fake|\bcrime|criminal|police|sextort|groom|bias|racis|porn|"
+                    r"nightmare|dystop|\brogue\b|dumb|stupid|\bstalls?\b|reject|refus|sceptic|skeptic|doubt|\bvulnerab|"
+                    r"\bshould we\b|\burge[sd]?\b|\bshop\b|\bbut\b|trump|\?\s*$", re.I)
+JAMAICA_RE = re.compile(r"jamaica|kingston|montego bay|\bUWI,? Mona\b|\bUTech\b|HEART/NSTA", re.I)
+# Titles are matched for place names; Caribbean newspapers count through their name.
+CARIB_PLACE_RE = re.compile(r"caribbean|jamaica|trinidad|tobago|barbad|bahamas|bahamian|guyan|belize|\bst\.? lucia|saint lucia|"
+                            r"grenad|\bdominica\b|antigua|barbuda|kitts|nevis|haiti|surinam|caricom|\boecs\b|"
+                            r"st\.? vincent|saint vincent|cayman|bermuda|montserrat|anguilla|turks and caicos|\bUWI\b|\bUTech\b|"
+                            r"jamaica gleaner|jamaica observer|loop news|stabroek|newsday\.co\.tt|\bCNW\b", re.I)
+AI_STRICT_RE = re.compile(GLOBAL_AI_CASE.pattern + r"|[Aa]rtificial [Ii]ntelligence|ChatGPT|[Mm]achine [Ll]earning|[Cc]hatbot|[Gg]enerative")
+GOOD_THEMES = [  # first match wins
+    ("health", r"health|hospital|medic|patient|doctor|nurse|clinic|disease|cancer|diagnos|drug|vaccine|surgery|stroke|dementia|heart (attack|disease)"),
+    ("learning", r"educat|school|universit|student|teacher|train|scholarship|\bUWI\b|UTech|literacy|graduat|upskill|certif"),
+    ("nature", r"farm|agri|crop|fish|climate|weather|hurricane|storm|flood|ocean|coral|wildlife|species|animal|whale|energy|forest"),
+    ("science", r"scien|research|discover|planet|astronom|telescope|\bspace\b|ancient|archaeolog|physic|math|decipher|decod"),
+    ("work", r"business|entrepreneur|start-?up|invest|jobs?\b|worker|econom|bank|touris|hotel|trade|industry|partner"),
+]
+GOOD_CARIB_MAX, GOOD_WORLD_MAX, GOOD_WORLD_CAP = 30, 24, 4
+
 UA = "Mozilla/5.0 (compatible; CaribbeanAIWatch/1.0; news aggregator)"
 
 
@@ -172,6 +215,73 @@ def global_news(now, cutoff, errors):
     return sorted(out, key=lambda x: x["published"], reverse=True)
 
 
+def is_good(title, caribbean=False):
+    """True when a headline shows a clear benefit and no sign of harm, worry or dispute."""
+    return bool((GOOD_CARIB_RE if caribbean else GOOD_RE).search(title)) and not BAD_RE.search(title)
+
+
+def good_theme(title):
+    return next((t for t, rx in GOOD_THEMES if re.search(rx, title, re.I)), "progress")
+
+
+def good_news(now, cutoff, errors, caribbean_items, world_items):
+    """Uplifting AI stories of the week. Uses its own searches plus the stories already collected."""
+    def title_key(t):
+        return hashlib.sha1(re.sub(r"\W+", "", t.lower())[:80].encode()).hexdigest()[:12]
+
+    found = {}
+
+    def add(title, link, source, published, scope):
+        found.setdefault(title_key(title), {"id": title_key(title), "title": title, "link": link, "source": source,
+                                            "published": published, "scope": scope, "theme": good_theme(title)})
+
+    def carib(title, link, source, published):
+        if not AI_STRICT_RE.search(title) or not is_good(title, caribbean=True):
+            return
+        if not CARIB_PLACE_RE.search(f"{title} {source}"):
+            return
+        jamaican = JAMAICA_RE.search(title) or (JAMAICA_RE.search(source) and not CARIB_PLACE_RE.search(title))
+        add(title, link, source, published, "jamaica" if jamaican else "caribbean")
+
+    def world(title, link, label, published):
+        if AI_STRICT_RE.search(title) and not GLOBAL_SKIP_RE.search(title) and is_good(title):
+            add(title, link, label, published, "world")
+
+    for x in caribbean_items:
+        carib(x["title"], x["link"], x["source"], x["published"])
+    for x in world_items:
+        world(x["title"], x["link"], x["source"], x["published"])
+    jobs = [("c", q) for q in GOOD_CARIB_QUERIES] + [("w", f"{GAI} {GOOD_GLOBAL_WORDS} site:{o}") for o in OUTLETS]
+    for kind, q in jobs:
+        try:
+            data = list(parse(get(feed_url(q))))
+        except Exception as e:
+            errors.append(f"good news: {e}")
+            continue
+        for it in data:
+            if it["published"] < cutoff or it["published"] > now + timedelta(hours=6):
+                continue  # hard 7-day rule
+            stamp = it["published"].strftime("%Y-%m-%dT%H:%M:%SZ")
+            if kind == "c":
+                carib(it["title"], it["link"], it["source"], stamp)
+            elif TRUSTED.get(it["source"]):
+                world(it["title"], it["link"], TRUSTED[it["source"]], stamp)
+        time.sleep(1.0)
+    out, per, n = [], {}, {"near": 0, "world": 0}
+    for x in sorted(found.values(), key=lambda x: x["published"], reverse=True):
+        if x["scope"] == "world":
+            if n["world"] >= GOOD_WORLD_MAX or per.get(x["source"], 0) >= GOOD_WORLD_CAP:
+                continue
+            per[x["source"]] = per.get(x["source"], 0) + 1
+            n["world"] += 1
+        else:
+            if n["near"] >= GOOD_CARIB_MAX:
+                continue
+            n["near"] += 1
+        out.append(x)
+    return out
+
+
 def main():
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=MAX_AGE_DAYS)
@@ -204,14 +314,16 @@ def main():
 
     world = global_news(now, cutoff, errors)
     out = sorted(items.values(), key=lambda x: x["published"], reverse=True)[:160]
+    good = good_news(now, cutoff, errors, items.values(), world)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     payload = {"fetched_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "max_age_days": MAX_AGE_DAYS,
                "count": len(out), "errors": errors, "items": out,
-               "global_count": len(world), "global": world}
+               "global_count": len(world), "global": world,
+               "good_count": len(good), "good": good}
     OUT.write_text(json.dumps(payload, indent=1, ensure_ascii=False), encoding="utf-8")
     # Also write a JS copy so the page works when opened straight from disk.
     (OUT.parent / "news.js").write_text("window.NEWS_DATA=" + json.dumps(payload, ensure_ascii=False) + ";", encoding="utf-8")
-    print(f"{len(world)} global stories; {len(out)} Caribbean stories within {MAX_AGE_DAYS} days; {len(errors)} feed errors")
+    print(f"{len(good)} uplifting stories; {len(world)} global stories; {len(out)} Caribbean stories within {MAX_AGE_DAYS} days; {len(errors)} feed errors")
     if not out and not world and errors:
         sys.exit(1)
 

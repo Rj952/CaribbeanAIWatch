@@ -33,24 +33,30 @@
     const n = COUNTRIES.length;
     $("#g-stories").textContent = items.length;
     $("#g-risk").textContent = items.filter((i) => i.sectors.includes("risk")).length;
+    $("#g-good").textContent = fresh(NEWS.good || []).length;
     $("#g-law").innerHTML = n ? `${law}<small> / ${n}</small>` : "—";
     $("#g-ai").innerHTML = n ? `${ai}<small> / ${n}</small>` : "—";
   }
 
   /* ---------- global alert ticker ---------- */
+  // Alternate alerts with good news so the ticker carries both sides.
+  function mix(a, b) { const out = []; for (let i = 0; i < Math.max(a.length, b.length); i++) { if (a[i]) out.push(a[i]); if (b[i]) out.push(b[i]); } return out; }
   function alerts() {
     const carib = /caribbean|jamaica|trinidad|tobago|barbad|bahamas|guyan|belize|lucia|grenad|dominic|antigua|kitts|nevis|haiti|surinam|caricom|oecs|vincent|cayman|bermuda|montserrat|anguilla|turks|virgin islands|cuba/i;
     const urgent = fresh(NEWS.items).filter((i) => i.sectors.includes("risk") && carib.test(i.title)).slice(0, 5)
       .map((i) => `▲ ALERT: ${i.title} (${i.source})`);
     const world = fresh(NEWS.global || []).filter((i) => (i.topics || []).includes("safety")).slice(0, 3)
       .map((i) => `● WORLD: ${i.title} (${i.source})`);
+    const good = fresh(NEWS.good || []);
+    const bright = [...good.filter((i) => i.scope !== "world").slice(0, 3), ...good.filter((i) => i.scope === "world").slice(0, 3)]
+      .map((i) => `★ GOOD NEWS: ${i.title} (${i.source})`);
     const standing = [
       "▲ Most AI tools used in the Caribbean are owned and hosted outside the region: they can be switched off without notice",
       "▲ Never paste personal, patient or student data into public AI chatbots",
       "▲ Hurricane season and single cable routes can take AI services offline: keep paper and offline backups",
       "▲ Deepfake voice and video scams are rising: verify through an official channel before acting",
     ];
-    $("#alert-text").textContent = [...urgent, ...world, ...standing].join("      ·      ");
+    $("#alert-text").textContent = mix([...urgent, ...world, ...standing], bright).join("      ·      ");
   }
 
   /* ---------- news ---------- */
@@ -89,6 +95,35 @@
     }).join("");
   }
   $("#news-tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (b) { newsFilter = b.dataset.f; renderNews(); } });
+
+  /* ---------- the bright side (uplifting AI news) ---------- */
+  const PLACES = [
+    { id: "all", name: "All good news", colour: "#050E33" }, { id: "jamaica", name: "Jamaica", colour: "#0B8A4A" },
+    { id: "caribbean", name: "Caribbean", colour: "#19B4F0" }, { id: "world", name: "World", colour: "#1740E0" },
+  ];
+  const THEMES = { health: "Health", learning: "Learning & skills", nature: "Farming & nature", science: "Science", work: "Business & jobs", progress: "Progress" };
+  let goodFilter = "all";
+  // "Caribbean" includes Jamaica; home stories come first, then the newest.
+  const inPlace = (i, f) => f === "all" || i.scope === f || (f === "caribbean" && i.scope === "jamaica");
+  function renderGood() {
+    const box = $("#good-list"); if (!box) return;
+    const rank = { jamaica: 0, caribbean: 1, world: 2 };
+    const all = fresh(NEWS.good || []).sort((a, b) => rank[a.scope] - rank[b.scope] || Date.parse(b.published) - Date.parse(a.published));
+    $("#good-tabs").innerHTML = PLACES.map((t) => `<button type="button" class="chip" data-g="${t.id}" aria-pressed="${t.id === goodFilter}"><span class="sw" style="--c:${t.colour}"></span>${esc(t.name)}<span class="n">${all.filter((i) => inPlace(i, t.id)).length}</span></button>`).join("");
+    const items = all.filter((i) => inPlace(i, goodFilter));
+    if (!items.length) {
+      const where = { all: "", jamaica: " from Jamaica", caribbean: " from the Caribbean", world: " from the world newsrooms" }[goodFilter];
+      box.innerHTML = `<li class="empty">No uplifting AI headlines${where} in the last 7 days. This list updates three times a day.</li>`; return;
+    }
+    box.innerHTML = items.map((i) => {
+      const [age, cls] = ageLabel(i.published), p = PLACES.find((x) => x.id === i.scope) || PLACES[3];
+      return `<li class="story" style="--c:${p.colour}">
+        <div class="tags"><span class="outlet">${esc(p.name)}</span><span class="theme">${esc(THEMES[i.theme] || THEMES.progress)}</span></div>
+        <h3><a href="${esc(i.link)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a></h3>
+        <div class="src"><span>${esc(i.source)} · ${fmtDate(i.published)}</span><span class="age ${cls}">${age}</span></div></li>`;
+    }).join("");
+  }
+  $("#good-tabs") && $("#good-tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-g]"); if (b) { goodFilter = b.dataset.g; renderGood(); const n = $(`#good-tabs [data-g="${goodFilter}"]`); if (n) n.focus(); } });
 
   /* ---------- world watch (trusted international outlets) ---------- */
   const WTOPICS = [
@@ -261,7 +296,7 @@
   $("#unlock-form").addEventListener("submit", (e) => { e.preventDefault(); unlock($("#code").value); });
 
   /* ---------- boot ---------- */
-  function renderAll() { alerts(); gauges(); renderNews(); renderWorld(); renderSector(); if (window.CAW_HOTSPOTS) CAW_HOTSPOTS.render(NEWS); }
+  function renderAll() { alerts(); gauges(); renderNews(); renderGood(); renderWorld(); renderSector(); if (window.CAW_HOTSPOTS) CAW_HOTSPOTS.render(NEWS); }
   renderAll(); renderStatic(); renderFlags(); renderRegional(); initScenarios(); initChecks();
   try { const c = sessionStorage.getItem("caw-code"); if (c) unlock(c, true); } catch {}
   // When served over http(s), pull the newest news.json (the .js copy may be cached).

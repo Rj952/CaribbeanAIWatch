@@ -612,3 +612,21 @@ pre.cite-t{font:.8rem/1.5 var(--mono);white-space:pre-wrap}
 .ad-table th{font:700 .78rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--cobalt)}
 .ad-recent{padding-left:20px;margin:0}.ad-recent li{margin:6px 0}
 @media (max-width:820px){.ad-split{grid-template-columns:1fr}}
+
+/* ---------- The bright side: uplifting AI news ---------- */
+.band.good{background:var(--sun);color:var(--ink)}
+.band.good a{color:var(--ink)}
+.band.good .eyebrow{color:#1233B8}
+.band.good .meta,.band.good .fine{color:#2A2F55}
+.band.good .chip[aria-pressed="true"]{background:var(--ink);color:var(--sun);border-color:var(--ink)}
+.band.good .chip[aria-pressed="true"] .n{background:var(--sun)}
+.band.good .story{border-top:5px solid var(--c)}
+.band.good .story:hover{box-shadow:6px 6px 0 var(--cobalt)}
+.band.good .tags{display:flex;flex-wrap:wrap;gap:6px}
+.theme{font:700 .76rem var(--mono);color:#1233B8;padding:3px 0 3px 4px}
+.tile.t-good{grid-column:1/-1;display:flex;align-items:center;gap:22px;background:var(--cobalt);border-color:var(--lagoon);color:#fff;text-decoration:none}
+.tile.t-good .big-num{color:var(--sun);font-size:3.6rem}
+.tile.t-good .label,.tile.t-good p{color:#E3E9FF}
+.tile.t-good h3{color:#fff}
+.tile.t-good:hover h3{text-decoration:underline}
+@media print{#good{display:none!important}}
