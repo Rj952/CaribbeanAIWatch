@@ -751,7 +751,7 @@
    ]
   }
  ],
- "good_count": 27,
+ "good_count": 19,
  "good": [
   {
    "id": "0dd27da84a44",
@@ -826,56 +826,11 @@
    "theme": "science"
   },
   {
-   "id": "1b7e4feabc46",
-   "title": "What to consider before using AI to help with holiday shopping",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYjRiTkRUekFhV1ZzZHBMSVhpZGVUOFMzRGpuR1V5Um5PdmhIRXpEalV5X1Btb2hHRXZWOWNRVG5JRUhhSnJLQUxuUVl4Sm5QNzZjU3VHTkdjSUNwN2RtS2RIVWJYR1IxRWlNVzMwUW1qTVBxVWNPaUwtM1pQVFZYMW1nQWc2OVMxc1VGMk54WDRLaFhCblZGbUxOQW5XV3Ux?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-24T13:50:00Z",
-   "scope": "world",
-   "theme": "progress"
-  },
-  {
-   "id": "478ae10deff4",
-   "title": "A second look helps AI spot polyps in colonoscopy images",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmdRX0x6VWpaMHpaOTJxV2U3UGhuV0hiUGdFQ3QxVzFGc2gtdGpWNzZYMDc2T05mSDJjYmZOOFR6N2M1MUZmMFphZ3Nsel9tY20yWmVlM0U5UnF0NXhaelNEQzAyUklldjZhVTBqM1l2WmtncVdZV2lJZlhhdldKVU81azVMVmxtOVJR?oc=5",
-   "source": "Antigua News",
-   "published": "2026-12-24T07:30:46Z",
-   "scope": "caribbean",
-   "theme": "progress"
-  },
-  {
-   "id": "2e47166c990b",
-   "title": "Consumers using AI to help with holiday shopping",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0V6MlRSLVprRUhnNExhUlNjZEZGQUg4TWhxVUt1NEwzWlF2TURvT3dFckVEMkU0T0tpaEc1UFBuSGNYeHd6TkNZdGJHTVBaRkFWU0RVRmR0SnBlX2xMdkl3QVBISnZmMlZtbndfTlNmU19TS2ZDMUhManFPYUpGaHBFWmVZRnprSGpYV3ZldEs?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-23T23:02:00Z",
-   "scope": "world",
-   "theme": "progress"
-  },
-  {
    "id": "c4f9169e498b",
    "title": "Belize explores AI training institute project with partners",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDhXYmNOSXhEc2VUbUszQjBhYkpZckU2b19sVTA3RGFDNkd5QmVlZjdPUzV1c1R4R05WOGROTUd2Uzd5X1RnZ0NPeFlRaVdBQTQ0UGhWYllHTmROUk5qbGpaOTlHSHNOZDY5R2J0dFpWQjNRQjRlY0ZkaGpRMUJNekp3azZRaE9ZV0pJNk92bHEzaEVURWpVb3lnUlBqdHJHRzBfOTl0M0pzdw?oc=5",
    "source": "Belize News and Opinion on www.breakingbelizenews.com",
    "published": "2026-12-17T15:12:02Z",
-   "scope": "caribbean",
-   "theme": "learning"
-  },
-  {
-   "id": "b7fa70dbee31",
-   "title": "US Labor Department launches research hub on AI and jobs",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUdrVTJqUzBBcUtLTmVtSDdDc0xPaENZd0FDRGh4b0xJMGZOdDZYUTMtdk55WnJBdVpqNnoyeElDY3ZIaDhhYThlYzNTekdLNVY1azdCSE9JQTg1amlyb2hYcGVndWJMRUR2V25fYUN5RFJzbkdFeU5mV3dpMW55ZU5mTDU?oc=5",
-   "source": "Antigua News",
-   "published": "2026-12-17T08:00:00Z",
-   "scope": "caribbean",
-   "theme": "science"
-  },
-  {
-   "id": "af34e50992b0",
-   "title": "Newsweek files proposed class action against OpenAI over AI training",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfVFV6aWJWSHVFbG9saXpFUTFCel9uQnAwbzl6TjlVbTZNM2xvQ2Y2R0RkdzNqSkpaUUl5X0E0NW11S0Y2cEZTdWNkOEFtWEd6dFRMNXNrR0lydlFkMnpTdnVNaUNFTUhkQ25kV09NN1ZfRWpsZlM5eFl3?oc=5",
-   "source": "Antigua News",
-   "published": "2026-12-17T08:00:00Z",
    "scope": "caribbean",
    "theme": "learning"
   },
@@ -887,15 +842,6 @@
    "published": "2026-12-15T14:39:01Z",
    "scope": "caribbean",
    "theme": "work"
-  },
-  {
-   "id": "6adb9f0b2700",
-   "title": "LeLiveBoost Launches AI Chrome Extension to Help Whatnot Sellers Grow Live Sales",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPc0N3OXJMZGNMMnQ4dThTODIwdXB4WUh5dDZYWWl0MjQ1VUlPazYtNWMzekFZTTM2TlVhbEhETnZqU0pUTXNsU09WM2VYYVZ6OUhGbkp6R3M1LXc5LUQyUHE4SXlSemwwY2EzVlN2SW5xTElRajlNQmlVM1h5cE9SdlZQLXhtOUswS1FMbmxqMk82X3FSRHdwN3d6VGtQZEVvZm1DUXczU3pwOHRmLVlhdS1qeUdLMWx2MUpVZlZ4ZVVjRlV5OTZ4bWFjUVYxakF3b0dSMGtaMWhyS2x2QWxyOGM3cDdHNmdPNDQ0MTd6WkZ4UDFiUnRfNXZmVHFzSDljYmdmR0IwS3lnQzVJc09rQWh5b2ZLbmc2bEpYUU130gGeAkFVX3lxTE9zQ3c5ckxkY0wydDh1OFM4MjB1cHhZSHl0NlhZaXQyNDVVSU9rNi01YzN6QVlNMzZOVWFsSEROdmpTSlRNc2xTT1YzZVhhVno5SEZuSnpHczUtdzktRDJQcThJeVJ6bDBjYTNWU3ZJbnFMSVFqOU1CaVUzWHlwT1J2VlAteG05SzBLUUxubGoyTzZfcVJEd3A3d3pUa1BkRW9mbUNRdzNTenA4dGYtWWF1LWp5R0sxbHYxSlVmVnhlVWNGVXk5NnhtYWNRVjFqQXdvR1Iwa1oxaHJLbHZBbHI4YzdwN0c2Z080NDQxN3paRnhQMWJSdF81dmZUcXNIOWNiZ2ZHQjBLeWdDNUlzT2tBaHlvZktuZzZsSlhRTXc?oc=5",
-   "source": "Trinidad Express Newspapers",
-   "published": "2026-12-14T23:50:03Z",
-   "scope": "caribbean",
-   "theme": "progress"
   },
   {
    "id": "3b173d786dfb",
@@ -941,24 +887,6 @@
    "published": "2026-12-11T01:21:47Z",
    "scope": "caribbean",
    "theme": "learning"
-  },
-  {
-   "id": "ba914f33c0f9",
-   "title": "SOGOAPP Introduces AI Video Creation Tools as Gold Treats Announces Partnership with Zenith Bank Plc",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNM0tFUzR0VkVzZld4UVRvcHVuUjBfWUV5TjRReDlKSFd1dTk4bHNzMVNlRV90cVotbktrbVREd3hTeU9lcDhqYmljdTUxRlpvZHdRSVUyRTVWWFZmVER5Y2FWUDRUektJSHNWU2tJa2g3YmxQYjNqM2NyVnlNcXFpTy1kSVl2RkxKRUhxSkFJd2tJTVRVbkYzWUZsSkNNRlNveXpKc3pMU052c3BhT2dReTR5aHZtREt2TURNdnBubTJlRlRaM0U2UE9ZLUo0aEFhTFFjY2V3ekVMMTNRYWJRa3FlZ0xlcGQyYzJMYzhpMjQ5OW42XzlweFJBM3g3ZHU1V09VTkRGUnVVcHR6bmwwa0tNUlFvMG9aZG5YbWl1NVhOaWp3TUNCbC11bW9HWkZ1WVNN0gG4AkFVX3lxTE12b01kajRvTVc3V20yN2VHenRvdnNVaE1ydjNEcjdEeFdQdTMzcnQxUDU3X3lxZXNtX0x6dUZaNmZTaUVHanJCR3NqSm54M3JoTy1MM3BhYTljTjdPMW1IUktZOHpyMnVpZTRCSXJqeUhJVzVVdUw4UEJuaC12VlFmZEdjRXZUUno3cE1iZmpOeTFCY0Z3MTE1VG55VWRsN2d1RlpXdkdIejNkck5VdVU2bEhLRTBucFB0NGlHUFAzOGw5SnVqOFM3ZEFDSlRlMTB2cjNzd2xEU09WZTdGal9IZ1ZTWURubWh2VzltYWFZbXJYdHY1bjhhaGRWUV9GSjVIRWdyUWZsM2Raa2JrZk5ZRGJrNndHNnR2ZnMycnFKNlZFZi1NSUxYaVhpZTlZWXE0b3k5dGdkZg?oc=5",
-   "source": "Trinidad Express Newspapers",
-   "published": "2026-12-10T00:05:01Z",
-   "scope": "caribbean",
-   "theme": "work"
-  },
-  {
-   "id": "6a429df5946f",
-   "title": "Satellite detects pollution from gas turbines powering Musk’s Colossus 2 AI centre",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOblI5cFFnN0xHY1U5dTM2SWdCWV92THFlR2J6cTVkZ05LTTZlVll3b19sc20xMHVxNGhEcjhCR01wa3Bpb01KTUxkcEFhcE1Md2hUeTdldEI4aEhsSGNUOHVkOFBsMXUzQmVEVy1ZRXktTktXUklrYWJxQncwbEdkX1JpM0pFWEt5V1E3bk1ZSFhSTEE?oc=5",
-   "source": "Antigua News",
-   "published": "2026-12-09T08:00:00Z",
-   "scope": "caribbean",
-   "theme": "progress"
   },
   {
    "id": "7d2fddf81cf3",

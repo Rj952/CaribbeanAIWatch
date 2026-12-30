@@ -14,6 +14,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -113,13 +114,15 @@ BAD_RE = re.compile(r"attack|data cent(er|re)|\bMO[Uu]s?\b|jamaica plain|exxon|\
                     r"accus|alleg|apolog|\bslur\b|\bhalt|oppos|protest|critic|\bcosts? of\b|human cost|strain|disrupt|replac|"
                     r"\blos(e|es|ing|s|t)\b|\bfail|struggl|cheat|fake|\bcrime|criminal|police|sextort|groom|bias|racis|porn|"
                     r"nightmare|dystop|\brogue\b|dumb|stupid|\bstalls?\b|reject|refus|sceptic|skeptic|doubt|\bvulnerab|"
-                    r"\bshould we\b|\burge[sd]?\b|\bshop\b|\bbut\b|trump|\?\s*$", re.I)
+                    r"\bshould we\b|\burge[sd]?\b|\bshop(ping)?\b|class action|pollut|what to consider|\bbut\b|trump|\?\s*$", re.I)
 JAMAICA_RE = re.compile(r"jamaica|kingston|montego bay|\bUWI,? Mona\b|\bUTech\b|HEART/NSTA", re.I)
-# Titles are matched for place names; Caribbean newspapers count through their name.
+# The headline itself must name a Caribbean place or institution (Caribbean papers also reprint foreign stories).
 CARIB_PLACE_RE = re.compile(r"caribbean|jamaica|trinidad|tobago|barbad|bahamas|bahamian|guyan|belize|\bst\.? lucia|saint lucia|"
                             r"grenad|\bdominica\b|antigua|barbuda|kitts|nevis|haiti|surinam|caricom|\boecs\b|"
                             r"st\.? vincent|saint vincent|cayman|bermuda|montserrat|anguilla|turks and caicos|\bUWI\b|\bUTech\b|"
-                            r"jamaica gleaner|jamaica observer|loop news|stabroek|newsday\.co\.tt|\bCNW\b", re.I)
+                            r"\bCXC\b|\bCHTA\b|\bGWI\b|ABI Insurance|Southex|Tech Beach|HEART/NSTA", re.I)
+# Government information services only publish local stories, so their name is enough.
+CARIB_GOV_RE = re.compile(r"Jamaica Information Service|\bJIS\b|Guyana Department of Public Information", re.I)
 AI_STRICT_RE = re.compile(GLOBAL_AI_CASE.pattern + r"|[Aa]rtificial [Ii]ntelligence|ChatGPT|[Mm]achine [Ll]earning|[Cc]hatbot|[Gg]enerative")
 GOOD_THEMES = [  # first match wins
     ("health", r"health|hospital|medic|patient|doctor|nurse|clinic|disease|cancer|diagnos|drug|vaccine|surgery|stroke|dementia|heart (attack|disease)"),
@@ -140,8 +143,14 @@ def feed_url(q, days=MAX_AGE_DAYS):
 
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return r.read()
+    for attempt in (1, 2):
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 2:
+                raise
+            time.sleep(20)  # the feed asked us to slow down: wait once, then try again
 
 
 def clean(s):
@@ -240,9 +249,9 @@ def good_news(now, cutoff, errors, caribbean_items, world_items):
     def carib(title, link, source, published):
         if not AI_STRICT_RE.search(title) or not is_good(title, caribbean=True):
             return
-        if not CARIB_PLACE_RE.search(f"{title} {source}"):
+        if not (CARIB_PLACE_RE.search(title) or CARIB_GOV_RE.search(source)):
             return
-        jamaican = JAMAICA_RE.search(title) or (JAMAICA_RE.search(source) and not CARIB_PLACE_RE.search(title))
+        jamaican = JAMAICA_RE.search(title) or (JAMAICA_RE.search(source) and CARIB_GOV_RE.search(source))
         add(title, link, source, published, "jamaica" if jamaican else "caribbean")
 
     def world(title, link, label, published):
