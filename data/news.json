@@ -1,11 +1,20 @@
 {
- "fetched_at": "2026-12-29T17:55:46Z",
+ "fetched_at": "2026-12-30T02:39:25Z",
  "max_age_days": 7,
- "count": 10,
- "errors": [
-  "tourism: HTTP Error 429: Too Many Requests"
- ],
+ "count": 11,
+ "errors": [],
  "items": [
+  {
+   "id": "270e711348d9",
+   "title": "Antigua and Barbuda faces moderate risk of disruption from artificial intelligence, report finds",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTAyeHpxUmZhVFdESFV6QXZrMWNJY2luZG5WY3RQbUZXdzlBQks0NFpOSk9pTmZib0ljMHdEN1l1c0dGUFdFSEM2MHdlbDhQYzZ6OHFSdE9RaTdCVkxOOUhKeFVRVzdhel9nZUpVSFhweFZnMi1FUjFqSDdibzQtM0xBeWRFMnczUzVmY2RseHFqeUlKQjJ1NG1MaE5lMThSRDZJUUJ2RmRpbmcxek9RQ2NIMW1oMlRCRkp3NFV2QVRQUQ?oc=5",
+   "source": "Antigua News Room",
+   "published": "2026-12-29T17:49:26Z",
+   "summary": "",
+   "sectors": [
+    "general"
+   ]
+  },
   {
    "id": "6f09690bfa3d",
    "title": "Orlando Health cyberattack disrupts patient services as hospital system battles AI-enabled threat",
@@ -41,17 +50,6 @@
    ]
   },
   {
-   "id": "91b01fa293fc",
-   "title": "What 29 columns taught me about AI in finance this year",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczlyblluLXVKN21ySEdpVXVHd3k2c0VGUDFtYnh5QTNIUVYxVXA2amFPYmdJZnU1YXRtem5naFZtM0Z5Q085bGNCcWw0c2ZtQzNrYkQyTDNGdWpGcWMta3hNbkxHMlpVR1dia09ZOHRGNzV4TWh2VkNyM2MxX3dTM0lrRQ?oc=5",
-   "source": "Jamaica Observer",
-   "published": "2026-12-25T16:05:38Z",
-   "summary": "",
-   "sectors": [
-    "education"
-   ]
-  },
-  {
    "id": "bfa145ad70cc",
    "title": "The human cost of AI-generated entertainment",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDNSdVZVWmFxSk5BWjQ4QkN5c2JyaU1YWHBvdFZNYjB1X2N0Vlp1TXFiNjdHNTNhSlo4OFVieVBrbFNnUDl3VFBDUFVaVC02VlRzYzhvRHBLczB2T2M2OEs3NkdsRnJjOHZUN3hZUHZrcjJBbnY2UHVSTC1XUUxMVGNKTGZPc2t3?oc=5",
@@ -76,6 +74,18 @@
     "general",
     "health",
     "tourism"
+   ]
+  },
+  {
+   "id": "7a749034bc7c",
+   "title": "Report rates cyber, AI threats as ‘highly likely’",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMEd2ZUNFRHFlQktGaU1IRXhoenVuYUw1MEltRmZjTF9zczFWbHNySlgyQS1iNHFDM0YydTNmNExqSTNyWnZIbFNPNkNrUzkwOGZUSXZ5QUNIQ1hOYVpoZEhCSEhVNTVTbnFrY1dvWDBZTGNhTWs1LVpvN0NuTGcyaVdBY3lONlVpemRZ?oc=5",
+   "source": "Barbados Today",
+   "published": "2026-12-24T23:00:59Z",
+   "summary": "",
+   "sectors": [
+    "tourism",
+    "risk"
    ]
   },
   {
@@ -134,13 +144,13 @@
  "global_count": 60,
  "global": [
   {
-   "id": "b7e5cb297c1e",
-   "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-29T17:22:41Z",
+   "id": "9f79edc08fc2",
+   "title": "Code stolen from advanced AI model as Google hacked",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1BzZFp4MFl6NFlsbUZHMTZXM2FSZVNSTEhYOV9sM1IwTW9mdnpRMkZzaml0bWhkanIzSHEzT05VNHNQTUdjWE9PR1RzWjdxOXpJNDZjbXJRMEd5aE5oSkFYOV9TTFRQZHhYT0MxMHBvUl9HR0RENElaUlg0b3prdHpubVpTRWF4MUpHUXJZeFcxUQ?oc=5",
+   "source": "Sky News",
+   "published": "2026-12-30T01:54:32Z",
    "topics": [
-    "law"
+    "safety"
    ]
   },
   {
@@ -148,19 +158,39 @@
    "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
    "source": "Reuters",
-   "published": "2026-12-29T17:14:07Z",
+   "published": "2026-12-30T01:41:15Z",
    "topics": [
     "jobs"
    ]
   },
   {
-   "id": "79d985f3f9d5",
-   "title": "Wall St slips as AI jitters, rising yields curb risk appetite",
+   "id": "357a4b8ea83e",
+   "title": "Equities end lower as AI worries, rising yields stir caution",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
    "source": "Reuters",
-   "published": "2026-12-29T17:10:01Z",
+   "published": "2026-12-30T00:36:15Z",
    "topics": [
-    "safety"
+    "tech"
+   ]
+  },
+  {
+   "id": "58eb3e61dde1",
+   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-30T00:09:00Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "2d9c66029350",
+   "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-29T22:50:13Z",
+   "topics": [
+    "law"
    ]
   },
   {
@@ -168,17 +198,17 @@
    "title": "Google says hacker stole code of two Gemini AI models in data breach",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
    "source": "Reuters",
-   "published": "2026-12-29T17:09:15Z",
+   "published": "2026-12-29T22:13:28Z",
    "topics": [
     "safety"
    ]
   },
   {
-   "id": "0d3b58b5c74e",
-   "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5",
+   "id": "4a21a52d6ba9",
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
    "source": "The Guardian",
-   "published": "2026-12-29T17:00:00Z",
+   "published": "2026-12-29T21:57:00Z",
    "topics": [
     "safety"
    ]
@@ -188,9 +218,49 @@
    "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5",
    "source": "NBC News",
-   "published": "2026-12-29T16:50:33Z",
+   "published": "2026-12-29T21:22:51Z",
    "topics": [
     "law"
+   ]
+  },
+  {
+   "id": "0d3b58b5c74e",
+   "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-29T21:14:00Z",
+   "topics": [
+    "safety"
+   ]
+  },
+  {
+   "id": "2efa2ffb580a",
+   "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5",
+   "source": "AP",
+   "published": "2026-12-29T19:03:00Z",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "b97cfd16ef6b",
+   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-29T18:11:00Z",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "8b8ab59ee3f2",
+   "title": "Trump snubs AI chip curbs, calls Taiwan part of China - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSGJKTDNoOEhyUXh0d1ZKN1VuekFwdUhES0JkZ1V4dVFmeWJzTi11X2I1R19WbzBuMHNuZkhCT2xrdk83WFlvaEFMZFFTTldmYnVsb0t1dm1fdjRrbS1ycWRCcXJYVy1pUlpLcEY2RUpNS3dYZHRIX0t5M1dzLS1kMXo3UFJqQTBGeWNTTkx3c2c3SXZaM2VDQmxDbEJVeDdmb3ozeWJSaDVDZDllbTJ4Qm9UVEVxXy1TX1dRbjJtR2ozenp4NGlhNQ?oc=5",
+   "source": "Al Jazeera",
+   "published": "2026-12-29T16:49:18Z",
+   "topics": [
+    "tech"
    ]
   },
   {
@@ -214,53 +284,23 @@
    ]
   },
   {
-   "id": "e8d2694aeaba",
-   "title": "Hacker stole code from two of Google's Gemini AI models",
+   "id": "7728a67a8c89",
+   "title": "Hacker stole code from 2 of Google's Gemini AI models",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5udXpNVEpGN3k1aWtLd29TNkt3OWJKM016SmZNdDV1LTlpZml0TXlyWE9PZmRubHg0eHZvTmE5TG5GWlRKMXpnUW01T3hNUUtMQnRfdl9VTnp2a0JsakZnS3dDSXlGdmJSd3dtVVMzZUtWOG5FWGJYMTBn?oc=5",
    "source": "CBS News",
-   "published": "2026-12-29T16:15:51Z",
+   "published": "2026-12-29T16:15:00Z",
    "topics": [
     "safety"
    ]
   },
   {
-   "id": "96d23c5ee50e",
-   "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-29T16:03:54Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
-   "id": "2b4d9938aa04",
-   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
-   "source": "The Guardian",
-   "published": "2026-12-29T15:35:00Z",
-   "topics": [
-    "jobs"
-   ]
-  },
-  {
-   "id": "ebd6739ed39e",
-   "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+   "id": "c78446d4cb51",
+   "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5",
    "source": "The Guardian",
    "published": "2026-12-29T15:15:00Z",
    "topics": [
     "safety"
-   ]
-  },
-  {
-   "id": "fa497a543195",
-   "title": "Black Box: The Chatbots | 14 Days | Episode 2",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFRDRFpRYUJiODlOLW5WVGFpZHo1UVlOc0RHRk9XYTVDUGJxUFdvOVNvdUNkYXZITi1ycjJFMDNtVkJHanc4emlDZDVVeHoyX1lyMmh5UlJtWEhFOFNqdFRudkJ5TU5fN2V6S0FuTTdGUC04YU41MXF6XzdPM2FBMkxyQ1c1ZFBjbC04VzR5RE01dDdVX3Fid205S3l6dw?oc=5",
-   "source": "The Guardian",
-   "published": "2026-12-29T14:00:00Z",
-   "topics": [
-    "tech"
    ]
   },
   {
@@ -274,16 +314,6 @@
    ]
   },
   {
-   "id": "bc7a090e1af3",
-   "title": "What sets human consciousness apart from AI? - video",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYUoxUnBKUkQ2Y2xTbzd1SmgxUHFpNEU0clduczFUZHRIeDFUWVhEZ3NVSHgwNVRIRkhCTElvM3BvY3ZOakNRVFA1NDhYbVl3UGh2cFM3SmFnQ2lwMG96YXAzVXlaUk5IUkIzWFFQN2QyM1BwTVk1M1pfTXl4bnBEVmJwSUZESVJYVnFTaGg0R092U3czLUY0c3RVVlJWa1I0WVZhR2JR?oc=5",
-   "source": "The Guardian",
-   "published": "2026-12-29T12:03:00Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
    "id": "d13c48e5e49b",
    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQy0xNWxvU2F6dVJDazJmWmI4b1FyYjM5U215SmhWVG5LTDdPLUk3a0VNZ2J0VkhJSTNNenhyc2o1b21FRDduOS01SkhsbTVZbDRiSzNPSUtqUEZUM3JJQkZqWndpaXNuQ3BJMmxHdWhpYkxaajRjWlVMMEphbFE?oc=5",
@@ -291,6 +321,26 @@
    "published": "2026-12-29T11:02:00Z",
    "topics": [
     "jobs"
+   ]
+  },
+  {
+   "id": "b65ea3b26bae",
+   "title": "AI looked for Planet Nine: Here’s what it found : Short Wave",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUx6MDY1ZUFkZ3R2WWRldTljS0NaRWtDdFVaYlpQN2F5b2JrSGQxVEtsd2FiR0tpNUptUzZ3Ui05VndDLWs2ajZuVTMtMmlGM3E1dmdFSU93XzJBcnVGc2JHUFNBZW5ENFBNbEEyZGlzU29ueTlsckd5aGJfQU9GZXhJN2pFLWpR?oc=5",
+   "source": "NPR",
+   "published": "2026-12-29T08:00:00Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
+   "id": "c99a7f3d4022",
+   "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-29T07:26:36Z",
+   "topics": [
+    "tech"
    ]
   },
   {
@@ -311,6 +361,16 @@
    "published": "2026-12-29T04:01:03Z",
    "topics": [
     "safety"
+   ]
+  },
+  {
+   "id": "c2e9bf3b6784",
+   "title": "US: Trump rejects export controls bill on AI chips but allows passage",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkg4ell5TEFybGpJcDE1VUdoTTJBcEhkNUFLNkVRaDdkeFlNcl96QW5YenZreFZwcFJXR1ZadThTZEpUbVhuZFNLd1FmajE2TkpWQ01tT3Z4S1JEbW5OSmdrU05XSlpaZUYtb29ZMHFzSXRHSzJTdi1JTDFjRThKeHZvYXM2bFJnOEFzdG5iTGtkU215aWhocGpaTTdOT29McFpB0gGjAUFVX3lxTE02cFk2VUxiN1NsUm1iTE1KaWtSS1BwdktUdGhNWENLc08zNE53OXB6OGhldUxnVlV2YktpUW8xZDNXOHRkWXVYZVNvQWF1eUw4SzZEVG8yd1hiOW9JSjJ5SDB2NEVBRUt2UENLdUJkVmR5NGZ5dUkwaW8wVkM0cGh3aWZGeTBkQm42OFBNR0pLcFdFal9hMHdjRWFLSWtIYkozbkE?oc=5",
+   "source": "DW",
+   "published": "2026-12-28T23:38:39Z",
+   "topics": [
+    "tech"
    ]
   },
   {
@@ -494,16 +554,6 @@
    ]
   },
   {
-   "id": "9488e7041c3a",
-   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
-   "source": "Al Jazeera",
-   "published": "2026-12-25T22:19:48Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
    "id": "5f18058b6790",
    "title": "King Charles calls for humanity amid the growth of AI in Christmas message",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTlfTVJyaFJ0dERaRXpTT2ZHeEFScDJYaWdNWE5DVkpFV2NiZGRwTDdsNnBwZEtFZVVZSzJpNDM5Mm9rVzMtR0dUS3JhYmdFM3RnczZMRjR4bkhGWGgyRnNWd2d5Y1hmVkhlMUhiLVRQb0FGVTY0SEJfMWRiYzcyUkppbFg1cW9IazFVNEtqVno2ZWhDYUxyVTR6MDkwS0c1ZmNrTGdrNVFZOVlDRFlaSldaZ0QzNnBh?oc=5",
@@ -521,16 +571,6 @@
    "published": "2026-12-25T13:43:56Z",
    "topics": [
     "tech"
-   ]
-  },
-  {
-   "id": "a287e94dcc15",
-   "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU1UzOURjSFk5OXVES0hVb2M3amxLdmF2YjU0MXZubk5FTW1DaUoxbmRXY25TdUhEMlpvdFU1UUZJd0p2QzJHYVI5R2gySTFtcGVLNVFsa050Q2RwTmZzaWhuVHhCTDVORkpiS1dfN0doZFMtSjJ3Zk4xcWhZZzNqRWx6bGhUMUlETFpIOXN2bUNJcHpva2Fv0gGXAUFVX3lxTE0zM0s4WmtZNldHdFRFRWFDUWtYeUtncmJDWEhmTnk3VkhybTUzbVRmb3BlWkNEN2ZLemhWeFNyWG00ZnpwWTJMcE9aaGpCRGF3OHFIUjFuNUUtazgwWHpLZ3h3SjhCZ1BNUkUxekx2LXlVS1BmdkZhR09iRWo0UjVwLWs4NUVOU2VzWUhHblZLVTRMS05iMXM?oc=5",
-   "source": "DW",
-   "published": "2026-12-25T13:12:07Z",
-   "topics": [
-    "safety"
    ]
   },
   {
@@ -625,16 +665,6 @@
    ]
   },
   {
-   "id": "c01565e3e5d8",
-   "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHhBTVg0cktLOFFZWjc4UU80SXJkd3NoU3JhNTRSTTFtcFpwVVVHUnBiMld6SGdvNXNjcHVqQ3VKTURCVUFsSlI3NVl0ZkNsS29Eci14T2dYbnpacm1ZLVR3UF84VklPbzM3MVFkblM4SGhDeUFmZHA5cndYUVpadTBGUlA0cjBieVdHUjBGZmxta3BLbVYtN2hFTlg5Z3dPejV1V3lR?oc=5",
-   "source": "NPR",
-   "published": "2026-12-24T10:00:00Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
    "id": "13161ca3613a",
    "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDFKYXpPakpiVzBDaExpcU8ySkRPTmZVMjB0MEg4RkFWY1UyS3RKT2dkYlU4UkI1Yi1aeHhNSVJMdmtBNnU3WG9OblNoekNkcWtfWXlvSFo0OHFSam5IeFNvRnlGdmcyVC1xS1p1UVNYRFd2M2ZZSmpLZkRqZ3NuZUUyUE1QaHJJempfU3E4UTdlRTJYZXh0N0tEaEQ0UjJfS05raXAtYlNXT0RiRGQ2Y3gzZ2ZlVXdaYlFGclhKMWw?oc=5",
@@ -708,32 +738,11 @@
   {
    "id": "f4ca65ede7ce",
    "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUZ3YzNycjlGNnJWaC1LbWNQMVVEM296dWNaV0t6UnZfZDhNVm01S190VDh2NjJ1dlctcXQtcXRRVlFjNUhtVHppR1c4VUpDbW9nbC0xNTdyZ2FnTXF6Z2dwTG5tZ196V1ZGb0RjZXdlNm5IamQtc1MtRk5wSVFLRGVpb0VwMXR2cGZuOFlaa3E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
    "source": "CNN",
    "published": "2026-12-23T10:59:56Z",
    "topics": [
     "tech"
-   ]
-  },
-  {
-   "id": "1dda49b5d3fc",
-   "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-   "source": "AP",
-   "published": "2026-12-22T22:56:00Z",
-   "topics": [
-    "safety",
-    "law"
-   ]
-  },
-  {
-   "id": "974e193ce555",
-   "title": "New export controls put global AI chip industry on edge, rattling markets",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5",
-   "source": "NBC News",
-   "published": "2026-12-22T21:17:29Z",
-   "topics": [
-    "jobs"
    ]
   }
  ]
