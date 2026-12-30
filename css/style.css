@@ -630,3 +630,4 @@ pre.cite-t{font:.8rem/1.5 var(--mono);white-space:pre-wrap}
 .tile.t-good h3{color:#fff}
 .tile.t-good:hover h3{text-decoration:underline}
 @media print{#good{display:none!important}}
+@media (min-width:901px) and (max-width:1420px){nav.links a.nav-mid{display:none}}
