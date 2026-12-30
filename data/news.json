@@ -1,10 +1,8 @@
 {
- "fetched_at": "2026-12-30T21:13:08Z",
+ "fetched_at": "2026-12-30T21:28:05Z",
  "max_age_days": 7,
- "count": 11,
- "errors": [
-  "general: HTTP Error 429: Too Many Requests"
- ],
+ "count": 12,
+ "errors": [],
  "items": [
   {
    "id": "93ed3cd4c006",
@@ -25,7 +23,8 @@
    "published": "2026-12-30T05:06:02Z",
    "summary": "",
    "sectors": [
-    "education"
+    "education",
+    "general"
    ]
   },
   {
@@ -52,6 +51,17 @@
    "summary": "",
    "sectors": [
     "agriculture"
+   ]
+  },
+  {
+   "id": "270e711348d9",
+   "title": "Antigua and Barbuda faces moderate risk of disruption from artificial intelligence, report finds",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTAyeHpxUmZhVFdESFV6QXZrMWNJY2luZG5WY3RQbUZXdzlBQks0NFpOSk9pTmZib0ljMHdEN1l1c0dGUFdFSEM2MHdlbDhQYzZ6OHFSdE9RaTdCVkxOOUhKeFVRVzdhel9nZUpVSFhweFZnMi1FUjFqSDdibzQtM0xBeWRFMnczUzVmY2RseHFqeUlKQjJ1NG1MaE5lMThSRDZJUUJ2RmRpbmcxek9RQ2NIMW1oMlRCRkp3NFV2QVRQUQ?oc=5",
+   "source": "Antigua News Room",
+   "published": "2026-12-29T17:49:26Z",
+   "summary": "",
+   "sectors": [
+    "general"
    ]
   },
   {
@@ -85,7 +95,8 @@
    "published": "2026-12-25T06:50:52Z",
    "summary": "",
    "sectors": [
-    "education"
+    "education",
+    "general"
    ]
   },
   {
@@ -159,6 +170,16 @@
    ]
   },
   {
+   "id": "6bdb965ab18d",
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-30T20:42:00Z",
+   "topics": [
+    "tech"
+   ]
+  },
+  {
    "id": "96bcb6a30299",
    "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
@@ -177,16 +198,6 @@
    "published": "2026-12-30T19:59:09Z",
    "topics": [
     "safety"
-   ]
-  },
-  {
-   "id": "6bdb965ab18d",
-   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
-   "source": "The Guardian",
-   "published": "2026-12-30T19:57:00Z",
-   "topics": [
-    "tech"
    ]
   },
   {
@@ -334,7 +345,7 @@
    "title": "Google's Gemini AI code stolen by unknown hacker on Christmas",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JLM09uQm5SVlQ2ekthTWsxeFl3U2sydlY2TlRGMXQ1VnRSUzNnRmdDRjhsVURrN0JQcHRaYWJZUUxnU0tocDZRSFJaMW5ESGduZVpwRnRISFFfSVZYcWR0NmFUelBSbkdqQlpEdG9vUnh2SEpkZS1XZjBiYXJhVm1jZmJBS3PSAYcBQVVfeXFMTmxWTHpfZVZuS3ltTzdYRTBxTm9GWGpwN2RZVGR5dE9mSzlROW5vel83emYzLTdxbVZKNVI2a05QNlA0c0QtR251bTRXaHhrc1Y0N2U0aEgtN2JZTVd4VFVSZ3g2MTFkRVBRRFE2VVVORHNsNXNILUkxZm03QVZZTjFQOFJVVDlZ?oc=5",
    "source": "DW",
-   "published": "2026-12-30T10:36:34Z",
+   "published": "2026-12-30T10:14:57Z",
    "topics": [
     "safety"
    ]
@@ -444,7 +455,7 @@
    "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5",
    "source": "AP",
-   "published": "2026-12-29T19:03:00Z",
+   "published": "2026-12-29T18:51:08Z",
    "topics": [
     "law"
    ]
@@ -751,7 +762,7 @@
    ]
   }
  ],
- "good_count": 19,
+ "good_count": 20,
  "good": [
   {
    "id": "0dd27da84a44",
@@ -824,6 +835,15 @@
    "published": "2026-12-24T15:00:20Z",
    "scope": "world",
    "theme": "science"
+  },
+  {
+   "id": "7c6f03b21295",
+   "title": "AI helps holiday shoppers find last-minute gifts and deals",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjEtWmJfMXRMd3FtSEc4czg2TWtWRm15dlNQc1ZHcmsza1F4NTM0S1ZGNnNUWl9vNGdOdzNtTUpHYTNhaklQTEt5YTRwZWhvWE5Vd045aEx0THUzc2dOb1RBdGwwYVpXN19QRlV2MXBpTDkyX0ZubDBQdHJCU1JZTkhqdUhMQmpPOUMzQURfcTQwU1pVdXhDLXRSZw?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-23T22:41:00Z",
+   "scope": "world",
+   "theme": "progress"
   },
   {
    "id": "c4f9169e498b",
