@@ -258,6 +258,11 @@ def good_news(now, cutoff, errors, caribbean_items, world_items):
         except Exception as e:
             errors.append(f"good news: {e}")
             continue
+        print('Q', kind, len(data), q[:110])
+        for it in data:
+            if AI_STRICT_RE.search(it["title"]):
+                g=(GOOD_CARIB_RE if kind=='c' else GOOD_RE).search(it["title"]); b=BAD_RE.search(it["title"])
+                print('  D', it["published"].date(), 'G' if g else '-', ('B:'+b.group(0)) if b else '-', 'P' if CARIB_PLACE_RE.search(it["title"]+' '+it["source"]) else '-', '|', it["title"], '|', it["source"])
         for it in data:
             if it["published"] < cutoff or it["published"] > now + timedelta(hours=6):
                 continue  # hard 7-day rule
