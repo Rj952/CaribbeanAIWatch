@@ -33,7 +33,7 @@
     const n = COUNTRIES.length;
     $("#g-stories").textContent = items.length;
     $("#g-risk").textContent = items.filter((i) => i.sectors.includes("risk")).length;
-    $("#g-good").textContent = fresh(NEWS.good || []).length;
+    $("#g-good").textContent = freshGood().length;
     $("#g-law").innerHTML = n ? `${law}<small> / ${n}</small>` : "—";
     $("#g-ai").innerHTML = n ? `${ai}<small> / ${n}</small>` : "—";
   }
@@ -47,7 +47,7 @@
       .map((i) => `▲ ALERT: ${i.title} (${i.source})`);
     const world = fresh(NEWS.global || []).filter((i) => (i.topics || []).includes("safety")).slice(0, 3)
       .map((i) => `● WORLD: ${i.title} (${i.source})`);
-    const good = fresh(NEWS.good || []);
+    const good = freshGood();
     const bright = [...good.filter((i) => i.scope !== "world").slice(0, 3), ...good.filter((i) => i.scope === "world").slice(0, 3)]
       .map((i) => `★ GOOD NEWS: ${i.title} (${i.source})`);
     const standing = [
@@ -96,6 +96,11 @@
   }
   $("#news-tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (b) { newsFilter = b.dataset.f; renderNews(); } });
 
+  // Caribbean good news stays 30 days (it is published less often); world good news 7.
+  function freshGood() {
+    const now = Date.now();
+    return (NEWS.good || []).filter((i) => { const t = Date.parse(i.published); return t && now - t <= (i.scope === "world" ? MAX_AGE : 30) * DAY && t - now < DAY; });
+  }
   /* ---------- the bright side (uplifting AI news) ---------- */
   const PLACES = [
     { id: "all", name: "All good news", colour: "#050E33" }, { id: "jamaica", name: "Jamaica", colour: "#0B8A4A" },
@@ -108,12 +113,12 @@
   function renderGood() {
     const box = $("#good-list"); if (!box) return;
     const rank = { jamaica: 0, caribbean: 1, world: 2 };
-    const all = fresh(NEWS.good || []).sort((a, b) => rank[a.scope] - rank[b.scope] || Date.parse(b.published) - Date.parse(a.published));
+    const all = freshGood().sort((a, b) => rank[a.scope] - rank[b.scope] || Date.parse(b.published) - Date.parse(a.published));
     $("#good-tabs").innerHTML = PLACES.map((t) => `<button type="button" class="chip" data-g="${t.id}" aria-pressed="${t.id === goodFilter}"><span class="sw" style="--c:${t.colour}"></span>${esc(t.name)}<span class="n">${all.filter((i) => inPlace(i, t.id)).length}</span></button>`).join("");
     const items = all.filter((i) => inPlace(i, goodFilter));
     if (!items.length) {
       const where = { all: "", jamaica: " from Jamaica", caribbean: " from the Caribbean", world: " from the world newsrooms" }[goodFilter];
-      box.innerHTML = `<li class="empty">No uplifting AI headlines${where} in the last 7 days. This list updates three times a day.</li>`; return;
+      box.innerHTML = `<li class="empty">No uplifting AI headlines${where} right now. This list updates three times a day.</li>`; return;
     }
     box.innerHTML = items.map((i) => {
       const [age, cls] = ageLabel(i.published), p = PLACES.find((x) => x.id === i.scope) || PLACES[3];

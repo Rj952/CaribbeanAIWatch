@@ -86,14 +86,14 @@ PER_SOURCE_CAP = 6  # each outlet's top-ranked stories of the week
 GLOBAL_MAX = 60
 
 # ---------- The bright side: uplifting AI news (Jamaica, Caribbean, world) ----------
-GOOD_WORDS = ('(helps OR breakthrough OR discovery OR innovation OR training OR scholarship OR launches OR '
-              'partnership OR improves OR award OR opportunity)')
-GOOD_CARIB_QUERIES = [
-    f'"artificial intelligence" Jamaica {GOOD_WORDS}', f'AI Jamaica {GOOD_WORDS}',
-    f'{AI} {CARIB} {GOOD_WORDS}', f'{AI} {CARIB} (startup OR students OR farmers OR hospital OR hackathon OR entrepreneurs)',
-]
-GOOD_GLOBAL_WORDS = ('(helps OR breakthrough OR discover OR detects OR improves OR "early detection" OR cure OR '
-                     'scientists OR researchers OR restores)')
+# Good Caribbean stories are published less often, so they stay up to 30 days; world stories keep the 7-day rule.
+GOOD_CARIB_DAYS = 30
+# Keep these searches short: the feed ignores the date limit on long ones.
+GOOD_CARIB_QUERIES = (
+    [f"AI Jamaica {w}" for w in ("launch", "training", "students", "innovation", "award", "farmers", "health", "tourism")] +
+    [f"AI Caribbean {w}" for w in ("launch", "training", "students", "innovation", "startup", "farmers", "health", "tourism")] +
+    [f'AI "{c}"' for c in ("Trinidad", "Barbados", "Guyana", "Bahamas", "Belize", "Saint Lucia", "Grenada", "Antigua", "CARICOM", "UWI")])
+GOOD_GLOBAL_WORDS = ("AI helps", "AI breakthrough OR discovery", "AI scientists OR researchers")
 # A headline must show a clear benefit AND carry no sign of harm, worry or dispute.
 GOOD_RE = re.compile(r"\bhelp(s|ed|ing)?\b|breakthrough|\bdiscover(s|ed|y|ies|ing)?\b|\bcures?\b|\bdetect(s|ed|ion|ing)?\b|"
                      r"\bsav(es|ed|ing) (lives|time|money)|life-?saving|\bimprov(e|es|ed|ing|ement)\b|\bboost(s|ed|ing)?\b|"
@@ -101,9 +101,11 @@ GOOD_RE = re.compile(r"\bhelp(s|ed|ing)?\b|breakthrough|\bdiscover(s|ed|y|ies|in
                      r"\brestor(e|es|ed|ing)\b|\bunlock(s|ed|ing)?\b|\bmedical advances?\b|\bless turbulent\b|\bpromising\b", re.I)
 # Caribbean progress also shows up as launches, training and partnerships.
 GOOD_CARIB_RE = re.compile(GOOD_RE.pattern + r"|\blaunch(es|ed|ing)?\b|\btrain(s|ed|ing)\b|\bpartner(s|ed|ship|ships|ing)?\b|"
-                           r"\bgraduat|\bcertif|\bopportunit|\bhackathon|\bwins?\b|\bwinners?\b|\binvest(s|ed|ing|ment|ments)?\b|"
-                           r"\btransform(s|ed|ing|ation)?\b|\bupskill|\bstart-?ups?\b|\bembrac(e|es|ed|ing)\b|\bempower|\bmoderni[sz]", re.I)
-BAD_RE = re.compile(r"attack|\bhack(s|ed|er|ers|ing)?\b|breach|stolen|steal|theft|scam|fraud|deepfake|ransomware|weapon|\bbomb|missile|"
+                           r"\bgraduat|\bcertif|\bopportunit|\bhackathon|\bwins?\b|\bwinners?\b|\bunveil|\bintroduc|"
+                           r"\btransform(s|ed|ing|ation)?\b|\bupskill|\bstart-?ups?\b|\bembrac(e|es|ed|ing)\b|\bempower|\bmoderni[sz]|\bopens? (the )?doors?\b|\bspeed(s|ing)? up\b|"
+                           r"\btop spot\b|\bto host\b|\bbronze\b|\bsilver medal|\bgold\b|\bbenefits\b|\bhigher-value\b|\bcompet(e|ing) with\b", re.I)
+BAD_RE = re.compile(r"attack|data cent(er|re)|\bMO[Uu]s?\b|jamaica plain|exxon|\boil\b|\bcuts?\b|\bbug\b|\blittle\b|"
+                    r"outpace|\bgap\b|reckless|scrutiny|demand|debate|editorial|\bstocks?\b|\bcalls? for\b|\bhuman judge?ment\b|\bhack(s|ed|er|ers|ing)?\b|breach|stolen|steal|theft|scam|fraud|deepfake|ransomware|weapon|\bbomb|missile|"
                     r"\bwar\b|warfare|military|\bdrones?\b|catastroph|outage|offline|kill|\bdead|death|\bdie[sd]?\b|suicid|\bharm|"
                     r"abus|leak|espionage|\bspy|exploit|\bwarn|risk|fear|concern|threat|danger|probe|investigat|bubble|layoff|"
                     r"job loss|job cuts?|misinformation|disinformation|backlash|crisis|peril|\banger|angry|sell-?off|tumbl|\bslides?\b|"
@@ -131,9 +133,9 @@ GOOD_CARIB_MAX, GOOD_WORLD_MAX, GOOD_WORLD_CAP = 30, 24, 4
 UA = "Mozilla/5.0 (compatible; CaribbeanAIWatch/1.0; news aggregator)"
 
 
-def feed_url(q):
+def feed_url(q, days=MAX_AGE_DAYS):
     return ("https://news.google.com/rss/search?" +
-            urllib.parse.urlencode({"q": f"{q} when:{MAX_AGE_DAYS}d", "hl": "en-US", "gl": "US", "ceid": "US:en"}))
+            urllib.parse.urlencode({"q": f"{q} when:{days}d", "hl": "en-US", "gl": "US", "ceid": "US:en"}))
 
 
 def get(url):
@@ -251,16 +253,17 @@ def good_news(now, cutoff, errors, caribbean_items, world_items):
         carib(x["title"], x["link"], x["source"], x["published"])
     for x in world_items:
         world(x["title"], x["link"], x["source"], x["published"])
-    jobs = [("c", q) for q in GOOD_CARIB_QUERIES] + [("w", f"{GAI} {GOOD_GLOBAL_WORDS} site:{o}") for o in OUTLETS]
+    jobs = [("c", q) for q in GOOD_CARIB_QUERIES] + [("w", f"{w} site:{o}") for o in OUTLETS for w in GOOD_GLOBAL_WORDS]
     for kind, q in jobs:
         try:
-            data = list(parse(get(feed_url(q))))
+            days = GOOD_CARIB_DAYS if kind == "c" else MAX_AGE_DAYS
+            data = list(parse(get(feed_url(q, days))))
         except Exception as e:
             errors.append(f"good news: {e}")
             continue
         for it in data:
-            if it["published"] < cutoff or it["published"] > now + timedelta(hours=6):
-                continue  # hard 7-day rule
+            if it["published"] < now - timedelta(days=days) or it["published"] > now + timedelta(hours=6):
+                continue  # hard age rule
             stamp = it["published"].strftime("%Y-%m-%dT%H:%M:%SZ")
             if kind == "c":
                 carib(it["title"], it["link"], it["source"], stamp)
