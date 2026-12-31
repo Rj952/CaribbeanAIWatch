@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T21:28:05Z",
+ "fetched_at": "2026-12-31T02:34:36Z",
  "max_age_days": 7,
  "count": 12,
  "errors": [],
@@ -160,13 +160,13 @@
  "global_count": 60,
  "global": [
   {
-   "id": "d82125703a93",
-   "title": "Stocks drop as AI uncertainty mounts",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-30T21:01:41Z",
+   "id": "b77944c142f7",
+   "title": "AI advances could weaken internet encryption, US agencies warn",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
+   "source": "CNN",
+   "published": "2026-12-31T00:40:00Z",
    "topics": [
-    "jobs"
+    "safety"
    ]
   },
   {
@@ -174,9 +174,49 @@
    "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
    "source": "The Guardian",
-   "published": "2026-12-30T20:42:00Z",
+   "published": "2026-12-31T00:03:00Z",
    "topics": [
     "tech"
+   ]
+  },
+  {
+   "id": "d82125703a93",
+   "title": "Stocks drop as AI uncertainty mounts",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-31T00:03:00Z",
+   "topics": [
+    "jobs"
+   ]
+  },
+  {
+   "id": "c64eeabc8bb5",
+   "title": "NSA urges companies to shift to upgraded encryption for national security systems, warning of AI attacks",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IaXZKeVk0ZlpaLVZ6R1Z1bUhJNE9Xc1ZyR0RvRmJOWVlKU3EtbFZlWnhBS3NVeEYwX1FabmI5MXJ0V1ptbF9BOUdtX080YkpXdkVMc3oyQkhnQ0l3ak5UN0xkd19qRnl6aHNGOHZVOE9Ydw?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-31T00:00:00Z",
+   "topics": [
+    "safety"
+   ]
+  },
+  {
+   "id": "58ae7e0b7b85",
+   "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-30T21:40:00Z",
+   "topics": [
+    "law"
+   ]
+  },
+  {
+   "id": "ebf580964eb5",
+   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T20:53:31Z",
+   "topics": [
+    "people"
    ]
   },
   {
@@ -221,21 +261,21 @@
    ]
   },
   {
+   "id": "7d28e1047390",
+   "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVBOWENwVnBXRDNrLVNNRlJodVEyd2t2UGQwYm5yRENockhkS0dWWTFoTlhiRzV3bGMzUlVBT2pkUWFPUnN4Qk5nRkMzaWdobDlhN0Fxc1g3QllGVnJzaEwyTmxiTGxmMFNlaDJYcGVDWXlRRVJlLW9RdWRRZEpibzhqWGRKTnViY0JqMmpwYk1tX3R6NEk2WURFNE44MFd2b1ZBWFJDSEtlbzFRMlh5aGF2cEhMblBEX0E?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-30T18:45:29Z",
+   "topics": [
+    "jobs"
+   ]
+  },
+  {
    "id": "ed7ab4c5a43e",
    "title": "Meta's AI chief apologizes for using slur to describe humans",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWldQcEVOT0VQRHM5Z0FWeldicWw4TzM0WXpZMEpKeHVkX0lGVTkxOEx4NTJzOUExMUJxbWFwRVBRM1hLMXNycFF6dGhJR3NlSm9NbU54SWpwU2p1TmloS0J0YjNiWmtoTGNSVXZseXBPeFR6YXhpTVVOTnRHRVhseXd2dUZCRkFwOVV2LXVDb1dQRmJ1UnJnYkV6eERiOUNrblBRN29pby1hSEE?oc=5",
    "source": "NBC News",
    "published": "2026-12-30T18:44:29Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
-   "id": "a3138dce94fd",
-   "title": "Investors eye space as extension of AI infrastructure bets​",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-30T17:45:03Z",
    "topics": [
     "tech"
    ]
@@ -301,11 +341,21 @@
    ]
   },
   {
-   "id": "a22322056bb2",
-   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-30T15:13:50Z",
+   "id": "e2df4f460585",
+   "title": "What do we know about Google's Christmas AI hack?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeTNIZ2dKdk8xekotVl9fX0NydExVT3MxNlBFTE5uME1LYkpQa1dpTzBiOVljTXIwNEJTdTFsS3RrUXIxZnVhZHdVUC11YWhxNDJyZEVYak9pWXZzTUZFY1NUVU1tNWNoWk5JNDNfVHhYS3ZkUVk3dmpleWdiZ3VLSU1kSXUwaTBXekZV?oc=5",
+   "source": "Sky News",
+   "published": "2026-12-30T14:11:04Z",
+   "topics": [
+    "safety"
+   ]
+  },
+  {
+   "id": "8c08a1b124a3",
+   "title": "What we know after Google AI code stolen in Christmas hack",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44MklHMXgxU3NVd0p0aWp5Tnk5YkpDVW95dklaSlU1ckw2RjJtQVZuMmxRQkp5UGlabTltREpWYnIwRjMyNUpSeV9EWnZ2QW1Sb0JhUVVxWkg?oc=5",
+   "source": "BBC",
+   "published": "2026-12-30T13:55:08Z",
    "topics": [
     "safety"
    ]
@@ -325,9 +375,19 @@
    "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaWJRdXdiT1V1R3YweDJoTF80S19QWTJFV1h1a1JLeTRBS3RUUDhEQ2RCMVFIVjRNTFdVRFczQk15eFJBWUw3YmtZWHlITUR2czZMYWV1U1l2dlFBTUM4NDZkVWFCb25EQWxXNERBeUllc0N5eTd5WEphQng0eXhRSDVR?oc=5",
    "source": "The Guardian",
-   "published": "2026-12-30T12:00:00Z",
+   "published": "2026-12-30T12:52:00Z",
    "topics": [
     "jobs"
+   ]
+  },
+  {
+   "id": "10f3ab39c7b9",
+   "title": "Google's Gemini AI code stolen by unknown hacker on Christmas",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JLM09uQm5SVlQ2ekthTWsxeFl3U2sydlY2TlRGMXQ1VnRSUzNnRmdDRjhsVURrN0JQcHRaYWJZUUxnU0tocDZRSFJaMW5ESGduZVpwRnRISFFfSVZYcWR0NmFUelBSbkdqQlpEdG9vUnh2SEpkZS1XZjBiYXJhVm1jZmJBS3PSAYcBQVVfeXFMTmxWTHpfZVZuS3ltTzdYRTBxTm9GWGpwN2RZVGR5dE9mSzlROW5vel83emYzLTdxbVZKNVI2a05QNlA0c0QtR251bTRXaHhrc1Y0N2U0aEgtN2JZTVd4VFVSZ3g2MTFkRVBRRFE2VVVORHNsNXNILUkxZm03QVZZTjFQOFJVVDlZ?oc=5",
+   "source": "DW",
+   "published": "2026-12-30T11:40:47Z",
+   "topics": [
+    "safety"
    ]
   },
   {
@@ -336,16 +396,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5",
    "source": "BBC",
    "published": "2026-12-30T10:47:35Z",
-   "topics": [
-    "safety"
-   ]
-  },
-  {
-   "id": "10f3ab39c7b9",
-   "title": "Google's Gemini AI code stolen by unknown hacker on Christmas",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JLM09uQm5SVlQ2ekthTWsxeFl3U2sydlY2TlRGMXQ1VnRSUzNnRmdDRjhsVURrN0JQcHRaYWJZUUxnU0tocDZRSFJaMW5ESGduZVpwRnRISFFfSVZYcWR0NmFUelBSbkdqQlpEdG9vUnh2SEpkZS1XZjBiYXJhVm1jZmJBS3PSAYcBQVVfeXFMTmxWTHpfZVZuS3ltTzdYRTBxTm9GWGpwN2RZVGR5dE9mSzlROW5vel83emYzLTdxbVZKNVI2a05QNlA0c0QtR251bTRXaHhrc1Y0N2U0aEgtN2JZTVd4VFVSZ3g2MTFkRVBRRFE2VVVORHNsNXNILUkxZm03QVZZTjFQOFJVVDlZ?oc=5",
-   "source": "DW",
-   "published": "2026-12-30T10:14:57Z",
    "topics": [
     "safety"
    ]
@@ -455,7 +505,7 @@
    "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5",
    "source": "AP",
-   "published": "2026-12-29T18:51:08Z",
+   "published": "2026-12-29T19:03:00Z",
    "topics": [
     "law"
    ]
@@ -526,16 +576,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMzFaUm5kR1pxZFpqdGc2V3VnT3lTTTZ3S0g2Q0YwejJSdGV4bUlNX1I2bXRYVkt5aGo1U2lHSWdoZW1tV3ZGNkZmYmpXcW92cFMwX2hDT3VNUS1XOXJGU3BfNFlvRXdHZE1mRkZKWkZjYlRvUmYxMEhCa0RuQlZzNmloQ2JrNmNqTzZiWjlEYkVpUXp0SXpaVXJB?oc=5",
    "source": "NBC News",
    "published": "2026-12-28T19:20:58Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
-   "id": "628d0f50ed08",
-   "title": "Premier League predictions: Chris Sutton v superstar DJ Paul Oakenfold - & AI",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zeFFFaHF4aUxCRTFvYThNVWY4R2VBeUg4bXpVSmJ4Rkp4dVNkYUdmOVNtR3BHU3hfNjFpQ1djanBsZFk5NjJFREVPc1lZVnFNX1BTZDBjZEN2SlJQU3ptb0ttbTZ2NTZD?oc=5",
-   "source": "BBC",
-   "published": "2026-12-28T16:21:26Z",
    "topics": [
     "tech"
    ]
@@ -621,17 +661,6 @@
    ]
   },
   {
-   "id": "fe5ce312b330",
-   "title": "Outgoing U.S. Sen. Dick Durbin warns of dangers of AI, need for regulation",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTdQQWFVREdYMl9TWDN1MXdxazRFcVBWeWkxNWxSTGpZT2hTRTZUbWdFUFlLNkVXMV9IV1dlMFBQbWxDbmRFcGhreElpZDhacU9CTmlYUERLY0NWQ1BPQ0VmRndmN01vbElSS2xqTVdXOC1uTl9jT2tnRTVnRjBkMkdSaw?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-27T18:44:29Z",
-   "topics": [
-    "safety",
-    "law"
-   ]
-  },
-  {
    "id": "154bab7236d2",
    "title": "University of Chicago researchers use AI to decipher ancient astronomical data",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZk5SWEFnOWlKREk1ZWd6T3NpcElWRmc5R0hWVTh3czA1OXUxRC12T0tRb3FaMExiOFpjNl8yWlVhR3M2TC10aDdnM3FNM0JVWFFVbi1idm5NM010cmxaaDBYS0diVFBZYWo0b2VsT0dMcVJSTkdxLWVnbUVNTkthVGI5VDJLc2N4ZFlSSDV5QU1RejJyWDJNZUo5Y2JTVk1hbWc?oc=5",
@@ -639,16 +668,6 @@
    "published": "2026-12-27T17:51:00Z",
    "topics": [
     "people"
-   ]
-  },
-  {
-   "id": "03aa8fa7ffe7",
-   "title": "CBS News national security experts on the current state of the AI threat",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGV2blFZMVVOSjBXVjlNSFRVMktYTlpjMXZTTXFZeUFpem9Kd00xbW1vRlpEWXlPU0wwTVFkOTFMZ1BjLUhJZ0sxc3ZTeDNiREcwd1VSSjNHMm80bFgzRzYtTE9EUjF0aVQ5VjM5OE5HRVBlTmVxdWVJY21vSXRrbzBtRS1hRUhtXzR6Q2pmZ3FwNEhVcU5GeUFLa3hDLUU4VGR2MVd3?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-27T16:00:00Z",
-   "topics": [
-    "safety"
    ]
   },
   {
@@ -674,7 +693,7 @@
   {
    "id": "3422f0a982df",
    "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnQ0MEh1QlJhak53bFlrRmh3LUxNOXhDRktIdjVNS25ldXFRanhWbV9zNzNCWDJNV3JFRWU0OHNPV0xicmtaMG9GSllHZk0yUm1paldMeGFnSUJWY1lKSU1fRGl3NnBNanNyajIxVzNCS0haY2s4bkg0NXdVS3RjcDFCUmlmZw?oc=5",
    "source": "CNN",
    "published": "2026-12-26T05:05:44Z",
    "topics": [
@@ -732,16 +751,6 @@
    ]
   },
   {
-   "id": "21baf09e8405",
-   "title": "AI can now help you shop for the most difficult person on your list | CNN Business",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTkcwVmhTTkFKdkVtdTRKTzBsb1JLemM4VVB1RXI0SjdYSmpRaWlVS21HNko5dHR1QVB5RDdSaDJTNndMeVZSZkxLLTFwcWtpTnBHTkozWlUySWtyTXpqWllvMFlCbGdWcG11Z3l4TkFxNG9XS2h6U2pNeTc4b2cxNEpOMkVXSTJSUlNOcnBKcw?oc=5",
-   "source": "CNN",
-   "published": "2026-12-24T12:00:00Z",
-   "topics": [
-    "tech"
-   ]
-  },
-  {
    "id": "13161ca3613a",
    "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDFKYXpPakpiVzBDaExpcU8ySkRPTmZVMjB0MEg4RkFWY1UyS3RKT2dkYlU4UkI1Yi1aeHhNSVJMdmtBNnU3WG9OblNoekNkcWtfWXlvSFo0OHFSam5IeFNvRnlGdmcyVC1xS1p1UVNYRFd2M2ZZSmpLZkRqZ3NuZUUyUE1QaHJJempfU3E4UTdlRTJYZXh0N0tEaEQ0UjJfS05raXAtYlNXT0RiRGQ2Y3gzZ2ZlVXdaYlFGclhKMWw?oc=5",
@@ -750,29 +759,10 @@
    "topics": [
     "tech"
    ]
-  },
-  {
-   "id": "e9c3dbc5269d",
-   "title": "US, China extend trade truce by six months amid AI chip tensions",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONm85THlHU3Q1cUtNY2RFRmw1Q3pnV0FicS1zcDdmWlY2aV84cnNmbDJUeVNRSTk2bUZHSE5seEJCeDc5UFB3NWUxelo4RU9YZ2JWR191NWh1ZkF1b3o3SjZXRlNPekJkVGJjRXpoelVVSi1wOUx2NnVveEFnM0ZmVmVVUC1SQ3FnS2lkN2hKZnItRnpaUk1YMkJUYXfSAZwBQVVfeXFMT1RiOURlMlB4cE1Vc0t2My1oOHRKXzJnbVM4dERsWnRTT0VRdmk4VXg3Rk92U0dKYVdaeWN0VnA1dmRJcnN2bC1Xd29jOVlKRE1qQXp3b3d0TkQ5dGZmeWR1b2l5WWQzQkdtZjVGblQ0MWZ1R1FjZ3NzUVJGUjlHQldabnFUMVF0XzgxLVhFUVNoaW42V1Q0dDRyQldy?oc=5",
-   "source": "DW",
-   "published": "2026-12-24T03:40:25Z",
-   "topics": [
-    "tech"
-   ]
   }
  ],
- "good_count": 20,
+ "good_count": 18,
  "good": [
-  {
-   "id": "0dd27da84a44",
-   "title": "Structured courses offered for free to help you better understand AI",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU29ua1lpRzdzS0ZQNlRSeWdLWEU0OE11ZXoxdmJQay1LMTF1NWRxdmtQOVVLdmZha01tcmxGbEVtNWVrcHllN1dHY0Yyb0ZiT0hLLWtqVHFwVGtfTkZlaVMtbHFldnY0ZWh3c0dlaW5BOGdRZ2hxWVdCQUN5OGZRNmFTUUljQ2hmSE85MTRvaE9iQ1lDSWQ0a09DY2ZZUWV4WUQyMGJvV3U?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-30T12:06:00Z",
-   "scope": "world",
-   "theme": "progress"
-  },
   {
    "id": "7935a277d67e",
    "title": "How an AI ‘nowcast’ could make our flights less turbulent",
@@ -790,6 +780,15 @@
    "published": "2026-12-29T06:18:04Z",
    "scope": "world",
    "theme": "progress"
+  },
+  {
+   "id": "eb533ccad68b",
+   "title": "Valentina Dargam, Florida International University - How AI Can Detect Heart Disease Through Heart Sounds",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUS1WZklGLXZ0TkpTRGpKWlM2RnR6ZVNDUmJQN0dhV1JKU3ZxTXo4YWd2NlJEMkV3TnpqOWFpZTJJcUtidFhlb2FhOWR2SHU3cHBXbWdMWm52dWo3dDhSZklPTWtpbVptRENpaUpJQzR2SFFVMTVXYXJpcjFqY1BOSWtyUmlua0JBd1NIcnJManA5Ty1NZE9ONGg2WXMyU3BvT3d1M1V1SjlBT2Y0ZUQzOWpkQWxnemVpdTExQS1rZ01mRkEyV1Fzc1VLR0ZkaWEwT1AyNmVvMGVhZw?oc=5",
+   "source": "NPR",
+   "published": "2026-12-28T18:49:46Z",
+   "scope": "world",
+   "theme": "health"
   },
   {
    "id": "3f209844c2f2",
@@ -819,15 +818,6 @@
    "theme": "science"
   },
   {
-   "id": "4a0b8f8cdfd6",
-   "title": "Southex CEO calls on businesses to embrace AI",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmYyXzNLeEtlSzJwckx2akhucTRpQ2xUbm94Zm82R2Q2ZDlKQnpKdGZPTHNkT1hkQ1JHTDc2WXE1MTV4aVkzOUg0S1BaSUJxeS1Fd1BlUUlaQmxhc3VhTWM5MjgwT0hMQ2t5SDBqMWd4MlF6dkd3N1JjNFJxTWdXcTVYbjZwOW9kVERvWFhWM2RaX1dvZE0xV0RkVFRCUHlkdGZUUVln?oc=5",
-   "source": "Trinidad Guardian",
-   "published": "2026-12-26T03:40:02Z",
-   "scope": "caribbean",
-   "theme": "work"
-  },
-  {
    "id": "50fab5c56fb1",
    "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uUGlRN3lWSkFuVVhEcTVOdWhvYVlaeFBNWG13WkZ3LUk3Vzh6SlZvV3NsZUk4a21xZFdwcW90VDJUek9aa2xMLWpRVWQtb250QXc2bEFpMUpfR19BbE1YX3NfV1BacDdyZF9mbzNzaHlvT2NIbDE4bDBqeUd1d3M?oc=5",
@@ -835,15 +825,6 @@
    "published": "2026-12-24T15:00:20Z",
    "scope": "world",
    "theme": "science"
-  },
-  {
-   "id": "7c6f03b21295",
-   "title": "AI helps holiday shoppers find last-minute gifts and deals",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWjEtWmJfMXRMd3FtSEc4czg2TWtWRm15dlNQc1ZHcmsza1F4NTM0S1ZGNnNUWl9vNGdOdzNtTUpHYTNhaklQTEt5YTRwZWhvWE5Vd045aEx0THUzc2dOb1RBdGwwYVpXN19QRlV2MXBpTDkyX0ZubDBQdHJCU1JZTkhqdUhMQmpPOUMzQURfcTQwU1pVdXhDLXRSZw?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-23T22:41:00Z",
-   "scope": "world",
-   "theme": "progress"
   },
   {
    "id": "c4f9169e498b",
